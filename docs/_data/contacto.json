@@ -1,0 +1,10 @@
+{
+  "_editar": "SUSTITUIR antes de publicar: whatsapp = solo dígitos con prefijo de país (ej. 535XXXXXXX); telegram = usuario sin @; email = correo real. Este es el único lugar donde se definen los contactos.",
+  "whatsapp": "5350000000",
+  "telegram": "consulta_ia",
+  "email": "contacto@consulta-ia.cu",
+  "mensaje_whatsapp": "Hola, escribo desde el sitio Consulta IA sobre la Resolución 24/2026.",
+  "asunto_correo": "Consulta sobre la Resolución 24/2026 y los servicios de consultoría",
+  "nota_respuesta": "Respuesta habitual en 48 horas hábiles.",
+  "ubicacion": "Pinar del Río, Cuba · Servicio presencial en el territorio y remoto en todo el país"
+}

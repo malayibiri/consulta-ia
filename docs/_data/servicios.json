@@ -1,0 +1,266 @@
+{
+  "tipos": {
+    "sensibilizacion": "Sensibilización",
+    "diagnostico": "Diagnóstico",
+    "estrategia": "Estrategia",
+    "implementacion": "Implementación",
+    "formacion": "Formación",
+    "seguimiento": "Seguimiento"
+  },
+  "horizontes": {
+    "H1": "2026–2027 · Capacidades",
+    "H2": "2028 · Pilotos e integración",
+    "H3": "2029–2030 · Escalamiento",
+    "todos": "Todas las fases"
+  },
+  "principios_servicio": [
+    "Una sola persona: alcance cerrado, agenda honesta y máximo una implementación activa a la vez.",
+    "Primero los datos, la IA después (§2.2 y §11.3 de la metodología).",
+    "Herramientas abiertas y despliegue local: soberanía tecnológica (§11.2), sin enviar datos al exterior.",
+    "Colaboración con universidades y centros de investigación cubanos (§11.2).",
+    "Cotización por días-esfuerzo con alcance cerrado y pagos por hitos (40/40/20)."
+  ],
+  "servicios": [
+    {
+      "id": "S0",
+      "nombre": "Sesión de encuadre para directivos",
+      "tipo": "sensibilizacion",
+      "horizonte": "H1",
+      "tagline": "Media jornada para entender qué exige la norma y decidir el primer paso.",
+      "descripcion": "Sesión de trabajo con el equipo de dirección: qué es la Resolución 24/2026, a quién obliga, plazos (vigencia 24/11/2026; evaluación de la Secretaría al año) y qué documentos debe producir la entidad: EDA, diagnóstico, estrategia de TD con componente de IA integrado y hoja de ruta 2026–2030.",
+      "para_quien": "Máxima dirección y jefes de área de OACE, delegaciones, gobiernos locales y entidades públicas.",
+      "duracion": "Media jornada",
+      "esfuerzo": "0,5 días",
+      "esfuerzo_dias": 0.5,
+      "incluye": [
+        "Presentación ejecutiva de obligaciones y plazos",
+        "Autodiagnóstico guiado de 15 preguntas",
+        "Mapa de decisiones: por dónde empezar según la Fase 1 (2026–2027)"
+      ],
+      "entregables": [
+        "Checklist «Qué le exige la Resolución 24/2026 y para cuándo»",
+        "Acta de acuerdos y próximos pasos"
+      ],
+      "secciones_norma": ["§2", "§3", "§9"],
+      "prerrequisitos": [],
+      "destacado": false
+    },
+    {
+      "id": "S1",
+      "nombre": "Diagnóstico exprés de preparación IA + datos",
+      "tipo": "diagnostico",
+      "horizonte": "H1",
+      "tagline": "La foto completa de su institución en 2–3 semanas.",
+      "descripcion": "Evaluación del nivel en la Pirámide Funcional de IA (7 niveles), rúbrica de las Tres I (Integridad, Integración, Inteligencia), valoración de las 10 dimensiones de madurez con énfasis en datos y DAFO de datos. Entrevistas a directivos, revisión documental y muestreo de datos reales.",
+      "para_quien": "Entidades que inician su estrategia de TD y necesitan la línea base del diagnóstico exigido por la norma.",
+      "duracion": "2–3 semanas",
+      "esfuerzo": "8–10 días",
+      "esfuerzo_dias": 10,
+      "incluye": [
+        "Nivel en la Pirámide Funcional de IA con evidencia",
+        "Rúbrica Tres I aplicada a los datos de la entidad",
+        "Radar de madurez (10 dimensiones, énfasis en datos)",
+        "DAFO de datos y 10 quick wins",
+        "Recomendación de ruta y siguientes pasos"
+      ],
+      "entregables": [
+        "Informe de diagnóstico con radar y evidencias",
+        "Ficha de nivel IA y Tres I",
+        "Lista priorizada de 10 quick wins",
+        "Borrador del módulo de datos del EDA"
+      ],
+      "secciones_norma": ["§4.3.6", "§4.3.7", "§4.4"],
+      "prerrequisitos": [],
+      "destacado": true
+    },
+    {
+      "id": "S2",
+      "nombre": "Madurez de datos en profundidad",
+      "tipo": "diagnostico",
+      "horizonte": "H1",
+      "tagline": "Cuando el exprés revela problemas serios de calidad o integración.",
+      "descripcion": "Evaluación con evidencia de las 10 dimensiones, inventario y minicatálogo de datos, muestreo de calidad con herramientas abiertas, encuesta de cultura digital y mapeo de aplicaciones del dominio de datos con los patrones V-17/V-25.",
+      "para_quien": "Entidades con múltiples sistemas, registros dispersos o dudas sobre la calidad de sus datos.",
+      "duracion": "4–6 semanas",
+      "esfuerzo": "15–20 días",
+      "esfuerzo_dias": 20,
+      "incluye": [
+        "Evaluación evidenciada de las 10 dimensiones (Anexo C)",
+        "Inventario y minicatálogo de datos con metadatos",
+        "Muestreo de calidad (OpenRefine, perfilado automatizado)",
+        "Encuesta de cultura digital por niveles jerárquicos (Anexo D)",
+        "Mapas V-17 (soporte a procesos) y V-25 (conglomerado de aplicaciones)",
+        "Matriz de riesgos de datos"
+      ],
+      "entregables": [
+        "Informe integral de madurez de datos",
+        "Inventario + minicatálogo de datos",
+        "Informe de calidad con métricas por conjunto",
+        "Resultados de la encuesta de cultura digital",
+        "Mapas de aplicaciones y riesgos"
+      ],
+      "secciones_norma": ["§4.3.2", "§4.3.3", "§4.3.4", "§4.3.6"],
+      "prerrequisitos": [],
+      "destacado": false
+    },
+    {
+      "id": "S3",
+      "nombre": "Estrategia de IA y datos 2026–2030",
+      "tipo": "estrategia",
+      "horizonte": "todos",
+      "tagline": "El componente de IA listo para insertar en su estrategia de TD.",
+      "descripcion": "Co-creación del componente de IA (integrado, no separado, §8.1): cartera de casos de uso por nivel de la Pirámide, priorización con los 5 criterios de la norma, fases/capas/horizontes, indicadores, riesgos y checklist ético-legal. Se entrega como texto insertable en la estrategia de TD de la entidad.",
+      "para_quien": "Comités y Oficinas de Transformación Digital que deben aprobar su estrategia ante el máximo órgano de dirección.",
+      "duracion": "4–6 semanas",
+      "esfuerzo": "≈15 días",
+      "esfuerzo_dias": 15,
+      "incluye": [
+        "Cartera de casos de uso por nivel de la Pirámide Funcional",
+        "Priorización con los 5 criterios (§9.1)",
+        "Fases, capas y horizontes 2026–2030 (§8.3, §8.4, §9.2)",
+        "ICD y cuadro de mando integral (§7.2, §10.5)",
+        "Matriz de riesgos y plan de mitigación (Anexo H)",
+        "Checklist ético-legal: Ley 149/2022, supervisión humana, soberanía (§11)",
+        "Alineación con la ADC y la Estrategia Nacional de IA (§4.3.5)"
+      ],
+      "entregables": [
+        "Componente de Estrategia de IA (Anexo B) listo para integrar",
+        "Hoja de ruta 2026–2030 por horizontes (Anexo G)",
+        "Sistema de ICD y cuadro de mando",
+        "Matriz de riesgos",
+        "Módulo de datos del EDA completo"
+      ],
+      "secciones_norma": ["§5", "§6", "§8", "§9", "§11"],
+      "prerrequisitos": ["S1 o S2"],
+      "destacado": true
+    },
+    {
+      "id": "S4",
+      "nombre": "Gobernanza de datos mínima viable",
+      "tipo": "implementacion",
+      "horizonte": "H1",
+      "tagline": "«Primero los datos» hecho operación, no discurso.",
+      "descripcion": "Implementación del.prerrequisito de la norma con herramientas abiertas y despliegue local: política institucional de datos, catálogo con metadatos (DCAT/Dublin Core), estándares de calidad e intercambio, roles de custodia y alfabetización de datos.",
+      "para_quien": "Entidades que necesitan cumplir la Fase 1 (2026–2027) antes de cualquier iniciativa de IA.",
+      "duracion": "6–10 semanas",
+      "esfuerzo": "20–25 días",
+      "esfuerzo_dias": 25,
+      "incluye": [
+        "Política institucional de datos (§11.3)",
+        "Estándares de calidad, intercambio y seguridad",
+        "Catálogo de datos con metadatos: CKAN o versión ligera en archivos",
+        "Roles y responsabilidades (custodia de datos)",
+        "Alfabetización de datos del personal clave",
+        "Mecanismos de auditoría y trazabilidad"
+      ],
+      "entregables": [
+        "Política de datos aprobada",
+        "Catálogo funcionando con el primer conjunto de datos publicado",
+        "Estándares documentados",
+        "Informe de calidad inicial",
+        "Personal clave formado"
+      ],
+      "secciones_norma": ["§8.6", "§11.3"],
+      "prerrequisitos": ["S1 o S2"],
+      "destacado": false
+    },
+    {
+      "id": "S5",
+      "nombre": "Capacitación por tracks",
+      "tipo": "formacion",
+      "horizonte": "H1",
+      "tagline": "Tres públicos, tres programas: directivos, técnicos y operativos.",
+      "descripcion": "Módulos de 8–16 horas con proyectos cortos y defensa oral. Track directivos: IA sin humo (oportunidades, riesgos, decisiones). Track técnicos: modelos abiertos locales, RAG y evaluación. Track operativos: alfabetización de datos y uso responsable de asistentes. Materiales abiertos reutilizables; constancia de participación (capacitación no formal).",
+      "para_quien": "Personal de la entidad en todos los niveles jerárquicos (§4.3.2) y planes de transición de la fuerza laboral (§12.3).",
+      "duracion": "Módulos de 8–16 h",
+      "esfuerzo": "2–4 días por módulo",
+      "esfuerzo_dias": 4,
+      "incluye": [
+        "Diagnóstico previo de necesidades de capacitación",
+        "Materiales abiertos adaptados a la entidad",
+        "Proyecto final con defensa oral por equipos",
+        "Constancias de participación",
+        "Recomendaciones para el plan de transición (§12.3)"
+      ],
+      "entregables": [
+        "Programa y materiales del track contratado",
+        "Resultados de la evaluación por proyectos",
+        "Informe de necesidades y reconversión de plazas"
+      ],
+      "secciones_norma": ["§4.3.2", "§8.3", "§12.3"],
+      "prerrequisitos": [],
+      "destacado": true
+    },
+    {
+      "id": "S6",
+      "nombre": "Piloto IA nivel 1–2, llave en mano",
+      "tipo": "implementacion",
+      "horizonte": "H2",
+      "tagline": "Un proceso, un conjunto de datos, valor demostrable.",
+      "descripcion": "Piloto de alcance cerrado en nivel Conversadores o Pensadores: asistente conversacional sobre documentos propios (RAG local con modelos abiertos) o tablero de apoyo a decisiones y detección de anomalías. Todo on-premise, sin envío de datos al exterior, con evaluación y supervisión humana.",
+      "para_quien": "Entidades con gobernanza de datos encaminada que quieren demostrar valor antes de escalar (Fase 2, 2028; pilotos iniciales admitidos en H1, §9.2).",
+      "duracion": "8–12 semanas",
+      "esfuerzo": "25–30 días",
+      "esfuerzo_dias": 30,
+      "incluye": [
+        "Selección del caso de uso y estudio de viabilidad",
+        "Preparación y validación del conjunto de datos",
+        "Implementación con herramientas abiertas en infraestructura de la entidad",
+        "Evaluación con métricas y supervisión humana significativa (§11.1)",
+        "Documentación de lecciones aprendidas (§12.2)",
+        "Plan de escalamiento"
+      ],
+      "entregables": [
+        "Piloto funcionando en la entidad",
+        "Informe de evaluación con métricas",
+        "Manual de operación y mantenimiento",
+        "Lecciones aprendidas y plan de escalamiento"
+      ],
+      "secciones_norma": ["§8.3", "§9.2", "§11"],
+      "prerrequisitos": ["S1 o S2", "S4 recomendado"],
+      "destacado": false
+    },
+    {
+      "id": "S7",
+      "nombre": "Suscripción de seguimiento y mejora continua",
+      "tipo": "seguimiento",
+      "horizonte": "todos",
+      "tagline": "La norma exige evaluar para siempre; nosotros lo hacemos con usted.",
+      "descripcion": "Acompañamiento mensual (2–4 días/mes): KPIs trimestrales, re-evaluación semestral de madurez, nivel anual de la Pirámide, auditoría anual de la hoja de ruta y actualización de instrumentos cuando la Secretaría de Transformación Digital revise la metodología (≈noviembre de 2027).",
+      "para_quien": "Comités y Oficinas de TD con estrategia aprobada que deben sostener el ciclo de evaluación de §12.1.",
+      "duracion": "Mensual (mínimo 6 meses)",
+      "esfuerzo": "2–4 días/mes",
+      "esfuerzo_dias": 4,
+      "incluye": [
+        "Revisión trimestral de ICD",
+        "Re-evaluación semestral de madurez (10 dimensiones)",
+        "Evaluación anual del nivel en la Pirámide Funcional",
+        "Auditoría anual de cumplimiento de la hoja de ruta",
+        "Actualización de instrumentos ante cambios de la metodología",
+        "Informe ejecutivo para el Comité de TD"
+      ],
+      "entregables": [
+        "Cuadro de mando actualizado",
+        "Informes de cada ciclo de evaluación",
+        "Recomendaciones de ajuste priorizadas"
+      ],
+      "secciones_norma": ["§10.4", "§12"],
+      "prerrequisitos": ["S3"],
+      "destacado": false
+    }
+  ],
+  "rutas": [
+    {
+      "id": "R1",
+      "nombre": "Ruta Fase 1 (2026–2027)",
+      "descripcion": "Lo que su entidad necesita ya para cumplir el Horizonte 1: línea base, estrategia de IA y capacidades. S3 y S5 pueden avanzar en paralelo.",
+      "pasos": ["S0", "S1", "S3", "S5"]
+    },
+    {
+      "id": "R2",
+      "nombre": "Ciclo completo 2026–2030",
+      "descripcion": "Del diagnóstico al escalamiento, con seguimiento continuo hasta consolidar la IA como habilitador transversal.",
+      "pasos": ["S1", "S3", "S4", "S6", "S7"]
+    }
+  ]
+}
