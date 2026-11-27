@@ -1,0 +1,132 @@
+{
+  "cifras": [
+    { "valor": 4, "etiqueta": "etapas", "ref": "§2" },
+    { "valor": 8, "etiqueta": "ejes", "ref": "§6.5" },
+    { "valor": 10, "etiqueta": "dimensiones de madurez", "ref": "§4.3.6" },
+    { "valor": 7, "etiqueta": "niveles de IA", "ref": "§4.3.7" },
+    { "valor": 3, "etiqueta": "horizontes", "ref": "§9.2" },
+    { "valor": 9, "etiqueta": "principios éticos", "ref": "§11.1" },
+    { "valor": 5, "etiqueta": "criterios de priorización", "ref": "§9.1" },
+    { "texto": "2026–2030", "etiqueta": "período de la hoja de ruta", "ref": "§9" }
+  ],
+  "etapas": [
+    { "n": 1, "nombre": "Iniciación", "sec": "§3", "objetivo": "Establecer una comprensión común entre todas las partes interesadas sobre los objetivos estratégicos, las barreras y el contexto. Constituir la estructura organizativa para liderar la TD.", "entradas": ["Datos generales de la entidad y su proyección estratégica", "Legislación que regula su actividad", "Documentos rectores (ADC, Estrategia de IA, políticas vigentes)"], "salidas": ["Planteamiento de los problemas, enfocados y procesables", "Objetivos estratégicos revisados y alineados con la ADC", "Metas de mejora identificadas", "Estructura de TD constituida (comité, oficina, equipos de proyecto)", "Plan de trabajo inicial aprobado por la máxima dirección"] },
+    { "n": 2, "nombre": "Diagnóstico integral", "sec": "§4", "objetivo": "Establecer el grado de madurez de la TD identificando fortalezas, áreas de mejora, debilidades y riesgos, desde las dimensiones de personas, procesos, tecnología y datos.", "entradas": ["Información relevante de la entidad (organigrama, procesos, sistemas)", "Resultados de la Etapa 1"], "salidas": ["EDA actualizado con la caracterización completa", "Mapa de procesos", "Matrices de alineación estratégica", "Evaluación de madurez en 10 dimensiones", "Nivel actual en la Pirámide Funcional de IA", "Análisis DAFO y análisis de brechas"] },
+    { "n": 3, "nombre": "Análisis y definición", "sec": "§5", "objetivo": "Explorar los problemas desde diferentes perspectivas y definir las líneas estratégicas, las prioridades y la hoja de ruta para la TD y la introducción de la IA.", "entradas": ["EDA actualizado", "Resultados del diagnóstico integral", "Listado de soluciones nacionales identificadas por la UIC", "Catálogo de servicios digitales de la Administración Pública", "Referencias de buenas prácticas nacionales e internacionales"], "salidas": ["EDA con análisis de problemas y oportunidades", "Visión y objetivos estratégicos de TD", "Oportunidades de IA priorizadas por nivel de la Pirámide", "Hoja de ruta preliminar por horizonte", "Indicadores clave de desempeño (ICD)"] },
+    { "n": 4, "nombre": "Diseño de la propuesta", "sec": "§6", "objetivo": "Ofrecer una estrategia de TD integral que resuelva los problemas, tribute a los objetivos estratégicos y establezca el camino para incorporar la IA de forma progresiva.", "entradas": ["EDA actualizado", "Análisis de problemas, oportunidades y prioridades", "Hoja de ruta preliminar"], "salidas": ["EDA completo", "Estrategia de TD", "Estrategia de IA", "Hoja de ruta 2026–2030", "Modelo de gestión e implementación", "Sistema de indicadores y cuadro de mando integral"] }
+  ],
+  "dimensiones": [
+    { "n": 1, "corto": "Riesgos y cumplimiento", "nombre": "Gestión de riesgos y cumplimiento", "def": "Capacidad de la entidad para identificar, evaluar y mitigar riesgos asociados a la TD y al cumplimiento normativo." },
+    { "n": 2, "corto": "Valor con datos", "nombre": "Creación de valor con datos", "def": "Capacidad para utilizar los datos como activo estratégico en la generación de valor público." },
+    { "n": 3, "corto": "Estructura", "nombre": "Estructura organizativa", "def": "Adecuación de la estructura organizativa para impulsar la TD." },
+    { "n": 4, "corto": "Calidad de datos", "nombre": "Calidad de datos", "def": "Nivel de exactitud, integridad, consistencia y actualidad de los datos gestionados." },
+    { "n": 5, "corto": "Metadatos", "nombre": "Metadatos y clasificación", "def": "Existencia y calidad de los metadatos y de los sistemas de clasificación de la información." },
+    { "n": 6, "corto": "Seguridad", "nombre": "Seguridad y privacidad", "def": "Nivel de protección de los datos y sistemas ante amenazas internas y externas." },
+    { "n": 7, "corto": "Arq. de datos", "nombre": "Arquitectura de datos", "def": "Grado de definición e implementación de una arquitectura de datos institucional." },
+    { "n": 8, "corto": "Ciclo de vida", "nombre": "Gestión de ciclo de vida", "def": "Capacidad para gestionar los datos desde su creación hasta su disposición final." },
+    { "n": 9, "corto": "Auditoría", "nombre": "Auditoría e informes", "def": "Existencia de mecanismos de auditoría y generación de informes sobre la gestión de datos y TD." },
+    { "n": 10, "corto": "Cultura de datos", "nombre": "Cultura de datos", "def": "Grado de conciencia, actitud y prácticas del personal respecto al uso de datos en la toma de decisiones." }
+  ],
+  "metaPreset": [3, 4, 3, 4, 4, 3, 4, 4, 4, 4],
+  "datosDims": [2, 4, 5, 7, 8, 9, 10],
+  "bandas": [
+    { "id": "inicial", "nombre": "Inicial", "min": 0, "max": 30, "texto": "Hay mucho por construir. Empiece por la gobernanza y la calidad de los datos." },
+    { "id": "desarrollo", "nombre": "En desarrollo", "min": 30, "max": 60, "texto": "Existen bases. Consolide política de datos, catálogo y capacitación." },
+    { "id": "avanzado", "nombre": "Avanzado", "min": 60, "max": 85, "texto": "Su entidad está lista para pilotos de IA con supervisión humana." },
+    { "id": "maduro", "nombre": "Maduro", "min": 85, "max": 100, "texto": "Mantenga el ciclo de evaluación y avance hacia niveles superiores de la Pirámide." }
+  ],
+  "tresI": [
+    { "id": "integridad", "nombre": "Integridad", "def": "Calidad, exactitud, consistencia y actualidad de los datos; estructura." },
+    { "id": "integracion", "nombre": "Integración", "def": "Capacidad de intercambio fluido y seguro de datos entre sistemas (interoperabilidad)." },
+    { "id": "inteligencia", "nombre": "Inteligencia", "def": "Capacidad de transformar datos en información accionable para la toma de decisiones." }
+  ],
+  "piramide": [
+    { "n": 1, "codigo": "Pre-IA 1", "nombre": "Principiantes", "pre": true, "desc": "La entidad no ha iniciado actividades relacionadas con IA. Desconocimiento de las oportunidades y riesgos.", "ejemplos": [], "sec": "§4.3.7" },
+    { "n": 2, "codigo": "Pre-IA 2", "nombre": "Observadores", "pre": true, "desc": "La entidad monitorea el desarrollo de la IA pero no ha implementado soluciones. Existe conciencia inicial.", "ejemplos": [], "sec": "§4.3.7" },
+    { "n": 3, "codigo": "IA 1", "nombre": "Conversadores", "desc": "IA conversacional que responde preguntas y realiza interacciones básicas: asistentes conversacionales, chatbots y automatización de respuestas deterministas.", "ejemplos": ["Asistentes virtuales para trámites", "Chatbots de servicio al ciudadano", "Respuesta automatizada a consultas frecuentes"], "fase": "Pilotos 2028", "sec": "§4.3.7, §8.5" },
+    { "n": 4, "codigo": "IA 2", "nombre": "Pensadores", "desc": "IA que realiza razonamiento lógico, análisis contextual y apoyo a decisiones: detección de patrones y recomendaciones basadas en evidencia.", "ejemplos": ["Sistemas de apoyo a decisiones", "Análisis predictivo", "Detección de anomalías", "Optimización de recursos"], "fase": "Pilotos 2028", "sec": "§4.3.7, §8.5" },
+    { "n": 5, "codigo": "IA 3", "nombre": "Hacedores", "desc": "IA autónoma que ejecuta tareas sin supervisión continua. Automatización de flujos de trabajo complejos.", "ejemplos": ["Automatización inteligente de procesos", "Gestión autónoma de flujos de trabajo", "Orquestación de servicios"], "fase": "Escalamiento 2029–2030", "sec": "§4.3.7, §8.5" },
+    { "n": 6, "codigo": "IA 4", "nombre": "Creadores", "desc": "IA generativa que crea nuevos conocimientos, diseños y soluciones. Descubrimiento asistido por IA.", "ejemplos": ["Generación de informes automáticos", "Descubrimiento de patrones en datos", "Diseño de nuevos servicios públicos"], "fase": "Escalamiento 2029–2030", "sec": "§4.3.7, §8.5" },
+    { "n": 7, "codigo": "IA 5", "nombre": "Líderes", "desc": "IA como inteligencia institucional que coordina personas, procesos y sistemas en toda la organización.", "ejemplos": ["Gestión integrada de la organización", "Coordinación interinstitucional", "Planificación estratégica asistida por IA"], "sec": "§4.3.7, §8.5" }
+  ],
+  "ejes": [
+    { "n": 1, "nombre": "Marco normativo", "icono": "libro", "texto": "Actualización del marco legal e institucional para habilitar la TD y la IA." },
+    { "n": 2, "nombre": "Infraestructura, conectividad y acceso digital", "icono": "red", "texto": "Fortalecimiento de la infraestructura tecnológica y la conectividad." },
+    { "n": 3, "nombre": "Economía digital", "icono": "moneda", "texto": "Digitalización de servicios, trámites y procesos económicos." },
+    { "n": 4, "nombre": "Educación y cultura digital", "icono": "birrete", "texto": "Formación de capacidades digitales en todos los niveles de la organización." },
+    { "n": 5, "nombre": "Gobierno digital", "icono": "edificio", "texto": "Digitalización de la administración pública con el ciudadano en el centro." },
+    { "n": 6, "nombre": "Innovación", "icono": "bombilla", "texto": "Fomento de la innovación abierta y la mejora continua." },
+    { "n": 7, "nombre": "Ciberseguridad", "icono": "escudo", "texto": "Protección de sistemas, datos e infraestructuras críticas. Cumplir lo establecido en esta materia a nivel nacional." },
+    { "n": 8, "nombre": "Contenidos digitales", "icono": "pagina", "texto": "Generación y gestión de contenidos digitales de valor público." }
+  ],
+  "horizontes": [
+    { "id": "H1", "nombre": "Horizonte 1", "desde": 2026, "hasta": 2027, "titulo": "Construcción de capacidades habilitadoras", "texto": "Gobernanza de datos, infraestructura, capacitación, marco normativo y pilotos iniciales de IA (Conversadores y Pensadores)." },
+    { "id": "H2", "nombre": "Horizonte 2", "desde": 2028, "hasta": 2028, "titulo": "Integración y transformación de procesos", "texto": "Digitalización integral de procesos clave, pilotos de IA, integración de sistemas y automatización de flujos." },
+    { "id": "H3", "nombre": "Horizonte 3", "desde": 2029, "hasta": 2030, "titulo": "Optimización inteligente y consolidación", "texto": "Escalamiento de soluciones de IA, optimización inteligente de procesos y avance hacia niveles superiores de la Pirámide." }
+  ],
+  "fases": [
+    { "id": "F1", "nombre": "Fase 1", "desde": 2026, "hasta": 2027, "titulo": "Preparación y creación de capacidades", "objetivo": "Crear las condiciones habilitantes para la IA: gobernanza de datos, infraestructura, talento y marco normativo.", "acciones": ["Establecer la gobernanza de datos institucional", "Diagnosticar la calidad y disponibilidad de datos", "Capacitar en fundamentos de IA", "Definir principios éticos y de soberanía", "Identificar casos de uso piloto"] },
+    { "id": "F2", "nombre": "Fase 2", "desde": 2028, "hasta": 2028, "titulo": "Implementación de pilotos de IA", "objetivo": "Desarrollar proyectos piloto en áreas priorizadas para demostrar valor y generar capacidades.", "acciones": ["Implementar pilotos de nivel 1 y 2 (conversadores y pensadores)", "Evaluar resultados y documentar lecciones aprendidas", "Ajustar la estrategia según los resultados", "Escalar las soluciones exitosas"] },
+    { "id": "F3", "nombre": "Fase 3", "desde": 2029, "hasta": 2030, "titulo": "Escalamiento de la estrategia de IA", "objetivo": "Incorporar la IA como habilitador transversal de la TD, avanzando hacia niveles superiores de la Pirámide.", "acciones": ["Escalar soluciones validadas al resto de la organización", "Incorporar niveles 3 y 4 (hacedores y creadores)", "Establecer capacidades de IA sostenibles", "Evaluar impacto y ajustar rumbo"] }
+  ],
+  "capas": [
+    { "id": "C1", "nombre": "Capa 1", "desde": 2026, "hasta": 2027, "titulo": "Compromisos normativos e institucionales", "texto": "Marco normativo, ético y organizativo: políticas de datos, principios éticos, estructuras de gobierno y alineación con la Estrategia Nacional de IA." },
+    { "id": "C2", "nombre": "Capa 2", "desde": 2026, "hasta": 2028, "titulo": "Construcción de condiciones", "texto": "Capacidades habilitantes: infraestructura de datos, talento humano, plataformas, interoperabilidad y cultura organizacional." },
+    { "id": "C3", "nombre": "Capa 3", "desde": 2029, "hasta": 2030, "titulo": "Aplicación real de la IA", "texto": "Soluciones de IA en procesos reales, con impacto directo en eficiencia, calidad de servicios y toma de decisiones." }
+  ],
+  "hitos": [
+    { "id": "vigencia", "fecha": 2026.9, "etiqueta": "Vigencia: 24/11/2026", "texto": "La Resolución entra en vigor siete días después de su publicación (17/11/2026). Disposición Final Tercera." },
+    { "id": "evaluacion", "fecha": 2027.9, "etiqueta": "Evaluación de la Secretaría ≈11/2027", "texto": "En el plazo de un año desde la entrada en vigor, la Secretaría de Transformación Digital evalúa los resultados y actualiza la metodología. Disposición Final Segunda." }
+  ],
+  "datosPrimero": {
+    "bloques": [
+      { "id": "politica", "nombre": "Política de datos", "def": "Una política institucional de datos aprobada por la dirección: qué datos hay, quién responde por ellos y cómo se usan." },
+      { "id": "calidad", "nombre": "Estándares de calidad", "def": "Reglas de calidad, intercambio y seguridad de datos que toda área debe cumplir." },
+      { "id": "catalogos", "nombre": "Catálogos y metadatos", "def": "Un inventario donde cada conjunto de datos está descrito: qué contiene, de dónde viene, quién lo custodia." },
+      { "id": "interop", "nombre": "Interoperabilidad", "def": "Que los sistemas se entiendan entre sí, técnica y semánticamente, sin copiar datos a mano." },
+      { "id": "alfabetizacion", "nombre": "Alfabetización de datos", "def": "Personal capaz de leer, cuestionar y usar datos en su trabajo diario." },
+      { "id": "auditoria", "nombre": "Auditoría y trazabilidad", "def": "Mecanismos para saber de dónde salió cada dato y quién lo modificó." }
+    ],
+    "secs": ["§2.2", "§8.6", "§11.3"]
+  },
+  "principios": [
+    { "n": 1, "nombre": "Transparencia", "texto": "Los sistemas de IA deben ser comprensibles y explicables. Los ciudadanos tienen derecho a saber cuándo y cómo se utiliza la IA en las decisiones que les afectan." },
+    { "n": 2, "nombre": "Trazabilidad", "texto": "Garantiza un registro inmutable y auditable del origen de los datos y la lógica de cada decisión algorítmica." },
+    { "n": 3, "nombre": "Escalabilidad", "texto": "Asegura que la infraestructura pueda expandirse en volumen, diversidad de trámites y cobertura territorial sin degradar el rendimiento ni la equidad." },
+    { "n": 4, "nombre": "Equidad y no discriminación", "texto": "Los sistemas de IA no deben perpetuar ni amplificar sesgos existentes. Se garantiza igualdad de acceso y tratamiento." },
+    { "n": 5, "nombre": "Privacidad y protección de datos", "texto": "La IA debe respetar la privacidad de los ciudadanos y cumplir la legislación vigente en datos personales." },
+    { "n": 6, "nombre": "Supervisión humana", "texto": "Las decisiones críticas que afectan derechos de los ciudadanos deben mantener supervisión humana significativa." },
+    { "n": 7, "nombre": "Seguridad y robustez", "texto": "Los sistemas de IA deben ser seguros, confiables y resilientes ante ataques y fallos." },
+    { "n": 8, "nombre": "Beneficio social", "texto": "La IA debe orientarse al bienestar de la sociedad y la mejora de los servicios públicos." },
+    { "n": 9, "nombre": "Sostenibilidad", "texto": "El desarrollo e implementación de IA debe considerar su impacto ambiental y la eficiencia en el uso de recursos." }
+  ],
+  "soberania": ["Los datos de los ciudadanos y de la administración pública residirán en infraestructura nacional o regida por acuerdos soberanos.", "Los sistemas de IA utilizados deben permitir auditoría y control por parte del Estado cubano.", "Se priorizará el desarrollo de capacidades nacionales en IA.", "La transferencia de tecnología debe estar alineada con los intereses nacionales.", "Se fomentará la colaboración con universidades y centros de investigación cubanos."],
+  "gobierno": [
+    { "id": "comite", "nivel": "Estratégico", "nombre": "Comité de Transformación Digital", "sec": "§3.3, §10.2", "quien": "Presidido por la máxima autoridad del OACE o el territorio. Reporta periódicamente a la Secretaría Permanente de Transformación Digital.", "funciones": ["Aprobar la estrategia y sus actualizaciones", "Asignar recursos y presupuesto", "Evaluar el avance general", "Resolver conflictos y obstáculos", "Asegurar el compromiso institucional"] },
+    { "id": "oficina", "nivel": "Táctico", "nombre": "Oficina de Transformación Digital", "sec": "§3.3, §10.2", "quien": "Integrada por especialistas en tecnologías digitales, planificación estratégica, comunicación y recursos humanos.", "funciones": ["Coordinar la ejecución de la estrategia", "Gestionar el cuadro de mando integral", "Reportar avances al nivel estratégico", "Facilitar la comunicación entre niveles", "Identificar riesgos y oportunidades"] },
+    { "id": "equipos", "nivel": "Operativo", "nombre": "Equipos de proyecto", "sec": "§3.3, §10.2", "quien": "Equipos multidisciplinarios por cada eje o proyecto prioritario.", "funciones": ["Ejecutar las iniciativas planificadas", "Reportar avances y obstáculos", "Aplicar metodologías ágiles (Scrumban)", "Documentar lecciones aprendidas"] }
+  ],
+  "seguimiento": [
+    { "id": "semanal", "nombre": "Semanal", "dias": 7, "quien": "Equipos de proyecto", "instrumento": "Reporte de avances y obstáculos", "sec": "§10.4" },
+    { "id": "mensual", "nombre": "Mensual", "dias": 30, "quien": "Oficina de TD → Comité de TD", "instrumento": "Informe de la Oficina al Comité", "sec": "§10.4" },
+    { "id": "trimestral", "nombre": "Trimestral", "dias": 91, "quien": "Comité de TD", "instrumento": "Evaluación del avance de la estrategia y revisión de indicadores clave de desempeño", "sec": "§10.4, §12.1" },
+    { "id": "semestral", "nombre": "Semestral", "dias": 182, "quien": "Entidad", "instrumento": "Evaluación de madurez digital (10 dimensiones)", "sec": "§12.1" },
+    { "id": "anual", "nombre": "Anual", "dias": 365, "quien": "Comité de TD", "instrumento": "Revisión integral de la estrategia; nivel en la Pirámide Funcional de IA; encuesta de cultura digital; auditoría de cumplimiento de la hoja de ruta", "sec": "§10.4, §12.1" }
+  ],
+  "scrumban": ["Gestionar el trabajo en curso de manera visual.", "Adaptarse a cambios de prioridad sin perder el foco.", "Mantener ciclos de entrega regulares.", "Fomentar la mejora continua del equipo."],
+  "criterios": [
+    { "nombre": "Impacto estratégico", "texto": "Contribución al cumplimiento de la misión y objetivos." },
+    { "nombre": "Viabilidad técnica", "texto": "Existencia o factibilidad de las capacidades técnicas requeridas." },
+    { "nombre": "Dependencia funcional", "texto": "Relaciones de precedencia entre iniciativas." },
+    { "nombre": "Riesgos de implementación", "texto": "Complejidad, costo y riesgos asociados." },
+    { "nombre": "Generación de valor", "texto": "Beneficio esperado para la ciudadanía y la institución." }
+  ],
+  "documentos": [
+    { "nombre": "Expediente Digital de Arranque (EDA)", "texto": "Se inicia en la Etapa 2 y se completa en la Etapa 4. Reúne la caracterización de la entidad y los resultados del diagnóstico.", "sec": "§4.3.1, §6.6" },
+    { "nombre": "Diagnóstico integral", "texto": "Cultura digital, tecnología, procesos, alineación estratégica, madurez (10 dimensiones) y preparación para IA.", "sec": "§4.3, §4.4" },
+    { "nombre": "Estrategia de TD con IA integrada", "texto": "La Estrategia de IA es un componente de la estrategia de TD, no un documento separado.", "sec": "§6.7, §8.1" },
+    { "nombre": "Hoja de ruta 2026–2030", "texto": "Iniciativas organizadas por horizontes según los 5 criterios de priorización.", "sec": "§9" },
+    { "nombre": "Modelo de gestión e implementación", "texto": "Estructura de tres niveles, principios, ejecución con Scrumban y toma de decisiones.", "sec": "§10" },
+    { "nombre": "Cuadro de mando integral", "texto": "Consolida avance de proyectos, metas, riesgos, madurez y uso de recursos.", "sec": "§6.7, §10.5" }
+  ]
+}
