@@ -1,10 +1,10 @@
 {
-  "_editar": "SUSTITUIR USUARIO en hostname y repo por el usuario u organización real de GitHub.",
+  "_editar": "hostname y repo ya apuntan a malayibiri/consulta-ia. Si cambia de usuario, actualícelos aquí.",
   "nombre": "Consulta IA",
   "tagline": "La Resolución 24/2026, explicada simple. Evaluación y plan de IA y datos para su institución.",
   "titular": "Consultoría independiente en inteligencia artificial y datos",
   "base": "/consulta-ia/",
-  "hostname": "https://USUARIO.github.io/consulta-ia/",
-  "repo": "https://github.com/USUARIO/consulta-ia",
+  "hostname": "https://malayibiri.github.io/consulta-ia/",
+  "repo": "https://github.com/malayibiri/consulta-ia",
   "aviso": "Consulta IA es un servicio profesional independiente. Este sitio resume la Resolución 24/2026 con fines informativos y no es un canal oficial del MINCOM; ante cualquier discrepancia prevalece el texto publicado en la Gaceta Oficial de la República de Cuba."
 }
