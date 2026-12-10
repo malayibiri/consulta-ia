@@ -44,13 +44,16 @@ node -v   # v24.x
 | `npm ci` / `npm i` | instala dependencias |
 | `npm run validar` | valida los JSON de `docs/_data`; aborta con mensajes en español |
 | `npm run docs:dev` | valida + servidor local |
-| `npm run docs:build` | valida + build en `docs/.vitepress/dist` |
+| `npm run docs:build` | valida + build + genera `data/datos.json` y `sw.js` |
 | `npm run docs:preview` | sirve el build (comprobar bajo `/consulta-ia/`) |
+| `npm run iconos` | regenera los iconos placeholder de la PWA |
 | `npm run og` | regenera `docs/public/og.png` (sharp, 1200×630) |
 
 `docs:dev` y `docs:build` encadenan `validar`: si un JSON rompe el esquema, no hay build.
+`docs:build` termina con `scripts/generar-datos.mjs` y `scripts/generar-sw.mjs`; no editar
+`dist/data/datos.json` ni `dist/sw.js` a mano.
 
-## 5. Estado actual (snapshot 27-nov-2026)
+## 5. Estado actual (snapshot 9-dic-2026)
 
 Verificar antes de confiar; actualizar este bloque al cerrar hitos.
 
@@ -69,17 +72,23 @@ Verificar antes de confiar; actualizar este bloque al cerrar hitos.
   (`GacetaTexto`), además de los de portada y estructura.
 - **13 páginas de contenido** (14 HTML con `404`): `index.md`; las 8 de `resolucion/`;
   `servicios.md`, `referencias.md`, `contacto.md` y `fuente.md`.
-- QA local: build limpio; 417 enlaces internos y 58 anclas `§` sin roturas; 0 desbordamiento
+- **PWA**: `manifest.webmanifest`, iconos placeholder en `public/icons/`, `sw.js` generado
+  en cada build con precache del sitio. Registro solo en producción.
+- **Datos remotos**: `data/datos.json` generado desde `servicios.json` y `contacto.json`.
+  `theme/lib/datos-remotos.ts` actualiza el catálogo y el contacto en caliente, valida el
+  JSON y conserva la última copia buena si falla.
+- `sitio.json` apunta a `malayibiri/consulta-ia`.
+- QA local: build limpio; 321 enlaces internos y 68 anclas `§` sin roturas; 0 desbordamiento
   a 360/768/1440; claro/oscuro; teclado en G1/G3/G5; drawer del catálogo con hash, Esc y
   foco; `wa.me`, `t.me` y `mailto` con mensaje prerrellenado; `/fuente` con 65 anclas y
-  descarga.
+  descarga; PWA offline y actualización remota probadas; Lighthouse móvil 95–97/99/100.
 
-**Falta (bloquea la publicación)**
-- `sitio.json`: `hostname` y `repo` siguen con `USUARIO` (afecta a canonical, sitemap,
-  footer y `editLink`).
-- `contacto.json`: WhatsApp, Telegram y correo son de ejemplo. Cambiarlos antes de publicar.
+**Falta**
+- `contacto.json`: WhatsApp, Telegram y correo siguen siendo de ejemplo. Cambiarlos antes de
+  publicar.
 - Publicar en GitHub Pages y comprobar la URL real bajo `/consulta-ia/`.
-- Lighthouse móvil ≥ 90: pendiente de confirmar en este entorno (sin resultado fiable aún).
+- APK Android (Capacitor) y, más adelante, Play Store.
+- Sustituir el icono placeholder «IA» por el definitivo.
 
 ## 6. Mapa del repo
 
@@ -88,15 +97,17 @@ docs/
 ├─ index.md · servicios.md · referencias.md · contacto.md · fuente.md
 ├─ resolucion/  index · metodologia · diagnostico · piramide-ia · estrategia ·
 │              ia-responsable · seguimiento · glosario
-├─ public/  .nojekyll · favicon.svg · og.png · gaceta-24-2026.txt
+├─ public/  .nojekyll · favicon.svg · og.png · gaceta-24-2026.txt ·
+│            manifest.webmanifest · icons/*.png
 ├─ _data/   servicios.json · referencias.json · contacto.json · sitio.json · norma.json
 └─ .vitepress/
    ├─ config.mts
    └─ theme/
       ├─ index.ts · custom.css · Layout.vue
-      ├─ lib/data.ts
+      ├─ lib/data.ts · datos-remotos.ts · validar-paquete.mjs
       └─ components/*.vue
-scripts/  validar-datos.mjs · generar-og.mjs
+scripts/  validar-datos.mjs · datos-comunes.mjs · generar-datos.mjs ·
+          generar-sw.mjs · generar-iconos.mjs · generar-og.mjs
 ```
 
 ## 7. Arquitectura VitePress
@@ -118,6 +129,20 @@ Tema:
   `prefers-reduced-motion` y el contenido es visible sin JS (`getSSRProps`).
 - `Layout.vue` aporta el CTA de nav y `SiteFooter`; el salto a contenido se localiza con
   `themeConfig.skipToContentLabel`.
+
+### PWA y datos remotos
+
+- `docs/public/manifest.webmanifest` e `icons/` son la base de la PWA. El service worker
+  `sw.js` **no** se versiona: se genera en `docs/.vitepress/dist` después del build.
+- `theme/index.ts` registra el SW solo con `import.meta.env.PROD`; en `docs:dev` no hay SW.
+- `scripts/datos-comunes.mjs` arma `{ version, generado, servicios, contacto }`;
+  `scripts/generar-datos.mjs` lo escribe en `dist/data/datos.json`.
+- `config.mts` inyecta `__DATOS_VERSION__` y `__DATOS_GENERADO__` con `vite.define`.
+- `theme/lib/datos-remotos.ts` se monta desde `Layout.vue`: lee la caché local, pide el JSON
+  remoto por red (`cache: 'no-store'`), valida con `validar-paquete.mjs` y aplica los datos
+  sin recargar. Si falla, conserva la copia del build o la última caché buena.
+- `servicios` y `contacto` son objetos reactivos en `lib/data.ts`. No capture sus propiedades
+  en constantes de setup: use `computed` para que una actualización remota se refleje.
 
 Helpers (`theme/lib/data.ts`): `servicios`, `referencias`, `contacto`, `sitio`, `norma`,
 `serieGraficos`, `servicioPorId`, `estrella`, `anclaSec`, `urlSec`, `extraerSecs`,
@@ -153,6 +178,9 @@ Reglas:
    amplía el validador en el mismo commit.
 3. Las claves que empiezan con `_` (`_editar`) son notas para el dueño: no se renderizan ni
    se borran.
+4. `dist/data/datos.json` es generado: no se edita ni se commitea. La fuente sigue siendo
+   `docs/_data/servicios.json` y `contacto.json`. Al cambiar el esquema, actualice
+   `theme/lib/validar-paquete.mjs` y `scripts/validar-datos.mjs` en el mismo commit.
 
 ## 9. Sistema de diseño «Bandera»
 
@@ -210,6 +238,11 @@ URLs inventadas.
 7. `/fuente` renderiza el texto completo con anclas y descarga; glosario completo.
 8. Sin errores de consola; `reduced-motion` respetado; foco visible.
 9. Lighthouse móvil ≥ 90 en rendimiento, accesibilidad y buenas prácticas.
+10. PWA: `sw.js` se registra, precachea el sitio y una navegación directa funciona en modo
+    avión (incluido `/resolucion/`).
+11. Datos remotos: cambiar `servicios.json` o `contacto.json`, reconstruir y comprobar que el
+    sitio toma la versión nueva sin recompilar; un JSON inválido no borra la copia buena.
+12. `manifest.webmanifest`, iconos e instalación desde Chrome sin errores.
 
 ## 13. Reglas para agentes
 
@@ -219,6 +252,8 @@ URLs inventadas.
   `/fuente.html`, `/referencias.html`, `/resolucion/`, `/resolucion/piramide-ia.html`.
 - No añadas dependencias de UI, gráficos, fuentes por CDN ni analítica.
 - No actives `cleanUrls`, no cambies `base`, no rompas las URLs `.html`.
+- No edites `dist/sw.js` ni `dist/data/datos.json`: se generan en cada build. Los iconos
+  placeholder se sustituyen por archivos con el mismo nombre y tamaño.
 - Antes de decir «listo», ejecuta el QA del §12 y di qué comprobaste. Si algo falla, se
   arregla o se reporta; no se maquilla.
 - Commits en español, imperativo y acotados; no mezcles contenido con refactor.

@@ -4,14 +4,15 @@ Este sitio explica la Resolución 24/2026 del MINCOM y presenta sus servicios de
 Está hecho con VitePress y se publica solo en GitHub Pages cada vez que se guarda un cambio
 en la rama `main`. No necesita servidor ni base de datos.
 
-## 1. Antes de publicar: tres datos que debe cambiar
+## 1. Antes de publicar: datos pendientes
 
-1. **Su usuario de GitHub** en `docs/_data/sitio.json`, en los campos `hostname` y `repo`
-   (hoy dicen `USUARIO`).
-2. **Su contacto real** en `docs/_data/contacto.json`: `whatsapp` solo dígitos con prefijo de
+El usuario de GitHub ya está configurado en `docs/_data/sitio.json`
+(`hostname` y `repo` apuntan a `malayibiri/consulta-ia`). Falta:
+
+1. **Su contacto real** en `docs/_data/contacto.json`: `whatsapp` solo dígitos con prefijo de
    país (ejemplo `5351234567`), `telegram` sin `@`, `email` real. Es el único lugar donde se
-   definen los contactos; todo el sitio los toma de ahí.
-3. **Su nombre o marca**, si no es «Consulta IA», en `sitio.json` (`nombre`, `tagline`,
+   definen los contactos; todo el sitio los toma de ahí. Hoy tiene datos de prueba.
+2. **Su nombre o marca**, si no es «Consulta IA», en `sitio.json` (`nombre`, `tagline`,
    `titular`).
 
 Los archivos editables de `docs/_data/` se cambian con el lápiz de GitHub y el cambio se
@@ -52,6 +53,12 @@ npm run docs:preview
 
 Debe abrirlo en `http://localhost:4173/consulta-ia/` (el sitio vive bajo `/consulta-ia/`).
 
+El build también genera `data/datos.json` y `sw.js`. Para regenerar los iconos placeholder:
+
+```bash
+npm run iconos
+```
+
 ## 5. Publicar
 
 1. El repositorio debe llamarse `consulta-ia`.
@@ -76,3 +83,29 @@ El sitio es un servicio profesional independiente. Resume la Resolución 24/2026
 informativos y **no es un canal oficial del MINCOM**. Ante cualquier discrepancia prevalece
 el texto publicado en la Gaceta Oficial. El aviso se edita en `sitio.json` y se muestra en el
 pie de página.
+
+## 8. PWA y actualización de datos sin recompilar
+
+El sitio se puede instalar desde el navegador («Añadir a pantalla de inicio») y funciona sin
+conexión después de la primera visita. El service worker se genera solo en cada build; no se
+edita a mano.
+
+`servicios.json` y `contacto.json` también se publican como un paquete en
+`data/datos.json`. El sitio arranca con la copia incluida en el build y, si hay internet,
+busca una versión más nueva en:
+
+```text
+https://malayibiri.github.io/consulta-ia/data/datos.json
+```
+
+Para actualizar servicios o contacto:
+
+1. Edite el JSON en `docs/_data/`.
+2. Haga commit y push a `main`.
+3. Espere a que GitHub Pages publique el nuevo `data/datos.json`.
+4. El sitio y la futura app lo recogen al abrirse. No hay que recompilar ni reinstalar.
+
+Si el JSON remoto viene roto, se ignora y se conserva la última versión buena.
+
+Los iconos de la PWA están en `docs/public/icons/` y son un placeholder con las letras «IA».
+Se sustituyen por el icono definitivo conservando los mismos nombres y tamaños.
