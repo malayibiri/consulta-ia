@@ -109,7 +109,8 @@ h1, h2, h3 { font-weight: 800; letter-spacing: -0.015em; }
   opacity: 0.9; z-index: 3;
 }
 .VPNavBarTitle .title { color: #fff; font-weight: 800; letter-spacing: -0.01em; }
-.VPNavBarTitle .logo { height: 30px; }
+.VPNavBarTitle .title .marca-nav { margin-right: 10px; }
+@media (max-width: 374px) { .VPNavBarTitle .title .marca-nav { margin-right: 0; } }
 .VPNavBarMenuLink { color: #e4eaff !important; font-weight: 600; position: relative; }
 .VPNavBarMenuLink:hover { color: #fff !important; }
 .VPNavBarMenuLink.active { color: #fff !important; }
@@ -127,7 +128,7 @@ h1, h2, h3 { font-weight: 800; letter-spacing: -0.015em; }
 .VPLocalNav { top: var(--vp-nav-height); }
 .VPNavScreenMenuLink { color: #fff !important; }
 @media (max-width: 767px) { .cta-nav { padding: 7px 12px; font-size: 13px; margin-left: 0; } }
-@media (max-width: 374px) { .VPNavBarTitle .title span { display: none; } }
+@media (max-width: 374px) { .VPNavBarTitle .title > span:not(.marca) { display: none; } }
 
 /* Contenido de documentos más ancho (hay gráficos) */
 .VPDoc:not(.has-sidebar) .container, .VPDoc.has-sidebar.has-aside .content-container { max-width: 1100px; }
@@ -260,7 +261,7 @@ svg text { font-family: var(--vp-font-family-base); }
 /* Tablas largas: que ajusten el texto en vez de desbordar la página */
 .vp-doc table { table-layout: fixed; width: 100%; }
 .vp-doc th, .vp-doc td { overflow-wrap: anywhere; }
-/* QA: el sangrado a 100vw y la estrella del hero no deben crear scroll horizontal. */
+/* QA: el sangrado a 100vw y la marca del hero no deben crear scroll horizontal. */
 html, body { overflow-x: clip; }
 /* A 768 px el menú completo no cabe con el CTA; el contacto sigue en el menú y el pie. */
 @media (max-width: 959px) { .cta-nav { display: none; } }

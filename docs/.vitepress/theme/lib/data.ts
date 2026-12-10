@@ -35,18 +35,6 @@ export type Servicio = (typeof serviciosBase.servicios)[number]
 export const servicioPorId = (id: string): Servicio | undefined =>
   servicios.servicios.find((s) => s.id === id)
 
-/** Puntos de una estrella de 5 puntas. */
-export function estrella(cx: number, cy: number, R: number, rot = -90): string {
-  const r = R * 0.382
-  const pts: string[] = []
-  for (let i = 0; i < 10; i++) {
-    const a = ((rot + i * 36) * Math.PI) / 180
-    const rr = i % 2 ? r : R
-    pts.push(`${(cx + rr * Math.cos(a)).toFixed(2)},${(cy + rr * Math.sin(a)).toFixed(2)}`)
-  }
-  return pts.join(' ')
-}
-
 /** «§4.3.6» → «s-4-3-6» (ancla en /fuente). */
 export const anclaSec = (n: string) => 's-' + n.replace(/^§\s*/, '').trim().replace(/\./g, '-')
 export const urlSec = (n: string) => withBase(`/fuente.html#${anclaSec(n)}`)

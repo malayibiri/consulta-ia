@@ -1,15 +1,14 @@
 <script setup lang="ts">
 import { ref, onMounted, onBeforeUnmount } from 'vue'
 import { withBase } from 'vitepress'
-import { sitio, estrella, reducedMotion } from '../lib/data'
+import { sitio, reducedMotion } from '../lib/data'
 const marca = ref<HTMLElement>()
-const gigante = estrella(200, 200, 190)
 let raf = 0
 function onScroll() {
   if (raf) return
   raf = requestAnimationFrame(() => {
     raf = 0
-    if (marca.value) marca.value.style.transform = `translate3d(0, ${Math.min(window.scrollY, 700) * 0.18}px, 0) rotate(${window.scrollY * 0.02}deg)`
+    if (marca.value) marca.value.style.transform = `translate3d(0, ${Math.min(window.scrollY, 700) * 0.18}px, 0)`
   })
 }
 onMounted(() => { if (!reducedMotion()) window.addEventListener('scroll', onScroll, { passive: true }) })
@@ -19,11 +18,26 @@ onBeforeUnmount(() => { window.removeEventListener('scroll', onScroll); cancelAn
   <section class="hero" aria-labelledby="hero-t">
     <div class="aurora" aria-hidden="true"><i class="a1" /><i class="a2" /><i class="a3" /></div>
     <div class="grano" aria-hidden="true" />
-    <div ref="marca" class="estrella-marca" aria-hidden="true">
-      <svg viewBox="0 0 400 400"><polygon :points="gigante" fill="#fff" /></svg>
+    <div ref="marca" class="marca-agua" aria-hidden="true">
+      <svg viewBox="0 0 320 342">
+        <g fill="#fff" opacity="0.07">
+          <rect x="3" y="232" width="50" height="103" rx="2" />
+          <rect x="69" y="175" width="50" height="160" rx="2" />
+          <rect x="135" y="118" width="50" height="217" rx="2" />
+          <rect x="202" y="61" width="50" height="274" rx="2" />
+          <rect x="268" y="3" width="50" height="332" rx="2" />
+        </g>
+        <g fill="none" stroke="#fff" stroke-width="6" opacity="0.22">
+          <path d="M28 288 L95 229 L160 276 L160 173 L227 215 L227 120 L293 152 L293 61" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="28" cy="288" r="13" /><circle cx="95" cy="229" r="13" />
+          <circle cx="160" cy="276" r="13" /><circle cx="160" cy="173" r="13" />
+          <circle cx="227" cy="215" r="13" /><circle cx="227" cy="120" r="13" />
+          <circle cx="293" cy="152" r="13" /><circle cx="293" cy="61" r="13" />
+        </g>
+      </svg>
     </div>
     <div class="in">
-      <p class="kicker"><Estrella :size="26" /> {{ sitio.nombre }} · Resolución 24/2026 del MINCOM</p>
+      <p class="kicker"><Marca sello :size="30" /> {{ sitio.nombre }} · Resolución 24/2026 del MINCOM</p>
       <h1 id="hero-t">{{ sitio.titular }}</h1>
       <p class="sub">{{ sitio.tagline }}</p>
       <div class="cta">
@@ -51,8 +65,8 @@ onBeforeUnmount(() => { window.removeEventListener('scroll', onScroll); cancelAn
 @keyframes izq { to { transform: translate(-16vw, 10vh) scale(0.9); } }
 .grano { position: absolute; inset: 0; z-index: -1; opacity: 0.18; mix-blend-mode: overlay; pointer-events: none;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
-.estrella-marca { position: absolute; right: -6%; top: -8%; width: min(62vw, 640px); z-index: -1; opacity: 0.08; will-change: transform; }
-.estrella-marca svg { width: 100%; height: auto; display: block; }
+.marca-agua { position: absolute; right: -6%; top: -8%; width: min(62vw, 640px); z-index: -1; opacity: 0.9; will-change: transform; }
+.marca-agua svg { width: 100%; height: auto; display: block; }
 .in { max-width: 1180px; margin: 0 auto; }
 .kicker { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; color: #cfdaff; margin: 0 0 18px; }
 h1 { font-size: clamp(2.2rem, 6.2vw, 4.2rem); line-height: 1.04; font-weight: 800; letter-spacing: -0.03em; max-width: 920px; margin: 0 0 18px; color: #fff; border: 0; padding: 0; }
@@ -61,5 +75,6 @@ h1 { font-size: clamp(2.2rem, 6.2vw, 4.2rem); line-height: 1.04; font-weight: 80
 .pistas { display: flex; flex-wrap: wrap; gap: 10px 28px; list-style: none; padding: 0; margin: 0; font-size: 15px; color: #cfdaff; }
 .pistas li { padding: 0; margin: 0; }
 .pistas b { color: #fff; }
+@media (max-width: 1279px) { .marca-agua { display: none; } }
 @media (max-width: 640px) { .hero { padding: 56px 18px 64px; } }
 </style>
