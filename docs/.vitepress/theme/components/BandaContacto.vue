@@ -19,7 +19,7 @@ import { contacto, sitio, waUrl, tgUrl, mailUrl } from '../lib/data'
   </section>
 </template>
 <style scoped>
-.banda-contacto { margin: 56px calc(50% - 50vw) 0; width: 100vw; padding: 44px 24px; background: linear-gradient(120deg, var(--azul-noche), var(--azul-bandera)); color: #fff; position: relative; }
+.banda-contacto { margin: 56px calc(50% - 50vw) 0; width: auto; padding: 44px 24px; background: linear-gradient(120deg, var(--azul-noche), var(--azul-bandera)); color: #fff; position: relative; }
 .banda-contacto::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 10px; background: var(--rojo-bandera); }
 .in { max-width: 1100px; margin: 0 auto; display: flex; gap: 28px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
 h2 { margin: 0 0 6px !important; padding: 0; border: 0; font-size: 1.6rem; color: #fff; }

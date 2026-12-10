@@ -7,7 +7,6 @@ import { sitio, contacto } from '../lib/data'
     <Franjas />
     <div class="in">
       <div class="marca">
-        <Estrella :size="38" />
         <div><strong>{{ sitio.nombre }}</strong><span>{{ sitio.titular }}</span></div>
       </div>
       <nav aria-label="Pie de página" class="links">

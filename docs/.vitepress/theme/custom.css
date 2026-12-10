@@ -255,6 +255,11 @@ svg text { font-family: var(--vp-font-family-base); }
 /* Portada a sangre completa y bandas sin desbordamiento */
 .VPPage { padding: 0 !important; }
 .banda-contacto { width: auto; margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw); }
+/* Con barra lateral el artículo no está centrado: la banda se queda en su columna. */
+.VPDoc.has-aside .banda-contacto { width: 100%; margin-left: 0; margin-right: 0; }
+/* Tablas largas: que ajusten el texto en vez de desbordar la página */
+.vp-doc table { table-layout: fixed; width: 100%; }
+.vp-doc th, .vp-doc td { overflow-wrap: anywhere; }
 /* QA: el sangrado a 100vw y la estrella del hero no deben crear scroll horizontal. */
 html, body { overflow-x: clip; }
 /* A 768 px el menú completo no cabe con el CTA; el contacto sigue en el menú y el pie. */
