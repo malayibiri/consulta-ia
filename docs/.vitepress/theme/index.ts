@@ -5,6 +5,18 @@ import './custom.css'
 
 const comps = import.meta.glob('./components/*.vue', { eager: true }) as Record<string, { default: any }>
 
+// PWA: solo en el build de producción. En desarrollo se sirve sin service worker.
+if (import.meta.env.PROD && typeof window !== 'undefined' && 'serviceWorker' in navigator) {
+  const registrar = () => {
+    const base = import.meta.env.BASE_URL
+    navigator.serviceWorker
+      .register(`${base}sw.js`, { scope: base, updateViaCache: 'none' })
+      .catch(() => { /* sin service worker: el sitio sigue funcionando */ })
+  }
+  if (document.readyState === 'complete') registrar()
+  else window.addEventListener('load', registrar)
+}
+
 export default {
   extends: DefaultTheme,
   Layout,

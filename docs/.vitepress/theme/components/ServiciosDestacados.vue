@@ -1,7 +1,8 @@
 <script setup lang="ts">
+import { computed } from 'vue'
 import { withBase } from 'vitepress'
 import { servicios } from '../lib/data'
-const lista = servicios.servicios.filter((s) => s.destacado)
+const lista = computed(() => servicios.servicios.filter((s) => s.destacado))
 </script>
 <template>
   <div>

@@ -10,11 +10,13 @@ const ultimoFoco = ref<HTMLElement | null>(null)
 const cerrarBtn = ref<HTMLButtonElement>()
 const panel = ref<HTMLElement>()
 
-const tipos = servicios.tipos
-const horizons = servicios.horizontes
-const opcionesHor = Object.entries(horizons)
-  .filter(([id]) => id !== 'todos')
-  .map(([id, nombre]) => ({ id, nombre }))
+const tipos = computed(() => servicios.tipos)
+const horizons = computed(() => servicios.horizontes)
+const opcionesHor = computed(() =>
+  Object.entries(horizons.value)
+    .filter(([id]) => id !== 'todos')
+    .map(([id, nombre]) => ({ id, nombre }))
+)
 
 const lista = computed(() => {
   const t = q.value.trim().toLowerCase()

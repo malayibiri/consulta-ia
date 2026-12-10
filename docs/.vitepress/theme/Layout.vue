@@ -1,7 +1,10 @@
 <script setup lang="ts">
+import { onMounted } from 'vue'
 import DefaultTheme from 'vitepress/theme'
 import { withBase } from 'vitepress'
+import { iniciarDatosRemotos } from './lib/datos-remotos'
 const { Layout } = DefaultTheme
+onMounted(() => iniciarDatosRemotos())
 </script>
 
 <template>

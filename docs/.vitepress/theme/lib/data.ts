@@ -1,15 +1,36 @@
-import servicios from '../../../_data/servicios.json'
+import serviciosBase from '../../../_data/servicios.json'
 import referencias from '../../../_data/referencias.json'
-import contacto from '../../../_data/contacto.json'
+import contactoBase from '../../../_data/contacto.json'
 import sitio from '../../../_data/sitio.json'
 import norma from '../../../_data/norma.json'
+import { reactive } from 'vue'
 import { withBase } from 'vitepress'
 
-export { servicios, referencias, contacto, sitio, norma }
+// La copia inicial viene del build. Si hay un JSON remoto válido, se reemplaza en caliente.
+const clonar = <T>(v: T): T => JSON.parse(JSON.stringify(v))
+export const servicios = reactive(clonar(serviciosBase))
+export const contacto = reactive(clonar(contactoBase))
+export { referencias, sitio, norma }
+
+export const datosBase = {
+  version: __DATOS_VERSION__,
+  generado: __DATOS_GENERADO__
+}
+
+function reemplazar(destino: Record<string, any>, origen: Record<string, any>) {
+  for (const k of Object.keys(destino)) if (!(k in origen)) delete destino[k]
+  for (const [k, v] of Object.entries(origen)) destino[k] = v
+}
+
+/** Aplica un paquete remoto ya validado sin recargar la página. */
+export function aplicarDatos(d: { servicios: Record<string, any>; contacto: Record<string, any> }) {
+  reemplazar(servicios, d.servicios)
+  reemplazar(contacto, d.contacto)
+}
 
 export const serieGraficos = ['#2B6BFF', '#CF142B', '#F5A524', '#0E9F6E', '#12B5CB', '#7C4DFF', '#E23A8E', '#002A8F']
 
-export type Servicio = (typeof servicios.servicios)[number]
+export type Servicio = (typeof serviciosBase.servicios)[number]
 
 export const servicioPorId = (id: string): Servicio | undefined =>
   servicios.servicios.find((s) => s.id === id)

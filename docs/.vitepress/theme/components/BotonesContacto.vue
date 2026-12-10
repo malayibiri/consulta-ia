@@ -55,9 +55,9 @@ onBeforeUnmount(() => clearTimeout(t))
 
 <style scoped>
 .cont { margin: 18px 0 8px; }
-.sel { display: grid; gap: 6px; font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--texto-2); max-width: 520px; }
+.sel { display: grid; gap: 6px; font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--texto-2); max-width: 520px; min-width: 0; }
 .sel select { font: inherit; font-size: .95rem; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--texto); background: var(--bg-card);
-  border: 1px solid var(--borde); border-radius: 9px; padding: 10px 12px; }
+  border: 1px solid var(--borde); border-radius: 9px; padding: 10px 12px; width: 100%; min-width: 0; }
 .vista { margin: 14px 0; padding: 12px 14px; background: var(--bg-hundido); border-left: 4px solid var(--azul-bandera); border-radius: 0 8px 8px 0; font-size: .93rem; line-height: 1.5; }
 .vista span { display: block; font-size: 11px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--texto-2); margin-bottom: 3px; }
 .acciones { display: flex; flex-wrap: wrap; gap: 9px; margin: 16px 0 6px; }

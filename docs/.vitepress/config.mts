@@ -1,7 +1,9 @@
 import { defineConfig } from 'vitepress'
 import sitio from '../_data/sitio.json'
+import { generarPaquete } from '../../scripts/datos-comunes.mjs'
 
 const og = `${sitio.hostname}og.png`
+const datos = generarPaquete()
 
 export default defineConfig({
   lang: 'es-ES',
@@ -14,8 +16,19 @@ export default defineConfig({
   appearance: true,
   lastUpdated: true,
   sitemap: { hostname: sitio.hostname },
+  vite: {
+    define: {
+      __DATOS_VERSION__: JSON.stringify(datos.version),
+      __DATOS_GENERADO__: JSON.stringify(datos.generado)
+    }
+  },
   head: [
     ['meta', { name: 'theme-color', content: '#002A8F' }],
+    ['link', { rel: 'manifest', href: `${sitio.base}manifest.webmanifest` }],
+    ['link', { rel: 'apple-touch-icon', href: `${sitio.base}icons/icon-180.png` }],
+    ['meta', { name: 'mobile-web-app-capable', content: 'yes' }],
+    ['meta', { name: 'apple-mobile-web-app-capable', content: 'yes' }],
+    ['meta', { name: 'apple-mobile-web-app-title', content: sitio.nombre }],
     ['link', { rel: 'icon', type: 'image/svg+xml', href: `${sitio.base}favicon.svg` }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: sitio.nombre }],

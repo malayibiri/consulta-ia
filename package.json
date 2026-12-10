@@ -7,8 +7,9 @@
   "scripts": {
     "validar": "node scripts/validar-datos.mjs",
     "docs:dev": "npm run validar && vitepress dev docs",
-    "docs:build": "npm run validar && vitepress build docs",
+    "docs:build": "npm run validar && vitepress build docs && node scripts/generar-datos.mjs && node scripts/generar-sw.mjs",
     "docs:preview": "vitepress preview docs",
+    "iconos": "node scripts/generar-iconos.mjs",
     "og": "node scripts/generar-og.mjs"
   },
   "devDependencies": {
