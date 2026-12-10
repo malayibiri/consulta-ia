@@ -53,7 +53,8 @@ npm run docs:preview
 
 Debe abrirlo en `http://localhost:4173/consulta-ia/` (el sitio vive bajo `/consulta-ia/`).
 
-El build también genera `data/datos.json` y `sw.js`. Para regenerar los iconos placeholder:
+El build también genera `data/datos.json` y `sw.js`. Para regenerar los iconos de la app
+desde `docs/public/logo.svg`:
 
 ```bash
 npm run iconos
@@ -74,7 +75,7 @@ La primera vez, el Action necesita `package-lock.json` en el repositorio para `n
 npm run og
 ```
 
-Vuelve a crear `docs/public/og.png` (1200×630) con el color y la estrella de la marca. Se
+Vuelve a crear `docs/public/og.png` (1200×630) con el color y el logo de la marca. Se
 commitea el archivo generado.
 
 ## 7. Aviso legal
@@ -107,5 +108,5 @@ Para actualizar servicios o contacto:
 
 Si el JSON remoto viene roto, se ignora y se conserva la última versión buena.
 
-Los iconos de la PWA están en `docs/public/icons/` y son un placeholder con las letras «IA».
-Se sustituyen por el icono definitivo conservando los mismos nombres y tamaños.
+Los iconos de la PWA están en `docs/public/icons/` y se generan con `npm run iconos` a
+partir de `docs/public/logo.svg`. Si cambia el logo, regenere iconos y `og.png`.

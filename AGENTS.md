@@ -72,8 +72,8 @@ Verificar antes de confiar; actualizar este bloque al cerrar hitos.
   (`GacetaTexto`), además de los de portada y estructura.
 - **13 páginas de contenido** (14 HTML con `404`): `index.md`; las 8 de `resolucion/`;
   `servicios.md`, `referencias.md`, `contacto.md` y `fuente.md`.
-- **PWA**: `manifest.webmanifest`, iconos placeholder en `public/icons/`, `sw.js` generado
-  en cada build con precache del sitio. Registro solo en producción.
+- **PWA**: `manifest.webmanifest`, iconos generados desde `logo.svg` en `public/icons/`,
+  `sw.js` generado en cada build con precache del sitio. Registro solo en producción.
 - **Datos remotos**: `data/datos.json` generado desde `servicios.json` y `contacto.json`.
   `theme/lib/datos-remotos.ts` actualiza el catálogo y el contacto en caliente, valida el
   JSON y conserva la última copia buena si falla.
@@ -88,7 +88,6 @@ Verificar antes de confiar; actualizar este bloque al cerrar hitos.
   publicar.
 - Publicar en GitHub Pages y comprobar la URL real bajo `/consulta-ia/`.
 - APK Android (Capacitor) y, más adelante, Play Store.
-- Sustituir el icono placeholder «IA» por el definitivo.
 
 ## 6. Mapa del repo
 
@@ -97,7 +96,7 @@ docs/
 ├─ index.md · servicios.md · referencias.md · contacto.md · fuente.md
 ├─ resolucion/  index · metodologia · diagnostico · piramide-ia · estrategia ·
 │              ia-responsable · seguimiento · glosario
-├─ public/  .nojekyll · favicon.svg · og.png · gaceta-24-2026.txt ·
+├─ public/  .nojekyll · favicon.svg · logo.svg · og.png · gaceta-24-2026.txt ·
 │            manifest.webmanifest · icons/*.png
 ├─ _data/   servicios.json · referencias.json · contacto.json · sitio.json · norma.json
 └─ .vitepress/
@@ -107,7 +106,8 @@ docs/
       ├─ lib/data.ts · datos-remotos.ts · validar-paquete.mjs
       └─ components/*.vue
 scripts/  validar-datos.mjs · datos-comunes.mjs · generar-datos.mjs ·
-          generar-sw.mjs · generar-iconos.mjs · generar-og.mjs
+          generar-sw.mjs · generar-iconos.mjs · generar-og.mjs · marca.mjs
+design/   identidad.png · identidad.jpeg (fuente de la marca; no se publica)
 ```
 
 ## 7. Arquitectura VitePress
@@ -190,9 +190,13 @@ Tokens en `custom.css`, definidos para claro y oscuro: `--azul-bandera #002A8F`,
 `--gris-azulado #5A6478`, `--exito`/`--aviso`. Serie de gráficos en `serieGraficos`
 (8 tonos, siempre con etiqueta directa).
 
-- Marca: estrella blanca de 5 puntas sobre triángulo rojo (`Estrella.vue`, favicon, OG).
+- Marca: barras ascendentes con línea de tendencia y nodos rojos (`logo.svg`). Se usa en el
+  nav y en el arranque de la portada con `Marca.vue` (`sello` = fondo blanco redondeado,
+  `claro` = monocroma). El favicon es una reducción de 3 barras; los iconos de la PWA y la
+  tarjeta OG se generan desde `logo.svg` (`scripts/marca.mjs`). El diseño original está en
+  `design/identidad.png` (no se publica).
 - Divisor de secciones: 5 franjas (`Franjas.vue`). Hero: degradado + aurora + grano +
-  parallax suave de la estrella.
+  parallax suave de la marca.
 - Movimiento 150–300 ms; todo se desactiva con `prefers-reduced-motion`.
 - Contraste AA en ambos temas, foco visible, todo operable por teclado.
 
@@ -252,8 +256,8 @@ URLs inventadas.
   `/fuente.html`, `/referencias.html`, `/resolucion/`, `/resolucion/piramide-ia.html`.
 - No añadas dependencias de UI, gráficos, fuentes por CDN ni analítica.
 - No actives `cleanUrls`, no cambies `base`, no rompas las URLs `.html`.
-- No edites `dist/sw.js` ni `dist/data/datos.json`: se generan en cada build. Los iconos
-  placeholder se sustituyen por archivos con el mismo nombre y tamaño.
+- No edites `dist/sw.js` ni `dist/data/datos.json`: se generan en cada build. Los iconos de
+  la PWA se generan con `npm run iconos` desde `docs/public/logo.svg`.
 - Antes de decir «listo», ejecuta el QA del §12 y di qué comprobaste. Si algo falla, se
   arregla o se reporta; no se maquilla.
 - Commits en español, imperativo y acotados; no mezcles contenido con refactor.
