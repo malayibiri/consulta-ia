@@ -7,6 +7,7 @@ import { sitio, contacto } from '../lib/data'
     <Franjas />
     <div class="in">
       <div class="marca">
+        <Marca sello :size="56" />
         <div><strong>{{ sitio.nombre }}</strong><span>{{ sitio.titular }}</span></div>
       </div>
       <nav aria-label="Pie de página" class="links">
@@ -23,9 +24,9 @@ import { sitio, contacto } from '../lib/data'
   </footer>
 </template>
 <style scoped>
-.site-footer { background: var(--azul-noche); color: #c1cdee; margin-top: 0; }
+.site-footer { background: var(--azul-noche); color: #c1cdee; margin-top: 0; position: relative; z-index: 26; }
 .in { max-width: 1180px; margin: 0 auto; padding: 36px 24px 44px; display: grid; gap: 20px; }
-.marca { display: flex; align-items: center; gap: 12px; color: #fff; }
+.marca { display: flex; align-items: center; gap: 16px; color: #fff; }
 .marca div { display: flex; flex-direction: column; line-height: 1.25; }
 .marca span { font-size: 14px; color: #c1cdee; }
 .links { display: flex; flex-wrap: wrap; gap: 8px 22px; }
