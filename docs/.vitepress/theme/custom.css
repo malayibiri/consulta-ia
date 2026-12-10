@@ -102,6 +102,9 @@ h1, h2, h3 { font-weight: 800; letter-spacing: -0.015em; }
 .dark .VPNavBar:not(.has-sidebar):not(.home.top) { background-color: var(--azul-noche); }
 .VPNavBar .content-body, .VPNavBar.has-sidebar .content-body { background-color: var(--azul-profundo) !important; }
 .dark .VPNavBar .content-body, .dark .VPNavBar.has-sidebar .content-body { background-color: var(--azul-noche) !important; }
+/* Con barra lateral el título quedaba transparente sobre el fondo claro de la barra. */
+.VPNavBar.has-sidebar .title { background-color: var(--azul-profundo); }
+.dark .VPNavBar.has-sidebar .title { background-color: var(--azul-noche); }
 .VPNavBar .divider-line { background: transparent !important; }
 .VPNavBar::after {
   content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; pointer-events: none;
