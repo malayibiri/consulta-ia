@@ -190,13 +190,13 @@ Tokens en `custom.css`, definidos para claro y oscuro: `--azul-bandera #002A8F`,
 `--gris-azulado #5A6478`, `--exito`/`--aviso`. Serie de gráficos en `serieGraficos`
 (8 tonos, siempre con etiqueta directa).
 
-- Marca: barras ascendentes con línea de tendencia y nodos rojos (`logo.svg`). En el pie y la
-  tarjeta OG se usa invertida (`logo-invertido.svg`): barras blancas con línea y anillos en
-  negativo, para fondos oscuros y transparentes. En el nav y la portada va sobre ficha blanca
-  (`sello`), con los colores originales. `Marca.vue` expone `invertido`, `sello`
-  (fondo blanco redondeado) y `claro` (monocroma). El favicon es la marca completa sobre
-  ficha blanca; los iconos de la PWA se generan desde `logo.svg` y la tarjeta OG desde
-  `logo-invertido.svg` (`scripts/marca.mjs`). El diseño original está en
+- Marca: barras ascendentes con línea de tendencia y nodos rojos (`logo.svg`). En el nav va
+  sobre ficha blanca (`sello`), con los colores originales. En la portada (a la izquierda del
+  título), el pie y la tarjeta OG se usa invertida (`logo-invertido.svg`): barras blancas con
+  línea y anillos en negativo, para fondos oscuros y transparentes. `Marca.vue` expone
+  `invertido`, `sello` (fondo blanco redondeado) y `claro` (monocroma). El favicon es la marca
+  completa sobre ficha blanca; los iconos de la PWA se generan desde `logo.svg` y la tarjeta
+  OG desde `logo-invertido.svg` (`scripts/marca.mjs`). El diseño original está en
   `design/identidad.png` (no se publica).
 - Divisor de secciones: 5 franjas (`Franjas.vue`). Hero: degradado + aurora + grano +
   parallax suave de la marca.
