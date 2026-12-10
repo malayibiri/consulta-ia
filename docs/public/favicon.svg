@@ -1,16 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="t">
   <title id="t">Consulta IA</title>
-  <!-- Reducción de la marca para tamaños pequeños (pestañas). -->
   <rect width="64" height="64" rx="14" fill="#fff"/>
-  <g fill="#162C58">
-    <rect x="6.5" y="38" width="13.5" height="19" rx="1"/>
-    <rect x="25.25" y="23" width="13.5" height="34" rx="1"/>
-    <rect x="44" y="8" width="13.5" height="49" rx="1"/>
-  </g>
-  <path d="M13.25 44.5 L32 32.5 L32 27 L50.75 15.5" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <g>
-    <circle cx="13.25" cy="44.5" r="4.4" fill="#fff"/><circle cx="13.25" cy="44.5" r="2.3" fill="#C1203A"/>
-    <circle cx="32" cy="27" r="4.4" fill="#fff"/><circle cx="32" cy="27" r="2.3" fill="#C1203A"/>
-    <circle cx="50.75" cy="15.5" r="4.4" fill="#fff"/><circle cx="50.75" cy="15.5" r="2.3" fill="#C1203A"/>
+  <g transform="translate(7.7 6) scale(0.152)">
+    <g fill="#162C58">
+      <rect x="3" y="232" width="50" height="103" rx="2"/>
+      <rect x="69" y="175" width="50" height="160" rx="2"/>
+      <rect x="135" y="118" width="50" height="217" rx="2"/>
+      <rect x="202" y="61" width="50" height="274" rx="2"/>
+      <rect x="268" y="3" width="50" height="332" rx="2"/>
+    </g>
+    <path d="M28 288 L95 229 L160 276 L160 173 L227 215 L227 120 L293 152 L293 61"
+          fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <g>
+      <circle cx="28" cy="288" r="18" fill="#fff"/><circle cx="28" cy="288" r="10" fill="#C1203A"/>
+      <circle cx="95" cy="229" r="18" fill="#fff"/><circle cx="95" cy="229" r="10" fill="#162C58"/>
+      <circle cx="160" cy="276" r="18" fill="#fff"/><circle cx="160" cy="276" r="10" fill="#162C58"/>
+      <circle cx="160" cy="173" r="18" fill="#fff"/><circle cx="160" cy="173" r="10" fill="#C1203A"/>
+      <circle cx="227" cy="215" r="18" fill="#fff"/><circle cx="227" cy="215" r="10" fill="#162C58"/>
+      <circle cx="227" cy="120" r="18" fill="#fff"/><circle cx="227" cy="120" r="10" fill="#162C58"/>
+      <circle cx="293" cy="152" r="18" fill="#fff"/><circle cx="293" cy="152" r="10" fill="#162C58"/>
+      <circle cx="293" cy="61" r="18" fill="#fff"/><circle cx="293" cy="61" r="10" fill="#C1203A"/>
+    </g>
   </g>
 </svg>
