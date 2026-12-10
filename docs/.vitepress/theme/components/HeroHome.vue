@@ -37,7 +37,7 @@ onBeforeUnmount(() => { window.removeEventListener('scroll', onScroll); cancelAn
       </svg>
     </div>
     <div class="in">
-      <p class="kicker"><Marca invertido :size="38" /> {{ sitio.nombre }} · Resolución 24/2026 del MINCOM</p>
+      <p class="kicker"><Marca sello :size="38" /> {{ sitio.nombre }} · Resolución 24/2026 del MINCOM</p>
       <h1 id="hero-t">{{ sitio.titular }}</h1>
       <p class="sub">{{ sitio.tagline }}</p>
       <div class="cta">
