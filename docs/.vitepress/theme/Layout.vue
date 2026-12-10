@@ -10,7 +10,7 @@ onMounted(() => iniciarDatosRemotos())
 <template>
   <Layout>
     <template #nav-bar-title-before>
-      <Marca sello :size="30" class="marca-nav" />
+      <Marca invertido :size="34" class="marca-nav" />
     </template>
     <template #nav-bar-content-after>
       <a class="cta-nav" :href="withBase('/contacto.html')">Contactar</a>

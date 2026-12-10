@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 342" role="img" aria-labelledby="t">
+  <title id="t">Consulta IA</title>
+  <!-- Marca invertida: barras blancas con línea y anillos en negativo. -->
+  <defs>
+    <mask id="corte" maskUnits="userSpaceOnUse" x="0" y="0" width="320" height="342">
+      <rect width="320" height="342" fill="#fff"/>
+      <path d="M28 288 L95 229 L160 276 L160 173 L227 215 L227 120 L293 152 L293 61"
+            fill="none" stroke="#000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="#000">
+        <circle cx="28" cy="288" r="18"/><circle cx="95" cy="229" r="18"/>
+        <circle cx="160" cy="276" r="18"/><circle cx="160" cy="173" r="18"/>
+        <circle cx="227" cy="215" r="18"/><circle cx="227" cy="120" r="18"/>
+        <circle cx="293" cy="152" r="18"/><circle cx="293" cy="61" r="18"/>
+      </g>
+    </mask>
+  </defs>
+  <g fill="#fff" mask="url(#corte)">
+    <rect x="3" y="232" width="50" height="103" rx="2"/>
+    <rect x="69" y="175" width="50" height="160" rx="2"/>
+    <rect x="135" y="118" width="50" height="217" rx="2"/>
+    <rect x="202" y="61" width="50" height="274" rx="2"/>
+    <rect x="268" y="3" width="50" height="332" rx="2"/>
+  </g>
+  <g>
+    <circle cx="28" cy="288" r="10" fill="#C1203A"/><circle cx="95" cy="229" r="10" fill="#fff"/>
+    <circle cx="160" cy="276" r="10" fill="#fff"/><circle cx="160" cy="173" r="10" fill="#C1203A"/>
+    <circle cx="227" cy="215" r="10" fill="#fff"/><circle cx="227" cy="120" r="10" fill="#fff"/>
+    <circle cx="293" cy="152" r="10" fill="#fff"/><circle cx="293" cy="61" r="10" fill="#C1203A"/>
+  </g>
+</svg>

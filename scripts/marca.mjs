@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url'
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..')
 const logoSvg = readFileSync(join(raiz, 'docs', 'public', 'logo.svg'))
 const logoUri = `data:image/svg+xml;base64,${logoSvg.toString('base64')}`
+const logoInvertido = readFileSync(join(raiz, 'docs', 'public', 'logo-invertido.svg'))
 
 /** Radio del logo dentro del cuadrado: proporción del lado ocupada por el dibujo. */
 export const PROPORCION_LOGO = 320 / 342
@@ -24,4 +25,9 @@ export async function sello({ size, relleno = 0.74, fondo = '#ffffff', radio = 0
     width="${ancho.toFixed(2)}" height="${alto.toFixed(2)}" preserveAspectRatio="xMidYMid meet"/>
 </svg>`
   return sharp(Buffer.from(svg)).png().toBuffer()
+}
+
+/** Marca invertida (barras blancas, línea y anillos en negativo) para fondos oscuros. */
+export async function marcaInvertida({ alto }) {
+  return sharp(logoInvertido).resize({ height: alto }).png().toBuffer()
 }

@@ -7,7 +7,7 @@ import { sitio, contacto } from '../lib/data'
     <Franjas />
     <div class="in">
       <div class="marca">
-        <Marca sello :size="56" />
+        <Marca invertido :size="96" />
         <div><strong>{{ sitio.nombre }}</strong><span>{{ sitio.titular }}</span></div>
       </div>
       <nav aria-label="Pie de página" class="links">

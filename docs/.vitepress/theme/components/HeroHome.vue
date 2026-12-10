@@ -37,7 +37,7 @@ onBeforeUnmount(() => { window.removeEventListener('scroll', onScroll); cancelAn
       </svg>
     </div>
     <div class="in">
-      <p class="kicker"><Marca sello :size="30" /> {{ sitio.nombre }} · Resolución 24/2026 del MINCOM</p>
+      <p class="kicker"><Marca invertido :size="38" /> {{ sitio.nombre }} · Resolución 24/2026 del MINCOM</p>
       <h1 id="hero-t">{{ sitio.titular }}</h1>
       <p class="sub">{{ sitio.tagline }}</p>
       <div class="cta">
@@ -65,7 +65,7 @@ onBeforeUnmount(() => { window.removeEventListener('scroll', onScroll); cancelAn
 @keyframes izq { to { transform: translate(-16vw, 10vh) scale(0.9); } }
 .grano { position: absolute; inset: 0; z-index: -1; opacity: 0.18; mix-blend-mode: overlay; pointer-events: none;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
-.marca-agua { position: absolute; right: -6%; top: -8%; width: min(62vw, 640px); z-index: -1; opacity: 0.9; will-change: transform; }
+.marca-agua { position: absolute; right: -6%; top: -8%; width: min(68vw, 720px); z-index: -1; opacity: 0.9; will-change: transform; }
 .marca-agua svg { width: 100%; height: auto; display: block; }
 .in { max-width: 1180px; margin: 0 auto; }
 .kicker { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; color: #cfdaff; margin: 0 0 18px; }

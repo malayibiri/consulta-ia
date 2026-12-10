@@ -3,7 +3,7 @@ import sharp from 'sharp'
 import { writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { sello } from './marca.mjs'
+import { marcaInvertida } from './marca.mjs'
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..')
 const out = join(raiz, 'docs', 'public', 'og.png')
@@ -21,9 +21,9 @@ const fondo = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"
 <text x="470" y="430" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#C9D4F5">Evaluación y plan de IA y datos para su institución</text>
 ${franjas}</svg>`
 
-const marca = await sello({ size: 320, relleno: 0.76, radio: 0.22 })
+const marca = await marcaInvertida({ alto: 300 })
 const png = await sharp(Buffer.from(fondo))
-  .composite([{ input: marca, left: 90, top: 152 }])
+  .composite([{ input: marca, left: 100, top: 165 }])
   .png()
   .toBuffer()
 writeFileSync(out, png)

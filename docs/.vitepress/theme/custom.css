@@ -103,8 +103,8 @@ h1, h2, h3 { font-weight: 800; letter-spacing: -0.015em; }
 .VPNavBar .content-body, .VPNavBar.has-sidebar .content-body { background-color: var(--azul-profundo) !important; }
 .dark .VPNavBar .content-body, .dark .VPNavBar.has-sidebar .content-body { background-color: var(--azul-noche) !important; }
 /* Con barra lateral el título quedaba transparente sobre el fondo claro de la barra. */
-.VPNavBar.has-sidebar .title { background-color: var(--azul-profundo); }
-.dark .VPNavBar.has-sidebar .title { background-color: var(--azul-noche); }
+.VPNavBar.has-sidebar { background-color: var(--azul-profundo) !important; }
+.dark .VPNavBar.has-sidebar { background-color: var(--azul-noche) !important; }
 .VPNavBar .divider-line { background: transparent !important; }
 .VPNavBar::after {
   content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; pointer-events: none;
@@ -112,7 +112,7 @@ h1, h2, h3 { font-weight: 800; letter-spacing: -0.015em; }
   opacity: 0.9; z-index: 3;
 }
 .VPNavBarTitle .title { color: #fff; font-weight: 800; letter-spacing: -0.01em; }
-.VPNavBarTitle .title .marca-nav { margin-right: 10px; }
+.VPNavBarTitle .title .marca-nav { margin-right: 11px; }
 @media (max-width: 374px) { .VPNavBarTitle .title .marca-nav { margin-right: 0; } }
 .VPNavBarMenuLink { color: #e4eaff !important; font-weight: 600; position: relative; }
 .VPNavBarMenuLink:hover { color: #fff !important; }
