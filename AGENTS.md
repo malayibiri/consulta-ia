@@ -190,10 +190,12 @@ Tokens en `custom.css`, definidos para claro y oscuro: `--azul-bandera #002A8F`,
 `--gris-azulado #5A6478`, `--exito`/`--aviso`. Serie de gráficos en `serieGraficos`
 (8 tonos, siempre con etiqueta directa).
 
-- Marca: barras ascendentes con línea de tendencia y nodos rojos (`logo.svg`). Se usa en el
-  nav y en el arranque de la portada con `Marca.vue` (`sello` = fondo blanco redondeado,
-  `claro` = monocroma). El favicon es una reducción de 3 barras; los iconos de la PWA y la
-  tarjeta OG se generan desde `logo.svg` (`scripts/marca.mjs`). El diseño original está en
+- Marca: barras ascendentes con línea de tendencia y nodos rojos (`logo.svg`). En el sitio se
+  usa invertida (`logo-invertido.svg`): barras blancas con línea y anillos en negativo, para
+  fondos oscuros y transparentes. `Marca.vue` expone `invertido` (uso normal),
+  `sello` (fondo blanco redondeado, solo icono de app) y `claro` (monocroma). El favicon es
+  la marca completa sobre ficha blanca; los iconos de la PWA se generan desde `logo.svg` y la
+  tarjeta OG desde `logo-invertido.svg` (`scripts/marca.mjs`). El diseño original está en
   `design/identidad.png` (no se publica).
 - Divisor de secciones: 5 franjas (`Franjas.vue`). Hero: degradado + aurora + grano +
   parallax suave de la marca.
