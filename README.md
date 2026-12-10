@@ -109,5 +109,6 @@ Para actualizar servicios o contacto:
 Si el JSON remoto viene roto, se ignora y se conserva la última versión buena.
 
 Los iconos de la PWA están en `docs/public/icons/` y se generan con `npm run iconos` a
-partir de `docs/public/logo.svg` (la marca original sobre ficha blanca). El sitio usa
-`docs/public/logo-invertido.svg`; si cambia el logo, regenere iconos y `og.png`.
+partir de `docs/public/logo.svg` (la marca original sobre ficha blanca). El pie y la
+tarjeta OG usan `docs/public/logo-invertido.svg`; si cambia el logo, regenere iconos y
+`og.png`.
