@@ -37,18 +37,22 @@ onBeforeUnmount(() => { window.removeEventListener('scroll', onScroll); cancelAn
       </svg>
     </div>
     <div class="in">
-      <p class="kicker"><Marca sello :size="38" /> {{ sitio.nombre }} · Resolución 24/2026 del MINCOM</p>
-      <h1 id="hero-t">{{ sitio.titular }}</h1>
-      <p class="sub">{{ sitio.tagline }}</p>
-      <div class="cta">
-        <a class="btn btn-rojo" :href="withBase('/resolucion/')">Entender la norma</a>
-        <a class="btn btn-borde-claro" :href="withBase('/servicios.html')">Ver servicios</a>
+      <div class="titular">
+        <Marca invertido :size="168" class="marca-titulo" />
+        <div class="texto">
+          <h1 id="hero-t">{{ sitio.titular }}</h1>
+          <p class="sub">{{ sitio.tagline }}</p>
+          <div class="cta">
+            <a class="btn btn-rojo" :href="withBase('/resolucion/')">Entender la norma</a>
+            <a class="btn btn-borde-claro" :href="withBase('/servicios.html')">Ver servicios</a>
+          </div>
+          <ul class="pistas" aria-label="Datos clave">
+            <li><b class="num">24/11/2026</b> entra en vigor</li>
+            <li><b class="num">2026–2030</b> hoja de ruta</li>
+            <li><b>Primero los datos</b>, la IA después</li>
+          </ul>
+        </div>
       </div>
-      <ul class="pistas" aria-label="Datos clave">
-        <li><b class="num">24/11/2026</b> entra en vigor</li>
-        <li><b class="num">2026–2030</b> hoja de ruta</li>
-        <li><b>Primero los datos</b>, la IA después</li>
-      </ul>
     </div>
   </section>
 </template>
@@ -68,13 +72,19 @@ onBeforeUnmount(() => { window.removeEventListener('scroll', onScroll); cancelAn
 .marca-agua { position: absolute; right: -6%; top: -8%; width: min(68vw, 720px); z-index: -1; opacity: 0.9; will-change: transform; }
 .marca-agua svg { width: 100%; height: auto; display: block; }
 .in { max-width: 1180px; margin: 0 auto; }
-.kicker { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; color: #cfdaff; margin: 0 0 18px; }
+.titular { display: flex; align-items: flex-start; gap: clamp(24px, 3vw, 44px); }
+.texto { flex: 1 1 auto; min-width: 0; }
+.marca-titulo { margin-top: 6px; filter: drop-shadow(0 6px 24px rgba(5, 12, 35, 0.35)); }
 h1 { font-size: clamp(2.2rem, 6.2vw, 4.2rem); line-height: 1.04; font-weight: 800; letter-spacing: -0.03em; max-width: 920px; margin: 0 0 18px; color: #fff; border: 0; padding: 0; }
 .sub { font-size: clamp(1.05rem, 2vw, 1.35rem); max-width: 720px; color: #dbe5ff; margin: 0 0 30px; line-height: 1.5; }
 .cta { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 34px; }
 .pistas { display: flex; flex-wrap: wrap; gap: 10px 28px; list-style: none; padding: 0; margin: 0; font-size: 15px; color: #cfdaff; }
 .pistas li { padding: 0; margin: 0; }
 .pistas b { color: #fff; }
+@media (max-width: 900px) {
+  .titular { display: block; }
+  .marca-titulo { --lado: 116px !important; margin: 0 0 24px; }
+}
 @media (max-width: 1279px) { .marca-agua { display: none; } }
 @media (max-width: 640px) { .hero { padding: 56px 18px 64px; } }
 </style>
