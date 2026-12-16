@@ -20,7 +20,7 @@ const estados = servicios.estados_servicio as Record<string, string>
       <p class="desc">{{ l.descripcion }}</p>
 
       <div v-if="serviciosDe(l.id).length" class="ofertas">
-        <span class="lbl">Servicios disponibles</span>
+        <span class="lbl">Servicios de la línea</span>
         <ul>
           <li v-for="s in serviciosDe(l.id)" :key="s.id">
             <a :href="withBase('/servicios.html#' + s.id)"><b>{{ s.id }}</b> {{ s.nombre }}</a>
@@ -37,7 +37,7 @@ const estados = servicios.estados_servicio as Record<string, string>
             <span class="est">{{ estados[c.estado] }}<template v-if="c.nota"> · {{ c.nota }}</template></span>
           </li>
         </ul>
-        <p class="nota">Las capacidades «en preparación» no se ofrecen como paquete cerrado hasta definir metodología, alcance y capacidad de ejecución.</p>
+        <p class="nota">Las capacidades «en preparación» muestran áreas que se pueden trabajar, pero todavía no se venden como servicios cerrados porque falta definir metodología, alcance y capacidad de ejecución. Las capacidades «a medida» requieren diagnóstico y definición de alcance.</p>
       </div>
     </article>
   </div>
@@ -61,8 +61,10 @@ const estados = servicios.estados_servicio as Record<string, string>
 .caps li { display: grid; grid-template-columns: 10px 1fr; column-gap: 7px; font-size: .84rem; line-height: 1.35; align-items: baseline; }
 .caps .punto { width: 7px; height: 7px; border-radius: 50%; background: var(--azul-bandera); }
 .caps li.en_preparacion .punto { background: var(--borde); border: 1px solid var(--texto-2); }
+.caps li.a_medida .punto { background: #7c4dff; }
 .caps .est { grid-column: 2; font-size: .74rem; color: var(--texto-2); }
 .caps li.disponible .nom { font-weight: 600; }
+.caps li.a_medida .nom { font-weight: 600; }
 .caps .nota { margin: 8px 0 0; font-size: .76rem; line-height: 1.45; color: var(--texto-2); border-left: 3px solid var(--borde); padding-left: 8px; }
 .compacto .linea { padding: 14px 16px; }
 </style>

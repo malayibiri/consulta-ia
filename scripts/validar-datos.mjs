@@ -24,7 +24,7 @@ const con = leer('contacto.json')
 const sit = leer('sitio.json')
 const fuentes = leer('fuentes.json')
 const matriz = leer('matriz.json')
-const sectores = leer('sectores.json')
+const ambitos = leer('ambitos.json')
 const metodo = leer('metodologia.json')
 
 if (metodo) {
@@ -66,19 +66,21 @@ if (fuentes) {
   }
 }
 
-// Sectores
-const idsSector = new Set()
-if (sectores) {
-  if (!Array.isArray(sectores.sectores) || !sectores.sectores.length) err('sectores.json: «sectores» debe ser una lista con al menos un sector.')
-  for (const [i, s] of (sectores.sectores || []).entries()) {
-    const c = `sectores.json → sector #${i + 1} (${s.id || 'sin id'})`
-    if (!noVacio(s.id)) err(`${c}: falta «id».`)
-    else if (idsSector.has(s.id)) err(`${c}: el id «${s.id}» está repetido.`)
-    idsSector.add(s.id)
-    for (const k of ['nombre', 'corto', 'ruta', 'resumen'])
-      if (!noVacio(s[k])) err(`${c}: falta «${k}».`)
-    if (!lista(s.marcos)) err(`${c}: «marcos» debe ser una lista no vacía.`)
-    else for (const id of s.marcos)
+// Ámbitos de aplicación
+const idsAmbito = new Set()
+if (ambitos) {
+  if (!Array.isArray(ambitos.ambitos) || !ambitos.ambitos.length)
+    err('ambitos.json: «ambitos» debe ser una lista con al menos un ámbito.')
+  for (const [i, a] of (ambitos.ambitos || []).entries()) {
+    const c = `ambitos.json → ámbito #${i + 1} (${a.id || 'sin id'})`
+    if (!noVacio(a.id)) err(`${c}: falta «id».`)
+    else if (idsAmbito.has(a.id)) err(`${c}: el id «${a.id}» está repetido.`)
+    idsAmbito.add(a.id)
+    for (const k of ['nombre', 'corto', 'ruta', 'resumen', 'encuadre'])
+      if (!noVacio(a[k])) err(`${c}: falta «${k}».`)
+    for (const k of ['incluye', 'problemas', 'oportunidades', 'servicios', 'marcos'])
+      if (!lista(a[k])) err(`${c}: «${k}» debe ser una lista con al menos un elemento.`)
+    for (const id of a.marcos || [])
       if (!idsFuente.has(id)) err(`${c}: el marco «${id}» no existe en fuentes.json.`)
   }
 }
@@ -118,13 +120,23 @@ if (serv) {
     if (!noVacio(s.duracion)) err(`${c}: falta «duracion».`)
     if (!noVacio(s.esfuerzo)) err(`${c}: falta «esfuerzo».`)
     if (!noVacio(s.modalidad)) err(`${c}: falta «modalidad».`)
-    for (const k of ['incluye', 'entregables', 'secciones_norma', 'sectores', 'problemas', 'capacidades', 'marcos'])
+    for (const k of ['incluye', 'entregables', 'problemas', 'capacidades', 'marcos', 'ambitos'])
       if (!lista(s[k])) err(`${c}: «${k}» debe ser una lista con al menos un elemento.`)
-    for (const id of s.sectores || [])
-      if (!idsSector.has(id)) err(`${c}: el sector «${id}» no existe en sectores.json.`)
+    if (!Array.isArray(s.secciones_norma)) err(`${c}: «secciones_norma» debe ser una lista, aunque sea vacía.`)
+    if (!Array.isArray(s.prerrequisitos)) err(`${c}: «prerrequisitos» debe ser una lista, aunque sea vacía.`)
+    if (s.modalidades !== undefined && !lista(s.modalidades)) err(`${c}: «modalidades» debe ser una lista no vacía.`)
+    if (s.tecnologias !== undefined && !lista(s.tecnologias)) err(`${c}: «tecnologias» debe ser una lista no vacía.`)
+    if (s.alcance !== undefined && !noVacio(s.alcance)) err(`${c}: «alcance» no puede estar vacío.`)
+    if (s.estado === 'a_medida' && !noVacio(s.alcance)) err(`${c}: un servicio «a_medida» debe indicar su «alcance».`)
+    if (s.estado === 'a_medida' && !lista(s.modalidades)) err(`${c}: un servicio «a_medida» debe declarar sus «modalidades».`)
+    for (const id of s.ambitos || [])
+      if (!idsAmbito.has(id)) err(`${c}: el ámbito «${id}» no existe en ambitos.json.`)
     for (const id of s.marcos || [])
       if (!idsFuente.has(id)) err(`${c}: el marco «${id}» no existe en fuentes.json.`)
   }
+  for (const a of ambitos?.ambitos || [])
+    for (const id of a.servicios || [])
+      if (!idsServicio.has(id)) err(`ambitos.json → ámbito ${a.id}: el servicio «${id}» no existe en servicios.json.`)
   for (const r of serv.rutas || []) {
     for (const p of r.pasos || [])
       if (!idsServicio.has(p)) err(`servicios.json → ruta ${r.id}: el paso «${p}» no es un id de servicio existente.`)

@@ -49,12 +49,11 @@
       "prerrequisitos": [],
       "destacado": false,
       "linea": "L1",
-      "sectores": [
+      "ambitos": [
         "administracion-publica",
-        "empresas-estatales",
-        "mipymes",
-        "cooperativas",
-        "universidades"
+        "empresas-economicas",
+        "educacion-ciencia",
+        "salud-servicios-sociales"
       ],
       "problemas": [
         "No está claro qué exige la norma ni por dónde empezar",
@@ -105,12 +104,11 @@
       "prerrequisitos": [],
       "destacado": true,
       "linea": "L1",
-      "sectores": [
+      "ambitos": [
         "administracion-publica",
-        "empresas-estatales",
-        "mipymes",
-        "cooperativas",
-        "universidades"
+        "empresas-economicas",
+        "educacion-ciencia",
+        "salud-servicios-sociales"
       ],
       "problemas": [
         "No existe línea base de madurez ni de preparación para IA",
@@ -166,12 +164,11 @@
       "prerrequisitos": [],
       "destacado": false,
       "linea": "L1",
-      "sectores": [
+      "ambitos": [
         "administracion-publica",
-        "empresas-estatales",
-        "mipymes",
-        "cooperativas",
-        "universidades"
+        "empresas-economicas",
+        "educacion-ciencia",
+        "salud-servicios-sociales"
       ],
       "problemas": [
         "Hay múltiples sistemas y registros duplicados",
@@ -230,12 +227,11 @@
       ],
       "destacado": true,
       "linea": "L1",
-      "sectores": [
+      "ambitos": [
         "administracion-publica",
-        "empresas-estatales",
-        "mipymes",
-        "cooperativas",
-        "universidades"
+        "empresas-economicas",
+        "educacion-ciencia",
+        "salud-servicios-sociales"
       ],
       "problemas": [
         "No hay estrategia de IA integrada a la estrategia de transformación digital",
@@ -292,12 +288,11 @@
       ],
       "destacado": false,
       "linea": "L2",
-      "sectores": [
+      "ambitos": [
         "administracion-publica",
-        "empresas-estatales",
-        "mipymes",
-        "cooperativas",
-        "universidades"
+        "empresas-economicas",
+        "educacion-ciencia",
+        "salud-servicios-sociales"
       ],
       "problemas": [
         "Los datos no tienen dueño, catálogo ni reglas comunes",
@@ -350,12 +345,11 @@
       "prerrequisitos": [],
       "destacado": true,
       "linea": "L4",
-      "sectores": [
+      "ambitos": [
         "administracion-publica",
-        "empresas-estatales",
-        "mipymes",
-        "cooperativas",
-        "universidades"
+        "empresas-economicas",
+        "educacion-ciencia",
+        "salud-servicios-sociales"
       ],
       "problemas": [
         "El personal no tiene competencias digitales homogéneas",
@@ -410,12 +404,11 @@
       ],
       "destacado": false,
       "linea": "L3",
-      "sectores": [
+      "ambitos": [
         "administracion-publica",
-        "empresas-estatales",
-        "mipymes",
-        "cooperativas",
-        "universidades"
+        "empresas-economicas",
+        "educacion-ciencia",
+        "salud-servicios-sociales"
       ],
       "problemas": [
         "Se quiere demostrar valor con un caso acotado antes de escalar",
@@ -469,12 +462,11 @@
       ],
       "destacado": false,
       "linea": "L4",
-      "sectores": [
+      "ambitos": [
         "administracion-publica",
-        "empresas-estatales",
-        "mipymes",
-        "cooperativas",
-        "universidades"
+        "empresas-economicas",
+        "educacion-ciencia",
+        "salud-servicios-sociales"
       ],
       "problemas": [
         "La estrategia no se revisa ni se actualiza",
@@ -492,6 +484,88 @@
       ],
       "modalidad": "Remoto con revisión periódica",
       "estado": "disponible"
+    },
+    {
+      "id": "S8",
+      "nombre": "Repositorios institucionales de documentos y datos",
+      "tipo": "implementacion",
+      "horizonte": "todos",
+      "tagline": "Repositorios documentales, repositorios de datos y modernización de plataformas existentes, con metadatos interoperables y preservación.",
+      "descripcion": "Implementación, configuración y modernización de repositorios institucionales en tres modalidades: repositorios documentales e institucionales (publicaciones científicas, tesis y trabajos académicos, informes técnicos, documentos institucionales, materiales docentes, libros, colecciones digitales y documentos históricos o patrimoniales); repositorios de datos (datos de investigación, experimentales, estadísticos, de proyectos, colecciones estructuradas, datos abiertos institucionales y documentación asociada); y modernización e integración de repositorios o bibliotecas digitales existentes. Un repositorio documental, un repositorio de datos, un catálogo de datos, un sistema de gestión documental y una biblioteca digital son conceptos distintos: el alcance se define después de diagnosticar necesidades, sistemas y colecciones. La selección de plataforma depende de requisitos funcionales, técnicos, institucionales y de preservación.",
+      "para_quien": "Instituciones y organizaciones que necesitan crear, ordenar, migrar o modernizar un repositorio documental o de datos, o integrar plataformas y colecciones existentes.",
+      "duracion": "Según diagnóstico y alcance",
+      "esfuerzo": "A cotizar por días-esfuerzo",
+      "alcance": "Implementación, configuración y modernización de repositorios institucionales. Incluye diagnóstico de necesidades y sistemas, arquitectura de información, definición de comunidades y colecciones, modelado de tipos documentales, diseño de metadatos, selección o ajuste de plataforma, migración e ingesta, usuarios y permisos, identificadores persistentes cuando corresponda, interoperabilidad, búsqueda, versiones y procedencia, preservación digital, capacitación y documentación. No presupone que una única plataforma cubra todas las necesidades ni que un repositorio esté automáticamente preparado como base de conocimiento para IA.",
+      "incluye": [
+        "Diagnóstico de necesidades, sistemas y colecciones existentes",
+        "Diseño de arquitectura de información y definición de comunidades y colecciones",
+        "Modelado de tipos documentales y diseño de metadatos",
+        "Selección y configuración de plataformas abiertas según requisitos",
+        "Migración e ingestión de contenidos",
+        "Gestión de usuarios, roles y permisos",
+        "Identificadores persistentes cuando corresponda",
+        "Interoperabilidad y protocolos de intercambio de metadatos",
+        "Búsqueda y recuperación de información",
+        "Control de versiones y procedencia",
+        "Políticas de preservación digital",
+        "Capacitación y documentación técnica"
+      ],
+      "entregables": [
+        "Diagnóstico de necesidades y definición de alcance",
+        "Diseño de arquitectura de información, colecciones y metadatos",
+        "Repositorio configurado o modernizado y funcionando",
+        "Plan de migración e ingesta ejecutado",
+        "Políticas de preservación y documentación técnica",
+        "Manuales y capacitación al equipo institucional"
+      ],
+      "secciones_norma": [],
+      "prerrequisitos": [
+        "Designación de un responsable institucional",
+        "Acceso a sistemas, colecciones y documentación existente",
+        "Definición de políticas de publicación, acceso y preservación (pueden elaborarse durante el proyecto)"
+      ],
+      "destacado": true,
+      "linea": "L2",
+      "ambitos": [
+        "administracion-publica",
+        "empresas-economicas",
+        "educacion-ciencia",
+        "salud-servicios-sociales"
+      ],
+      "problemas": [
+        "La producción documental o científica está dispersa y sin metadatos homogéneos",
+        "Los repositorios o bibliotecas digitales existentes no interoperan o requieren modernización",
+        "Los documentos y datos no se preservan ni se pueden localizar y reutilizar de forma confiable",
+        "Se quiere reutilizar documentación institucional sin confundir repositorio con base de conocimiento lista para IA"
+      ],
+      "capacidades": [
+        "Arquitectura de información",
+        "Diseño de metadatos y vocabularios controlados",
+        "Selección y configuración de plataformas abiertas",
+        "Migración e ingesta de contenidos",
+        "Preservación digital e interoperabilidad"
+      ],
+      "marcos": [
+        "dublin-core",
+        "datacite",
+        "dcat",
+        "oai-pmh",
+        "fair"
+      ],
+      "modalidad": "A medida: presencial, remoto o mixto según el proyecto",
+      "modalidades": [
+        "Repositorios documentales e institucionales",
+        "Repositorios de datos",
+        "Modernización e integración de repositorios existentes"
+      ],
+      "tecnologias": [
+        "DSpace",
+        "InvenioRDM",
+        "CKAN",
+        "Herramientas abiertas de migración y validación (OpenRefine, entre otras)"
+      ],
+      "nota_tecnologias": "Las plataformas no son intercambiables ni existe una tecnología universal. DSpace, InvenioRDM y CKAN son ejemplos a evaluar según el tipo de repositorio y los requisitos; la selección final se justifica en el diagnóstico.",
+      "estado": "a_medida"
     }
   ],
   "rutas": [
@@ -521,7 +595,8 @@
   ],
   "estados_servicio": {
     "disponible": "Disponible",
-    "en_preparacion": "En preparación"
+    "en_preparacion": "En preparación",
+    "a_medida": "A medida"
   },
   "lineas": [
     {
@@ -540,6 +615,11 @@
           "servicio": "S2"
         },
         {
+          "nombre": "Diagnóstico de preparación para IA",
+          "estado": "disponible",
+          "servicio": "S1"
+        },
+        {
           "nombre": "Evaluación de procesos",
           "estado": "en_preparacion"
         },
@@ -552,6 +632,10 @@
           "estado": "en_preparacion"
         },
         {
+          "nombre": "Estrategias de gestión de datos",
+          "estado": "en_preparacion"
+        },
+        {
           "nombre": "Estrategias de IA",
           "estado": "disponible",
           "servicio": "S3"
@@ -560,6 +644,11 @@
           "nombre": "Hojas de ruta",
           "estado": "disponible",
           "servicio": "S3"
+        },
+        {
+          "nombre": "Priorización de automatización",
+          "estado": "en_preparacion",
+          "nota": "Se aborda dentro de S3"
         }
       ]
     },
@@ -582,12 +671,44 @@
           "estado": "en_preparacion"
         },
         {
-          "nombre": "Calidad de datos",
+          "nombre": "Modelado y arquitectura de datos",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Calidad y normalización de datos",
           "estado": "en_preparacion"
         },
         {
           "nombre": "Gestión documental",
           "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Metadatos y catálogos de datos",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Repositorios documentales e institucionales",
+          "estado": "a_medida",
+          "servicio": "S8"
+        },
+        {
+          "nombre": "Repositorios de datos",
+          "estado": "a_medida",
+          "servicio": "S8"
+        },
+        {
+          "nombre": "Modernización e integración de repositorios existentes",
+          "estado": "a_medida",
+          "servicio": "S8"
+        },
+        {
+          "nombre": "Bibliotecas digitales y gestión de colecciones",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Preservación digital",
+          "estado": "a_medida",
+          "servicio": "S8"
         },
         {
           "nombre": "Gestión del conocimiento",
@@ -620,6 +741,16 @@
           "nota": "Como piloto de alcance cerrado"
         },
         {
+          "nombre": "Despliegue local de modelos abiertos",
+          "estado": "disponible",
+          "servicio": "S6",
+          "nota": "Como parte de pilotos S6"
+        },
+        {
+          "nombre": "Integración de modelos de lenguaje",
+          "estado": "en_preparacion"
+        },
+        {
           "nombre": "Asistentes inteligentes",
           "estado": "en_preparacion",
           "nota": "Se aborda en pilotos S6"
@@ -634,6 +765,14 @@
         },
         {
           "nombre": "Procesamiento de documentos",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Automatización documental",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Extracción y clasificación de información",
           "estado": "en_preparacion"
         },
         {
@@ -656,7 +795,11 @@
       "descripcion": "Sostener la transformación: reglas, riesgos, ética, competencias, cambio y seguimiento.",
       "capacidades": [
         {
-          "nombre": "Gobierno de IA",
+          "nombre": "Gobernanza de IA",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Políticas y gestión de datos",
           "estado": "en_preparacion"
         },
         {
@@ -664,9 +807,24 @@
           "estado": "en_preparacion"
         },
         {
-          "nombre": "Ética y uso responsable",
+          "nombre": "Ética y uso responsable de la información",
           "estado": "en_preparacion",
           "nota": "Incluido como checklist en S3"
+        },
+        {
+          "nombre": "Capacitación para directivos",
+          "estado": "disponible",
+          "servicio": "S5"
+        },
+        {
+          "nombre": "Alfabetización digital y de datos",
+          "estado": "disponible",
+          "servicio": "S5"
+        },
+        {
+          "nombre": "Formación técnica en IA",
+          "estado": "disponible",
+          "servicio": "S5"
         },
         {
           "nombre": "Formación y sensibilización",
@@ -674,11 +832,24 @@
           "servicio": "S5"
         },
         {
+          "nombre": "Transferencia de conocimientos",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Acompañamiento institucional",
+          "estado": "en_preparacion"
+        },
+        {
           "nombre": "Gestión del cambio",
           "estado": "en_preparacion"
         },
         {
           "nombre": "Seguimiento y evaluación",
+          "estado": "disponible",
+          "servicio": "S7"
+        },
+        {
+          "nombre": "Mejora continua",
           "estado": "disponible",
           "servicio": "S7"
         }

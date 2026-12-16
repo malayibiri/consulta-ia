@@ -10,7 +10,7 @@ outline: deep
 La transformación digital no termina con el proyecto. Medimos resultados, revisamos riesgos, aprendemos y ajustamos la hoja de ruta. Sin este ciclo, la estrategia se queda en un documento.
 </EnSimple>
 
-> **Recomendación metodológica.** La Resolución 24/2026 tiene su propio sistema de seguimiento y control para la Administración Pública (§10.4, §12.1). Esta etapa se inspira en ese ciclo y lo adapta a organizaciones de otros sectores.
+> **Recomendación metodológica.** La Resolución 24/2026 tiene su propio sistema de seguimiento y control para la Administración Pública (§10.4, §12.1). Esta etapa se inspira en ese ciclo y lo adapta a organizaciones de otros ámbitos.
 
 ## Objetivo
 

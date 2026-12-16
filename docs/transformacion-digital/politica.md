@@ -62,7 +62,7 @@ La Política resume los ocho ejes que la Agenda Digital desarrolla en detalle: m
 
 ## Relación con la Resolución 24/2026
 
-La Resolución 24/2026 retoma este marco cuando exige alinear la estrategia institucional con la Agenda Digital Cubana y la Estrategia Nacional de IA (§4.3.5, §6.5). No es una norma general para todos los actores económicos: su ámbito es la Administración Pública. Consulta IA usa la Política como referencia estratégica para acompañar también a otros sectores, sin convertirlas en obligaciones.
+La Resolución 24/2026 retoma este marco cuando exige alinear la estrategia institucional con la Agenda Digital Cubana y la Estrategia Nacional de IA (§4.3.5, §6.5). No es una norma general para todos los actores económicos: su ámbito es la Administración Pública. Consulta IA usa la Política como referencia estratégica para acompañar también a otros ámbitos, sin convertirlas en obligaciones.
 
 ## Fuentes
 

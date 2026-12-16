@@ -67,16 +67,15 @@ const sidebarMetodologia = [
   }
 ]
 
-const sidebarSectores = [
+const sidebarAmbitos = [
   {
-    text: 'Sectores de aplicación',
+    text: 'Ámbitos de aplicación',
     items: [
-      { text: 'Panorama', link: '/sectores/' },
-      { text: 'Administración Pública', link: '/sectores/administracion-publica.html' },
-      { text: 'Empresas estatales', link: '/sectores/empresas-estatales.html' },
-      { text: 'Empresas privadas y mipymes', link: '/sectores/empresas-privadas-mipymes.html' },
-      { text: 'Cooperativas', link: '/sectores/cooperativas.html' },
-      { text: 'Universidades y centros de investigación', link: '/sectores/universidades.html' }
+      { text: 'Panorama', link: '/ambitos/' },
+      { text: 'Administración pública', link: '/ambitos/administracion-publica.html' },
+      { text: 'Empresas y organizaciones económicas', link: '/ambitos/empresas-economicas.html' },
+      { text: 'Educación, ciencia e investigación', link: '/ambitos/educacion-ciencia.html' },
+      { text: 'Salud y servicios sociales', link: '/ambitos/salud-servicios-sociales.html' }
     ]
   }
 ]
@@ -110,7 +109,7 @@ export default defineConfig({
   title: sitio.nombre,
   titleTemplate: `:title · ${sitio.nombre}`,
   description:
-    'Consultoría en transformación digital, gestión de información e inteligencia artificial. Marcos nacionales, metodología de diagnóstico e implementación, servicios por líneas y sectores de aplicación.',
+    'Consultoría en transformación digital, gestión de información e inteligencia artificial. Marcos nacionales, metodología, servicios por líneas y ámbitos de aplicación.',
   base: sitio.base,
   cleanUrls: false,
   appearance: true,
@@ -144,10 +143,10 @@ export default defineConfig({
     siteTitle: sitio.nombre,
     nav: [
       { text: 'Inicio', link: '/' },
-      { text: 'Marcos', link: '/marcos/' },
-      { text: 'Metodología', link: '/metodologia/' },
       { text: 'Servicios', link: '/servicios.html' },
-      { text: 'Sectores', link: '/sectores/' },
+      { text: 'Metodología', link: '/metodologia/' },
+      { text: 'Ámbitos de aplicación', link: '/ambitos/' },
+      { text: 'Marcos de referencia', link: '/marcos/' },
       { text: 'Recursos', link: '/recursos/' },
       { text: 'Acerca de', link: '/acerca/' }
     ],
@@ -159,7 +158,8 @@ export default defineConfig({
       '/transformacion-digital/': sidebarMarcos,
       '/marcos/': sidebarMarcos,
       '/metodologia/': sidebarMetodologia,
-      '/sectores/': sidebarSectores,
+      '/ambitos/': sidebarAmbitos,
+      '/sectores/': sidebarAmbitos,
       '/recursos/': sidebarRecursos,
       '/acerca/': sidebarAcerca
     },

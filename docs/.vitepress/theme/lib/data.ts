@@ -5,7 +5,7 @@ import sitio from '../../../_data/sitio.json'
 import norma from '../../../_data/norma.json'
 import fuentes from '../../../_data/fuentes.json'
 import matriz from '../../../_data/matriz.json'
-import sectores from '../../../_data/sectores.json'
+import ambitos from '../../../_data/ambitos.json'
 import { reactive } from 'vue'
 import { withBase } from 'vitepress'
 
@@ -13,7 +13,7 @@ import { withBase } from 'vitepress'
 const clonar = <T>(v: T): T => JSON.parse(JSON.stringify(v))
 export const servicios = reactive(clonar(serviciosBase))
 export const contacto = reactive(clonar(contactoBase))
-export { referencias, sitio, norma, fuentes, matriz, sectores }
+export { referencias, sitio, norma, fuentes, matriz, ambitos }
 
 export const datosBase = {
   version: __DATOS_VERSION__,
@@ -42,9 +42,9 @@ export type Fuente = (typeof fuentes.fuentes)[number]
 export const fuentePorId = (id: string): Fuente | undefined =>
   fuentes.fuentes.find((f) => f.id === id)
 
-export type Sector = (typeof sectores.sectores)[number]
-export const sectorPorId = (id: string): Sector | undefined =>
-  sectores.sectores.find((s) => s.id === id)
+export type Ambito = (typeof ambitos.ambitos)[number]
+export const ambitoPorId = (id: string): Ambito | undefined =>
+  ambitos.ambitos.find((a) => a.id === id)
 
 /** «§4.3.6» → «s-4-3-6» (ancla en /fuente). */
 export const anclaSec = (n: string) => 's-' + n.replace(/^§\s*/, '').trim().replace(/\./g, '-')

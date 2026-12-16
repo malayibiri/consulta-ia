@@ -1,8 +1,12 @@
 # Consulta IA — guía del dueño
 
-Este sitio explica la Resolución 24/2026 del MINCOM y presenta sus servicios de consultoría.
-Está hecho con VitePress y se publica solo en GitHub Pages cada vez que se guarda un cambio
-en la rama `main`. No necesita servidor ni base de datos.
+Este sitio presenta servicios de consultoría en transformación digital, gestión de información
+e inteligencia artificial, organizado en cuatro líneas y cuatro ámbitos de aplicación. Conserva
+un módulo especializado que explica la Resolución 24/2026 del MINCOM como uno de los marcos de
+referencia, sin que esa norma defina por sí sola la identidad del sitio.
+
+Está hecho con VitePress y se publica solo en GitHub Pages cada vez que se guarda un cambio en
+la rama `main`. No necesita servidor ni base de datos.
 
 ## 1. Antes de publicar: datos pendientes
 
@@ -13,26 +17,44 @@ El usuario de GitHub ya está configurado en `docs/_data/sitio.json`
    país (ejemplo `5351234567`), `telegram` sin `@`, `email` real. Es el único lugar donde se
    definen los contactos; todo el sitio los toma de ahí. Hoy tiene datos de prueba.
 2. **Su nombre o marca**, si no es «Consulta IA», en `sitio.json` (`nombre`, `tagline`,
-   `titular`).
+   `titular`, `aviso`).
 
 Los archivos editables de `docs/_data/` se cambian con el lápiz de GitHub y el cambio se
 publica solo. Si un dato queda mal, el sitio no se compila y el Action falla: el mensaje dice qué
 campo corregir.
 
-## 2. Cambiar servicios y precios
+## 2. Cambiar servicios, líneas y ámbitos
 
-Abra `docs/_data/servicios.json`, pulse el lápiz, edite el servicio (nombre, tagline,
-duración, esfuerzo, qué incluye, entregables, secciones de la norma) y haga commit. El
-catálogo, la home y el detalle se actualizan juntos: no hay que tocar ninguna página.
+Todo el catálogo se edita en `docs/_data/servicios.json`:
 
+- `servicios[]`: `id`, `nombre`, `linea` (`L1`–`L4`), `tipo`, `horizonte`, `tagline`,
+  `descripcion`, `problemas`, `ambitos`, `modalidades`, `alcance`, `incluye`,
+  `entregables`, `capacidades`, `marcos`, `tecnologias` (con `nota_tecnologias` opcional),
+  `prerrequisitos`, `duracion`, `esfuerzo` y `estado`.
+- `estado`: `disponible` (alcance y entregables definidos), `en_preparacion` (capacidad en
+  desarrollo) o `a_medida` (requiere diagnóstico y definición de alcance; el validador exige
+  `alcance` y `modalidades`).
 - `destacado: true` hace que el servicio aparezca en la portada.
-- `rutas` arma los recorridos recomendados; los pasos deben ser ids existentes (`S0`…`S7`).
+- `lineas[]`: nombre, descripción y `capacidades[]` con su estado; las capacidades con
+  `servicio` enlazan al paquete correspondiente.
+- `rutas[]` arma recorridos recomendados; los pasos deben ser ids existentes (`S0`…`S8`).
+
+Los **ámbitos de aplicación** están en `docs/_data/ambitos.json` (cuatro grupos: Administración
+pública; Empresas y organizaciones económicas; Educación, ciencia e investigación; Salud y
+servicios sociales). Cada ámbito tiene ruta propia bajo `/ambitos/`, lista de problemas,
+oportunidades, servicios y marcos. El texto editorial de cada ámbito vive en
+`docs/ambitos/*.md`; los conceptos que se comparten entre páginas salen del JSON.
+
+Las rutas antiguas `/sectores/*` se conservan como páginas de redirección hacia `/ambitos/`.
 
 ## 3. Cambiar textos de las páginas
 
-Cada página es un archivo `.md` dentro de `docs/` (por ejemplo `docs/servicios.md`). Se edita
-igual que el JSON: lápiz, cambio, commit. Los datos y cifras vienen de `docs/_data/`; el
-texto explicativo, del `.md`.
+Cada página es un archivo `.md` dentro de `docs/` (por ejemplo `docs/servicios.md` o
+`docs/ambitos/index.md`). Se edita igual que el JSON: lápiz, cambio, commit. Los datos y cifras
+vienen de `docs/_data/`; el texto explicativo, del `.md`.
+
+Los marcos, fuentes y estándares están en `docs/_data/fuentes.json` y `docs/_data/matriz.json`.
+No se inventan URLs ni obligaciones: lo no verificado se marca con nota.
 
 ## 4. Probar en su computadora
 
@@ -53,8 +75,9 @@ npm run docs:preview
 
 Debe abrirlo en `http://localhost:4173/consulta-ia/` (el sitio vive bajo `/consulta-ia/`).
 
-El build también genera `data/datos.json` y `sw.js`. Para regenerar los iconos de la app
-desde `docs/public/logo.svg`:
+Antes del build se ejecuta `npm run validar`, que revisa esquema, ids, referencias cruzadas y
+contacto. El build también genera `data/datos.json` y `sw.js`. Para regenerar los iconos de la
+app desde `docs/public/logo.svg`:
 
 ```bash
 npm run iconos
@@ -80,9 +103,10 @@ commitea el archivo generado.
 
 ## 7. Aviso legal
 
-El sitio es un servicio profesional independiente. Resume la Resolución 24/2026 con fines
-informativos y **no es un canal oficial del MINCOM**. Ante cualquier discrepancia prevalece
-el texto publicado en la Gaceta Oficial. El aviso se edita en `sitio.json` y se muestra en el
+El sitio es un servicio profesional independiente. Presenta servicios de consultoría y resume
+con fines informativos marcos estratégicos y normativos, incluida la Resolución 24/2026; **no
+es un canal oficial del MINCOM** ni de otro organismo. Ante cualquier discrepancia prevalecen
+los textos publicados en la Gaceta Oficial. El aviso se edita en `sitio.json` y se muestra en el
 pie de página.
 
 ## 8. PWA y actualización de datos sin recompilar
@@ -106,7 +130,8 @@ Para actualizar servicios o contacto:
 3. Espere a que GitHub Pages publique el nuevo `data/datos.json`.
 4. El sitio y la futura app lo recogen al abrirse. No hay que recompilar ni reinstalar.
 
-Si el JSON remoto viene roto, se ignora y se conserva la última versión buena.
+Si el JSON remoto viene roto, se ignora y se conserva la última versión buena. El paquete remoto
+solo lleva `servicios` y `contacto`; los ámbitos se consultan desde la copia del build.
 
 Los iconos de la PWA están en `docs/public/icons/` y se generan con `npm run iconos` a
 partir de `docs/public/logo.svg` (la marca original sobre ficha blanca). El pie y la

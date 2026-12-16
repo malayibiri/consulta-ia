@@ -22,6 +22,7 @@ Las capacidades que movilizamos están documentadas en el [catálogo de servicio
 
 - Diagnóstico organizacional, de procesos, de tecnología y de madurez.
 - Arquitectura de información, calidad y gobierno de datos.
+- Repositorios documentales y de datos, metadatos y preservación digital.
 - Identificación, evaluación, priorización e implementación de soluciones de IA.
 - Formación por perfiles y acompañamiento al cambio.
 - Evaluación, seguimiento y mejora continua.
@@ -57,4 +58,4 @@ Trabajos presenciales en la base territorial y remotos en el resto del país, se
 
 <p><a class="btn btn-azul" href="/consulta-ia/contacto.html">Ver vías de contacto</a></p>
 
-<p class="aviso-acerca"><strong>Aviso:</strong> Consulta IA es un servicio profesional independiente. Este sitio resume y explica con fines informativos la Resolución 24/2026 y los instrumentos nacionales de transformación digital; no es un canal oficial del MINCOM ni de otro organismo.</p>
+<p class="aviso-acerca"><strong>Aviso:</strong> Consulta IA es un servicio profesional independiente. Este sitio presenta servicios de consultoría en transformación digital, gestión de información e inteligencia artificial y resume con fines informativos marcos estratégicos y normativos, incluida la Resolución 24/2026; no es un canal oficial del MINCOM ni de otro organismo.</p>

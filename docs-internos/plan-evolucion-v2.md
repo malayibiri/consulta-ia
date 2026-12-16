@@ -100,3 +100,68 @@ Documento vivo. Se actualiza al cerrar cada fase.
 - **Servicios en preparación**: las capacidades marcadas como tales no se ofrecen como
   paquete cerrado hasta definir metodología, alcance y capacidad de ejecución.
 - **APK Android / Play Store**: fuera del alcance de esta evolución.
+
+## Evolución 2.1 — consolidación de posicionamiento
+
+Rama de trabajo `v2.1-consolidacion` (sin tocar `main` ni publicar). Objetivo: ampliar el sitio
+a una consultoría general en transformación digital, gestión de información e IA, conservando
+íntegro el módulo de la Resolución 24/2026.
+
+### Fase 1. Coherencia de posicionamiento — completada
+
+- `sitio.json` con tagline, titular y aviso generales.
+- Navegación superior: Inicio, Servicios, Metodología, Ámbitos de aplicación, Marcos de
+  referencia, Recursos y Acerca de. En anchos menores de 1366 px se usa el menú desplegable para
+  evitar desbordamiento.
+- Sidebar de Ámbitos y metadatos/descripción generales; pie con «Ámbitos de aplicación».
+- Portada reordenada: hero general, problemas, cuatro líneas, recorrido Procesos → Información
+  y datos → Conocimiento → IA → Mejora institucional, metodología, ámbitos, destacados, marcos y
+  contacto. Se retiraron de la portada los gráficos específicos de la norma para reducir su peso
+  como eje central.
+
+### Fase 2. Servicios y repositorios — completada
+
+- Nuevo servicio S8 «Repositorios institucionales de documentos y datos» con estado `a_medida`,
+  tres modalidades (repositorios documentales e institucionales, repositorios de datos,
+  modernización e integración), alcance, entregables, plataformas posibles y advertencia de que
+  no son intercambiables.
+- Esquema ampliado en `servicios.json`: `ambitos`, `modalidades`, `alcance`, `tecnologias`,
+  `nota_tecnologias`; estado nuevo `a_medida`. Actualizados `validar-datos.mjs` y
+  `validar-paquete.mjs`.
+- Líneas L1–L4 ampliadas con capacidades de diagnóstico de madurez y preparación IA,
+  estrategias, priorización de automatización, arquitectura/modelado, catálogos y metadatos,
+  calidad/normalización, repositorios, bibliotecas digitales, preservación, automatización y
+  extracción documental, analítica, gobernanza, riesgos y mejora continua.
+- Catálogo, líneas, destacados y composición muestran estado, ámbito, alcance, modalidades y
+  tecnologías.
+- Página /servicios con estados y distinción entre repositorio documental, repositorio de datos,
+  catálogo de datos, sistema de gestión documental y biblioteca digital.
+
+### Fase 3. Ámbitos de aplicación — completada
+
+- `ambitos.json` reemplaza a `sectores.json` con cuatro ámbitos: Administración pública;
+  Empresas y organizaciones económicas; Educación, ciencia e investigación; Salud y servicios
+  sociales.
+- Nuevas páginas `/ambitos/` (panorama + cuatro fichas) con problemas, oportunidades, servicios,
+  marcos y advertencias de aplicabilidad de la Resolución 24/2026.
+- Antiguas rutas `/sectores/*` conservadas como redirecciones a `/ambitos/`.
+- Universidad y centros de investigación integrados en Educación, ciencia e investigación;
+  se añade Salud y servicios sociales.
+
+### Fase 4. Metodología y marcos — completada
+
+- Metodología y referencias cruzadas actualizadas a «ámbitos»; se añade S8 a los servicios
+  relacionados.
+- Fuentes añadidas a `fuentes.json`: DataCite y OAI-PMH; DCAT, Dublin Core y FAIR ya estaban
+  registrados y se usan como marcos de referencia de repositorios.
+- Aviso de «Acerca de» alineado con el posicionamiento general.
+
+### Fase 5. Documentación y verificación — completada
+
+- README actualizado: propósito general, esquema de servicios, estados, ámbitos, rutas
+  redirigidas y datos remotos.
+- Verificación ejecutada con Node 24: `npm run validar`, `npm run docs:build` (45 páginas HTML,
+  `data/datos.json` y `sw.js` con 168 archivos), enlaces internos y anclas sin roturas, rutas
+  nuevas 200 y antiguas con redirección, catálogo y drawer S8 por hash, menú desplegable en
+  360/768/1024/1280/1365 px y menú horizontal en 1366/1440 px sin desbordamiento horizontal.
+- `contacto.json` y `referencias.json` sin cambios.

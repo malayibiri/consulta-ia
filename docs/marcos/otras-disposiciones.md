@@ -43,4 +43,4 @@ La Resolución 24/2026 pide considerar la legislación que regula la actividad d
 
 <ListaFuentes ids="dl-370,decreto-359,decreto-45,decreto-59,decreto-160,fuc" />
 
-<p>Ver también <a href="/consulta-ia/marcos/normativos.html">el panorama normativo cubano</a> y <a href="/consulta-ia/sectores/empresas-privadas-mipymes.html">el sector de empresas privadas y mipymes</a>.</p>
+<p>Ver también <a href="/consulta-ia/marcos/normativos.html">el panorama normativo cubano</a> y <a href="/consulta-ia/ambitos/empresas-economicas.html">el ámbito de empresas y organizaciones económicas</a>.</p>

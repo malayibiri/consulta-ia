@@ -127,6 +127,13 @@ h1, h2, h3 { font-weight: 800; letter-spacing: -0.015em; }
 }
 .cta-nav:hover { background: #e01a33; transform: translateY(-1px); }
 .VPNavBar .content-body { gap: 4px; }
+/* Con siete entradas y etiquetas largas, el menú horizontal no cabe antes de 1366 px:
+   se usa el menú desplegable (hamburguesa) en tablets y portátiles estrechos. */
+@media (max-width: 1365px) {
+  .VPNavBar .VPNavBarMenu { display: none !important; }
+  .VPNavBar .VPNavBarHamburger { display: flex !important; }
+  .VPNav .VPNavScreen { display: block !important; }
+}
 /* Los menús desplegables deben empezar debajo de la franja divisoria del header. */
 .VPNavBar .VPFlyout .menu { top: calc(var(--vp-nav-height) + 4px); z-index: 60; }
 .VPNavBarHamburger .container .top, .VPNavBarHamburger .container .middle, .VPNavBarHamburger .container .bottom { background-color: #fff; }

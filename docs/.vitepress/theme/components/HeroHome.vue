@@ -47,9 +47,9 @@ onBeforeUnmount(() => { window.removeEventListener('scroll', onScroll); cancelAn
             <a class="btn btn-borde-claro" :href="withBase('/marcos/')">Explorar los marcos</a>
           </div>
           <ul class="pistas" aria-label="Datos clave">
-            <li><b>Política y Agenda Digital</b> 2024</li>
-            <li><b>Resolución 24/2026</b> · Administración Pública</li>
-            <li><b>Primero los datos</b>, la IA después</li>
+            <li><b>Estrategia, procesos y datos</b> como punto de partida</li>
+            <li><b>Inteligencia artificial aplicada</b> con supervisión humana</li>
+            <li><b>Soluciones abiertas</b> e interoperables</li>
           </ul>
         </div>
       </div>

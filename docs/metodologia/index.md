@@ -7,10 +7,10 @@ outline: deep
 # Metodología general de Consulta IA
 
 <EnSimple>
-Trabajamos en cinco etapas: comprender la organización, diagnosticar, planificar y priorizar, implementar, y evaluar y mejorar. Es una metodología de consultoría, transversal y adaptable a diferentes sectores; no es una obligación normativa.
+Trabajamos en cinco etapas: comprender la organización, diagnosticar, planificar y priorizar, implementar, y evaluar y mejorar. Es una metodología de consultoría, transversal y adaptable a distintos ámbitos; no es una obligación normativa.
 </EnSimple>
 
-> **Diferencia con la Resolución 24/2026.** La Resolución 24/2026 establece una metodología específica de cuatro etapas para la Administración Pública (Iniciación, Diagnóstico integral, Análisis y definición, Diseño de la propuesta). Esta es la metodología general de Consulta IA, aplicable también a empresas estatales, mipymes, cooperativas y universidades. Cuando trabaja con una entidad de la Administración Pública, se alinea con la metodología normativa sin sustituirla: [ver la metodología de la norma](/resolucion/metodologia.html).
+> **Diferencia con la Resolución 24/2026.** La Resolución 24/2026 establece una metodología específica de cuatro etapas para la Administración Pública (Iniciación, Diagnóstico integral, Análisis y definición, Diseño de la propuesta). Esta es la metodología general de Consulta IA, aplicable también a empresas, cooperativas, universidades, servicios sociales y otras organizaciones. Cuando trabaja con una entidad de la Administración Pública, se alinea con la metodología normativa sin sustituirla: [ver la metodología de la norma](/resolucion/metodologia.html).
 
 ## Las cinco etapas
 
@@ -44,6 +44,6 @@ No todas las organizaciones necesitan recorrer las cinco etapas con la misma pro
 
 ## Relación con nuestros servicios
 
-<ComoAyudamos ids="S1,S2,S3,S4,S5,S6,S7" />
+<ComoAyudamos ids="S1,S2,S3,S4,S5,S6,S7,S8" />
 
 <BandaContacto />

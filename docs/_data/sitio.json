@@ -1,10 +1,10 @@
 {
   "_editar": "hostname y repo ya apuntan a malayibiri/consulta-ia. Si cambia de usuario, actualícelos aquí.",
   "nombre": "Consulta IA",
-  "tagline": "Acompañamos a instituciones, empresas y organizaciones en el desarrollo de capacidades digitales, la modernización de sus procesos y la incorporación sostenible de inteligencia artificial.",
+  "tagline": "Acompañamos a instituciones y organizaciones en la modernización de sus procesos, la gestión de sus datos y la incorporación sostenible de inteligencia artificial. Integramos estrategia, información, conocimiento y tecnología mediante soluciones abiertas, interoperables y adaptadas al contexto de cada organización.",
   "titular": "Consultoría en transformación digital, gestión de información e inteligencia artificial",
   "base": "/consulta-ia/",
   "hostname": "https://malayibiri.github.io/consulta-ia/",
   "repo": "https://github.com/malayibiri/consulta-ia",
-  "aviso": "Consulta IA es un servicio profesional independiente. Este sitio resume y explica con fines informativos la Resolución 24/2026 y los instrumentos nacionales de transformación digital; no es un canal oficial del MINCOM ni de otro organismo. Ante cualquier discrepancia prevalece el texto publicado en la Gaceta Oficial de la República de Cuba."
+  "aviso": "Consulta IA es un servicio profesional independiente. Este sitio presenta servicios de consultoría en transformación digital, gestión de información e inteligencia artificial y resume con fines informativos marcos estratégicos y normativos, incluida la Resolución 24/2026; no es un canal oficial del MINCOM ni de otro organismo. Ante cualquier discrepancia prevalece el texto publicado en la Gaceta Oficial de la República de Cuba."
 }

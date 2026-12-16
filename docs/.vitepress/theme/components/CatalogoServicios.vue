@@ -1,12 +1,13 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { withBase } from 'vitepress'
-import { fuentePorId, mailUrl, mensajeServicio, sectorPorId, servicioPorId, servicios, tgUrl, waUrl } from '../lib/data'
+import { ambitoPorId, fuentePorId, mailUrl, mensajeServicio, servicioPorId, servicios, tgUrl, waUrl } from '../lib/data'
 
 const q = ref('')
 const tipo = ref('todos')
 const hor = ref('todos')
 const linea = ref('todos')
+const estado = ref('todos')
 const abierto = ref<string | null>(null)
 const ultimoFoco = ref<HTMLElement | null>(null)
 const cerrarBtn = ref<HTMLButtonElement>()
@@ -14,6 +15,7 @@ const panel = ref<HTMLElement>()
 
 const tipos = computed(() => servicios.tipos)
 const horizons = computed(() => servicios.horizontes)
+const estados = computed(() => servicios.estados_servicio as Record<string, string>)
 const lineas = computed(() => servicios.lineas as { id: string; nombre: string }[])
 const opcionesHor = computed(() =>
   Object.entries(horizons.value)
@@ -23,7 +25,7 @@ const opcionesHor = computed(() =>
 
 const nombreLinea = (id: string) => lineas.value.find((l) => l.id === id)?.nombre ?? id
 const tituloFuente = (id: string) => fuentePorId(id)?.titulo ?? id
-const nombreSector = (id: string) => sectorPorId(id)?.nombre ?? id
+const nombreAmbito = (id: string) => ambitoPorId(id)?.nombre ?? id
 
 const lista = computed(() => {
   const t = q.value.trim().toLowerCase()
@@ -31,10 +33,13 @@ const lista = computed(() => {
     if (linea.value !== 'todos' && s.linea !== linea.value) return false
     if (tipo.value !== 'todos' && s.tipo !== tipo.value) return false
     if (hor.value !== 'todos' && s.horizonte !== hor.value) return false
+    if (estado.value !== 'todos' && s.estado !== estado.value) return false
     if (!t) return true
     const texto = [
       s.id, s.nombre, s.tagline, s.descripcion, ...s.incluye, ...s.entregables,
-      ...(s.problemas || []), ...(s.capacidades || []), ...(s.marcos || []).map(tituloFuente)
+      ...(s.problemas || []), ...(s.capacidades || []), ...(s.marcos || []).map(tituloFuente),
+      ...(s.ambitos || []).map(nombreAmbito), ...(s.modalidades || []), s.alcance || '',
+      ...(s.tecnologias || [])
     ].join(' ').toLowerCase()
     return texto.includes(t)
   })
@@ -43,9 +48,9 @@ const lista = computed(() => {
 const actual = computed(() => (abierto.value ? servicioPorId(abierto.value) : undefined))
 const cuenta = (id: string) => servicios.servicios.filter((s) => s.tipo === id).length
 const cuentaLinea = (id: string) => servicios.servicios.filter((s) => s.linea === id).length
-const hayFiltro = computed(() => q.value !== '' || tipo.value !== 'todos' || hor.value !== 'todos' || linea.value !== 'todos')
+const hayFiltro = computed(() => q.value !== '' || tipo.value !== 'todos' || hor.value !== 'todos' || linea.value !== 'todos' || estado.value !== 'todos')
 
-function limpiar() { q.value = ''; tipo.value = 'todos'; hor.value = 'todos'; linea.value = 'todos' }
+function limpiar() { q.value = ''; tipo.value = 'todos'; hor.value = 'todos'; linea.value = 'todos'; estado.value = 'todos' }
 
 async function abrir(id: string) {
   if (!servicioPorId(id)) return
@@ -124,6 +129,13 @@ onBeforeUnmount(() => {
           <option v-for="o in opcionesHor" :key="o.id" :value="o.id">{{ o.nombre }}</option>
         </select>
       </label>
+      <label class="sel">
+        <span>Estado</span>
+        <select v-model="estado">
+          <option value="todos">Todos</option>
+          <option v-for="(nombre, id) in estados" :key="id" :value="id">{{ nombre }}</option>
+        </select>
+      </label>
       <button v-if="hayFiltro" class="limpiar" type="button" @click="limpiar">Limpiar filtros</button>
     </div>
 
@@ -131,7 +143,7 @@ onBeforeUnmount(() => {
 
     <div v-if="lista.length" class="grid">
       <button v-for="s in lista" :key="s.id" type="button" class="card" :class="{ dest: s.destacado }" @click="abrir(s.id)">
-        <span class="top"><span class="cod">{{ s.id }} · {{ s.linea }}</span><span class="badge">{{ tipos[s.tipo as keyof typeof tipos] }}</span></span>
+        <span class="top"><span class="cod">{{ s.id }} · {{ s.linea }}</span><span class="badges"><span class="badge estado" :class="'est-' + s.estado">{{ estados[s.estado] }}</span><span class="badge">{{ tipos[s.tipo as keyof typeof tipos] }}</span></span></span>
         <strong>{{ s.nombre }}</strong>
         <span class="tag">{{ s.tagline }}</span>
         <span class="meta num">{{ s.duracion }} · {{ s.esfuerzo }}</span>
@@ -190,9 +202,15 @@ onBeforeUnmount(() => {
           <p class="desc">{{ actual.descripcion }}</p>
           <p class="para"><strong>Para quién.</strong> {{ actual.para_quien }}</p>
           <div class="meta">
+            <span :class="'est-' + actual.estado">{{ estados[actual.estado] }}</span>
             <span>{{ actual.duracion }}</span><span>{{ actual.esfuerzo }}</span>
             <span>{{ horizons[actual.horizonte] }}</span><span>{{ nombreLinea(actual.linea) }}</span>
           </div>
+
+          <section v-if="actual.alcance" class="bloque">
+            <h3>Alcance</h3>
+            <p class="linea-txt">{{ actual.alcance }}</p>
+          </section>
 
           <section v-if="actual.problemas?.length" class="bloque">
             <h3>Problemas que resuelve</h3>
@@ -210,13 +228,22 @@ onBeforeUnmount(() => {
           </section>
 
           <section class="bloque">
-            <h3>Modalidad y sectores</h3>
+            <h3>Modalidad y ámbitos de aplicación</h3>
             <p class="linea-txt"><strong>Modalidad.</strong> {{ actual.modalidad }}</p>
+            <ul v-if="actual.modalidades && actual.modalidades.length" class="lista-simple">
+              <li v-for="m in actual.modalidades" :key="m">{{ m }}</li>
+            </ul>
             <ul class="chips">
-              <li v-for="id in actual.sectores" :key="id">
-                <a :href="withBase(sectorPorId(id)?.ruta || '/sectores/')">{{ nombreSector(id) }}</a>
+              <li v-for="id in actual.ambitos" :key="id">
+                <a :href="withBase(ambitoPorId(id)?.ruta || '/ambitos/')">{{ nombreAmbito(id) }}</a>
               </li>
             </ul>
+          </section>
+
+          <section v-if="actual.tecnologias && actual.tecnologias.length" class="bloque">
+            <h3>Tecnologías y plataformas posibles</h3>
+            <ul><li v-for="x in actual.tecnologias" :key="x">{{ x }}</li></ul>
+            <p v-if="actual.nota_tecnologias" class="nota-tec">{{ actual.nota_tecnologias }}</p>
           </section>
 
           <section v-if="actual.marcos?.length" class="bloque">
@@ -228,7 +255,7 @@ onBeforeUnmount(() => {
             <h3>Qué necesita de su parte</h3>
             <ul><li v-for="x in actual.prerrequisitos" :key="x">{{ x }}</li></ul>
           </section>
-          <p class="ref">Base normativa: <SecChips :refs="actual.secciones_norma" /></p>
+          <p v-if="actual.secciones_norma && actual.secciones_norma.length" class="ref">Base normativa: <SecChips :refs="actual.secciones_norma" /></p>
           <div class="cta">
             <a class="btn btn-rojo" :href="waUrl(mensajeServicio(actual))" target="_blank" rel="noopener">WhatsApp</a>
             <a class="btn btn-azul" :href="tgUrl()" target="_blank" rel="noopener">Telegram</a>
@@ -263,8 +290,15 @@ onBeforeUnmount(() => {
 .card:hover { transform: translateY(-3px); border-top-color: var(--rojo-bandera); }
 .card.dest { border-top-color: var(--rojo-bandera); }
 .top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.top .badges { display: flex; flex-wrap: wrap; gap: 5px; justify-content: flex-end; }
 .cod { font-weight: 800; color: var(--rojo-texto); font-variant-numeric: tabular-nums; }
 .badge { font-size: 11px; font-weight: 800; letter-spacing: .03em; text-transform: uppercase; color: var(--texto-2); background: var(--bg-hundido); border-radius: 999px; padding: 3px 8px; }
+.badge.est-disponible { color: #0b7a54; background: rgba(14, 159, 110, .14); }
+.badge.est-en_preparacion { color: #8a5a00; background: rgba(245, 165, 36, .16); }
+.badge.est-a_medida { color: #0b3bbf; background: rgba(43, 107, 255, .14); }
+.dark .badge.est-disponible { color: #6ee7b7; }
+.dark .badge.est-en_preparacion { color: #fcd34d; }
+.dark .badge.est-a_medida { color: #9db9ff; }
 .card strong { font-size: 1.05rem; line-height: 1.3; }
 .tag { color: var(--texto-2); font-size: .9rem; line-height: 1.45; flex: 1; }
 .meta { font-size: .8rem; color: var(--texto-2); }
@@ -309,6 +343,15 @@ th { font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: v
 .dos ul, .pre ul, .bloque ul { margin: 0; padding-left: 18px; display: grid; gap: 5px; }
 .dos li, .pre li, .bloque li { font-size: .88rem; line-height: 1.45; }
 .bloque { margin-top: 16px; }
+.lista-simple { margin: 0 0 10px; padding-left: 18px; display: grid; gap: 5px; }
+.lista-simple li { font-size: .88rem; line-height: 1.45; }
+.nota-tec { margin: 8px 0 0; font-size: .82rem; line-height: 1.5; color: var(--texto-2); border-left: 3px solid var(--borde); padding-left: 9px; }
+.drawer .meta span.est-disponible { color: #0b7a54; background: rgba(14, 159, 110, .14); }
+.drawer .meta span.est-en_preparacion { color: #8a5a00; background: rgba(245, 165, 36, .16); }
+.drawer .meta span.est-a_medida { color: #0b3bbf; background: rgba(43, 107, 255, .14); }
+.dark .drawer .meta span.est-disponible { color: #6ee7b7; }
+.dark .drawer .meta span.est-en_preparacion { color: #fcd34d; }
+.dark .drawer .meta span.est-a_medida { color: #9db9ff; }
 .bloque .chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .bloque .chips li { background: var(--bg-hundido); border-radius: 999px; padding: 4px 10px; }
 .bloque .chips a { color: var(--texto); text-decoration: none; font-size: .82rem; }

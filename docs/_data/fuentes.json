@@ -482,6 +482,36 @@
       "consulta": "2026-12-16"
     },
     {
+      "id": "datacite",
+      "titulo": "DataCite Metadata Schema 4.7",
+      "autor": "DataCite",
+      "fecha": "2026",
+      "tipo": "esquema de metadatos",
+      "categoria": "estandar",
+      "ambito": "Internacional",
+      "descripcion": "Propiedades de metadatos para identificar, citar y recuperar recursos, especialmente conjuntos de datos y producción de investigación.",
+      "url": "https://schema.datacite.org/",
+      "archivo": null,
+      "secciones": ["Propiedades principales", "Identificadores persistentes"],
+      "estado": "referencia",
+      "consulta": "2026-12-16"
+    },
+    {
+      "id": "oai-pmh",
+      "titulo": "Open Archives Initiative Protocol for Metadata Harvesting (OAI-PMH) 2.0",
+      "autor": "Open Archives Initiative",
+      "fecha": "2002",
+      "tipo": "protocolo de interoperabilidad",
+      "categoria": "estandar",
+      "ambito": "Internacional",
+      "descripcion": "Mecanismo de bajo umbral para que repositorios expongan metadatos estructurados y puedan ser recolectados por otros servicios.",
+      "url": "https://www.openarchives.org/pmh/",
+      "archivo": null,
+      "secciones": ["Especificación 2.0", "Seis verbos", "Proveedores de datos y servicios"],
+      "estado": "referencia",
+      "consulta": "2026-12-16"
+    },
+    {
       "id": "fair",
       "titulo": "Principios FAIR",
       "autor": "Wilkinson et al. · GO FAIR",
