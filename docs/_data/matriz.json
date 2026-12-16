@@ -1,0 +1,97 @@
+{
+  "_editar": "Matriz de correspondencia entre los tres marcos. Las relaciones son de alineación temática, no equivalencias jurídicas ni obligaciones. Si añade una fila, verifique el texto de las fuentes (docs/_data/fuentes.json).",
+  "introduccion": "La Agenda Digital Cubana organiza la estrategia del Estado en ocho ejes; la Estrategia Nacional de IA añade seis ejes centrados en el desarrollo y uso responsable de la IA; la Resolución 24/2026 establece una metodología para que las entidades de la Administración Pública elaboren su EDA, diagnóstico, estrategia, hoja de ruta y modelo de gestión. La resolución usa los instrumentos de 2024 como marcos de alineación estratégica, no como un catálogo de obligaciones equivalentes.",
+  "ejesIA": [
+    { "id": "A", "nombre": "Ética y marco normativo", "objetivo": "Establecer principios éticos, normas jurídicas y técnicas para el desarrollo, distribución y empleo de la IA, con análisis de riesgos." },
+    { "id": "B", "nombre": "Capital humano", "objetivo": "Preparar el capital humano para la transformación que impone el uso y desarrollo responsable de la IA." },
+    { "id": "C", "nombre": "Aplicaciones y servicios", "objetivo": "Promover el uso de la IA en aplicaciones y servicios, de forma ética y responsable, con énfasis en sectores priorizados." },
+    { "id": "D", "nombre": "Administración pública", "objetivo": "Facilitar y agilizar el empleo de la IA en los servicios y procesos gubernamentales." },
+    { "id": "E", "nombre": "Ciencia e innovación", "objetivo": "Impulsar la investigación científica y la innovación en IA para el desarrollo sostenible." },
+    { "id": "F", "nombre": "Comunicación social", "objetivo": "Fomentar el conocimiento, la comprensión y el uso ético y responsable de la IA en la sociedad." }
+  ],
+  "componentesR24": [
+    { "id": "eda", "nombre": "Expediente Digital de Arranque (EDA)", "sec": "§4.3.1, §6.6" },
+    { "id": "diagnostico", "nombre": "Diagnóstico integral y madurez", "sec": "§4.3, §4.4" },
+    { "id": "estrategia", "nombre": "Estrategia de TD con IA integrada", "sec": "§6.7, §8.1" },
+    { "id": "hoja-ruta", "nombre": "Hoja de ruta 2026–2030", "sec": "§9" },
+    { "id": "gestion", "nombre": "Modelo de gestión e implementación", "sec": "§10" },
+    { "id": "mando", "nombre": "Cuadro de mando integral", "sec": "§6.7, §10.5" },
+    { "id": "principios", "nombre": "Principios éticos y soberanía", "sec": "§11" },
+    { "id": "datos", "nombre": "Gobierno y calidad de datos (Tres I)", "sec": "§11.3" },
+    { "id": "formacion", "nombre": "Formación y cultura digital", "sec": "§4.3.2, §8.3, §12.3" }
+  ],
+  "filas": [
+    {
+      "adc": 1,
+      "adcNombre": "Marco normativo",
+      "ejesIA": ["A"],
+      "r24": ["principios", "estrategia"],
+      "intensidad": "alta",
+      "relacion": "La Agenda busca un entorno habilitador normativo e institucional; la Estrategia de IA lo concreta en ética, normas y riesgos. La Resolución 24/2026 se inserta en ese entorno como metodología para la Administración Pública y exige alinear la estrategia institucional con los principios éticos y la soberanía (§11).",
+      "nota": "La Resolución no sustituye las leyes y decretos vigentes; se apoya en ellos."
+    },
+    {
+      "adc": 2,
+      "adcNombre": "Infraestructura, conectividad y acceso digital",
+      "ejesIA": ["C", "D"],
+      "r24": ["diagnostico", "hoja-ruta", "gestion"],
+      "intensidad": "media",
+      "relacion": "La Agenda persigue infraestructura, interoperabilidad y plataformas transversales. La Estrategia de IA vincula esas capacidades con aplicaciones y servicios. La Resolución las evalúa en la dimensión tecnológica del diagnóstico y en la hoja de ruta, junto con la soberanía tecnológica (§11.2).",
+      "nota": "La entidad no decide sola la infraestructura nacional; la evaluación es institucional y la alineación es con las plataformas disponibles."
+    },
+    {
+      "adc": 3,
+      "adcNombre": "Economía digital",
+      "ejesIA": ["C"],
+      "r24": ["estrategia", "hoja-ruta", "mando"],
+      "intensidad": "media",
+      "relacion": "La Agenda busca transformar procesos económicos, productivos y de servicios. La Estrategia de IA promueve aplicaciones en sectores priorizados. En la Administración Pública, la Resolución traduce ese impulso en prioridades, proyectos y medición de resultados.",
+      "nota": "Para empresas y cooperativas, este eje es referencia estratégica, no una obligación de la Resolución."
+    },
+    {
+      "adc": 4,
+      "adcNombre": "Educación y cultura digital",
+      "ejesIA": ["B", "F"],
+      "r24": ["diagnostico", "formacion", "mando"],
+      "intensidad": "alta",
+      "relacion": "La Agenda desarrolla competencias digitales ciudadanas; la Estrategia de IA tiene un eje específico de capital humano y otro de comunicación social. La Resolución recoge la cultura digital en el diagnóstico (dimensión 10, encuesta), la capacitación por niveles y el plan de transición de la fuerza laboral (§12.3).",
+      "nota": "La formación de la entidad se enmarca en políticas educativas más amplias que no controla."
+    },
+    {
+      "adc": 5,
+      "adcNombre": "Gobierno digital",
+      "ejesIA": ["D"],
+      "r24": ["eda", "diagnostico", "estrategia", "hoja-ruta", "gestion", "mando", "principios", "datos"],
+      "intensidad": "alta",
+      "relacion": "Es el punto de contacto más directo. La Agenda fija el objetivo de un gobierno digital eficiente y transparente; la Estrategia de IA dedica su eje D a la administración pública; la Resolución 24/2026 aporta la metodología de cuatro etapas para llevar ambos enfoques a la gestión de cada entidad.",
+      "nota": "La metodología de la Resolución es específica para la Administración Pública; no se limita a las entidades que el texto alcanza."
+    },
+    {
+      "adc": 6,
+      "adcNombre": "Innovación",
+      "ejesIA": ["E", "C"],
+      "r24": ["diagnostico", "hoja-ruta", "estrategia"],
+      "intensidad": "media",
+      "relacion": "La Agenda promueve experimentación, aprendizaje y tecnologías emergentes; la Estrategia de IA los canaliza por ciencia e innovación y por aplicaciones. La Resolución ordena pilotos e iniciativas por horizontes y criterios de priorización (§9.1).",
+      "nota": "La innovación puede apoyarse en universidades y centros de investigación, como reconoce la propia Resolución (§11.2)."
+    },
+    {
+      "adc": 7,
+      "adcNombre": "Ciberseguridad",
+      "ejesIA": ["A"],
+      "r24": ["principios", "diagnostico", "gestion"],
+      "intensidad": "alta",
+      "relacion": "La Agenda garantiza el uso responsable y seguro del ciberespacio; la Estrategia de IA incluye seguridad, robustez y gestión de riesgos en su eje de ética y marco normativo. La Resolución exige seguridad y privacidad en el diagnóstico y en los principios de IA responsable (§11.1).",
+      "nota": "Las obligaciones concretas de ciberseguridad provienen de su propia normativa; la Resolución no las reemplaza."
+    },
+    {
+      "adc": 8,
+      "adcNombre": "Contenidos digitales",
+      "ejesIA": ["F"],
+      "r24": ["principios"],
+      "intensidad": "indirecta",
+      "relacion": "La Agenda busca posicionar contenidos nacionales; la Estrategia de IA aborda la comunicación social y la difusión de resultados. La Resolución no tiene un componente específico de contenidos digitales; se relaciona de forma indirecta con la transparencia, la comunicación institucional y los principios éticos de la IA.",
+      "nota": "No se establece equivalencia: son propósitos distintos."
+    }
+  ]
+}

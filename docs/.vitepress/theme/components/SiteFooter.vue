@@ -11,10 +11,15 @@ import { sitio, contacto } from '../lib/data'
         <div><strong>{{ sitio.nombre }}</strong><span>{{ sitio.titular }}</span></div>
       </div>
       <nav aria-label="Pie de página" class="links">
-        <a :href="withBase('/resolucion/')">La norma</a>
+        <a :href="withBase('/marcos/')">Marcos</a>
+        <a :href="withBase('/resolucion/')">Resolución 24/2026</a>
+        <a :href="withBase('/metodologia/')">Metodología</a>
         <a :href="withBase('/servicios.html')">Servicios</a>
+        <a :href="withBase('/sectores/')">Sectores</a>
+        <a :href="withBase('/recursos/')">Recursos</a>
         <a :href="withBase('/referencias.html')">Referencias</a>
         <a :href="withBase('/fuente.html')">Texto de la Gaceta</a>
+        <a :href="withBase('/acerca/')">Acerca de</a>
         <a :href="withBase('/contacto.html')">Contacto</a>
         <a :href="sitio.repo" target="_blank" rel="noopener">Repositorio</a>
       </nav>

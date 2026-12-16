@@ -16,7 +16,7 @@ La Estrategia de IA es un componente de la Estrategia de TD (§8.1). Se desplieg
 
 ## Los ocho ejes de la Agenda Digital Cubana
 
-La estrategia institucional se alinea con los ejes de la Agenda Digital Cubana (§6.5):
+La estrategia institucional se alinea con los ejes de la Agenda Digital Cubana (§6.5). La explicación completa de esos ejes y su relación con la Estrategia Nacional de IA está en el <a href="/consulta-ia/transformacion-digital/agenda-digital.html">módulo de transformación digital</a>:
 
 <EjesADC />
 
