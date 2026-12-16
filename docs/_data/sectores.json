@@ -1,0 +1,45 @@
+{
+  "_editar": "Catálogo de sectores de aplicación. Las páginas explicativas están en docs/sectores/. Este archivo centraliza nombres, rutas y marcos para reutilizarlos en servicios y portada.",
+  "sectores": [
+    {
+      "id": "administracion-publica",
+      "nombre": "Administración Pública",
+      "corto": "Administración Pública",
+      "ruta": "/sectores/administracion-publica.html",
+      "resumen": "OACE, delegaciones territoriales, gobiernos locales y entidades públicas. Ámbito directo de la Resolución 24/2026.",
+      "marcos": ["res-24-2026", "politica-td", "agenda-digital", "estrategia-ia", "ley-149", "decreto-360"]
+    },
+    {
+      "id": "empresas-estatales",
+      "nombre": "Empresas estatales",
+      "corto": "Empresas estatales",
+      "ruta": "/sectores/empresas-estatales.html",
+      "resumen": "Entidades empresariales estatales que modernizan procesos, gestionan datos y evalúan oportunidades de IA.",
+      "marcos": ["politica-td", "agenda-digital", "estrategia-ia", "ley-149", "dl-35"]
+    },
+    {
+      "id": "mipymes",
+      "nombre": "Empresas privadas y mipymes",
+      "corto": "Privadas y mipymes",
+      "ruta": "/sectores/empresas-privadas-mipymes.html",
+      "resumen": "Actores económicos no estatales que necesitan capacidades digitales, datos confiables y automatización gradual.",
+      "marcos": ["politica-td", "agenda-digital", "estrategia-ia", "decreto-160", "ley-149"]
+    },
+    {
+      "id": "cooperativas",
+      "nombre": "Cooperativas y otros actores económicos",
+      "corto": "Cooperativas",
+      "ruta": "/sectores/cooperativas.html",
+      "resumen": "Cooperativas y formas asociativas que pueden modernizar su gestión con un encuadre jurídico verificado.",
+      "marcos": ["politica-td", "agenda-digital", "decreto-160", "ley-149"]
+    },
+    {
+      "id": "universidades",
+      "nombre": "Universidades y centros de investigación",
+      "corto": "Universidades",
+      "ruta": "/sectores/universidades.html",
+      "resumen": "Instituciones académicas y científicas que forman capacidades, investigan y colaboran con entidades públicas y empresariales.",
+      "marcos": ["politica-td", "agenda-digital", "estrategia-ia", "unesco-etica-ia", "fair"]
+    }
+  ]
+}

@@ -41,9 +41,37 @@
         "Checklist «Qué le exige la Resolución 24/2026 y para cuándo»",
         "Acta de acuerdos y próximos pasos"
       ],
-      "secciones_norma": ["§2", "§3", "§9"],
+      "secciones_norma": [
+        "§2",
+        "§3",
+        "§9"
+      ],
       "prerrequisitos": [],
-      "destacado": false
+      "destacado": false,
+      "linea": "L1",
+      "sectores": [
+        "administracion-publica",
+        "empresas-estatales",
+        "mipymes",
+        "cooperativas",
+        "universidades"
+      ],
+      "problemas": [
+        "No está claro qué exige la norma ni por dónde empezar",
+        "El equipo directivo no comparte prioridades de transformación digital"
+      ],
+      "capacidades": [
+        "Facilitación ejecutiva",
+        "Lectura de marcos normativos y estratégicos"
+      ],
+      "marcos": [
+        "res-24-2026",
+        "politica-td",
+        "agenda-digital",
+        "estrategia-ia"
+      ],
+      "modalidad": "Presencial o remoto",
+      "estado": "disponible"
     },
     {
       "id": "S1",
@@ -69,9 +97,39 @@
         "Lista priorizada de 10 quick wins",
         "Borrador del módulo de datos del EDA"
       ],
-      "secciones_norma": ["§4.3.6", "§4.3.7", "§4.4"],
+      "secciones_norma": [
+        "§4.3.6",
+        "§4.3.7",
+        "§4.4"
+      ],
       "prerrequisitos": [],
-      "destacado": true
+      "destacado": true,
+      "linea": "L1",
+      "sectores": [
+        "administracion-publica",
+        "empresas-estatales",
+        "mipymes",
+        "cooperativas",
+        "universidades"
+      ],
+      "problemas": [
+        "No existe línea base de madurez ni de preparación para IA",
+        "Los datos están dispersos y no se sabe qué calidad tienen"
+      ],
+      "capacidades": [
+        "Diagnóstico organizacional",
+        "Entrevistas y revisión documental",
+        "Análisis de datos"
+      ],
+      "marcos": [
+        "res-24-2026",
+        "agenda-digital",
+        "estrategia-ia",
+        "dama",
+        "iso-25012"
+      ],
+      "modalidad": "Mixta (entrevistas presenciales o remotas)",
+      "estado": "disponible"
     },
     {
       "id": "S2",
@@ -99,9 +157,39 @@
         "Resultados de la encuesta de cultura digital",
         "Mapas de aplicaciones y riesgos"
       ],
-      "secciones_norma": ["§4.3.2", "§4.3.3", "§4.3.4", "§4.3.6"],
+      "secciones_norma": [
+        "§4.3.2",
+        "§4.3.3",
+        "§4.3.4",
+        "§4.3.6"
+      ],
       "prerrequisitos": [],
-      "destacado": false
+      "destacado": false,
+      "linea": "L1",
+      "sectores": [
+        "administracion-publica",
+        "empresas-estatales",
+        "mipymes",
+        "cooperativas",
+        "universidades"
+      ],
+      "problemas": [
+        "Hay múltiples sistemas y registros duplicados",
+        "La calidad de los datos no se mide ni se documenta"
+      ],
+      "capacidades": [
+        "Arquitectura de datos",
+        "Calidad de datos",
+        "Gobierno de datos"
+      ],
+      "marcos": [
+        "res-24-2026",
+        "dama",
+        "iso-25012",
+        "fair"
+      ],
+      "modalidad": "Mixta",
+      "estado": "disponible"
     },
     {
       "id": "S3",
@@ -130,9 +218,44 @@
         "Matriz de riesgos",
         "Módulo de datos del EDA completo"
       ],
-      "secciones_norma": ["§5", "§6", "§8", "§9", "§11"],
-      "prerrequisitos": ["S1 o S2"],
-      "destacado": true
+      "secciones_norma": [
+        "§5",
+        "§6",
+        "§8",
+        "§9",
+        "§11"
+      ],
+      "prerrequisitos": [
+        "S1 o S2"
+      ],
+      "destacado": true,
+      "linea": "L1",
+      "sectores": [
+        "administracion-publica",
+        "empresas-estatales",
+        "mipymes",
+        "cooperativas",
+        "universidades"
+      ],
+      "problemas": [
+        "No hay estrategia de IA integrada a la estrategia de transformación digital",
+        "Las iniciativas compiten sin criterios de priorización"
+      ],
+      "capacidades": [
+        "Planificación estratégica",
+        "Priorización de iniciativas",
+        "Gestión de riesgos"
+      ],
+      "marcos": [
+        "res-24-2026",
+        "politica-td",
+        "agenda-digital",
+        "estrategia-ia",
+        "togaf",
+        "iso-31000"
+      ],
+      "modalidad": "Remoto con sesiones de trabajo",
+      "estado": "disponible"
     },
     {
       "id": "S4",
@@ -160,9 +283,41 @@
         "Informe de calidad inicial",
         "Personal clave formado"
       ],
-      "secciones_norma": ["§8.6", "§11.3"],
-      "prerrequisitos": ["S1 o S2"],
-      "destacado": false
+      "secciones_norma": [
+        "§8.6",
+        "§11.3"
+      ],
+      "prerrequisitos": [
+        "S1 o S2"
+      ],
+      "destacado": false,
+      "linea": "L2",
+      "sectores": [
+        "administracion-publica",
+        "empresas-estatales",
+        "mipymes",
+        "cooperativas",
+        "universidades"
+      ],
+      "problemas": [
+        "Los datos no tienen dueño, catálogo ni reglas comunes",
+        "Se quiere usar IA sin base de gobernanza de datos"
+      ],
+      "capacidades": [
+        "Gobierno de datos",
+        "Catálogos y metadatos",
+        "Gestión del cambio"
+      ],
+      "marcos": [
+        "res-24-2026",
+        "dama",
+        "iso-38505",
+        "dcat",
+        "dublin-core",
+        "fair"
+      ],
+      "modalidad": "Mixta, con despliegue local en la entidad",
+      "estado": "disponible"
     },
     {
       "id": "S5",
@@ -187,9 +342,37 @@
         "Resultados de la evaluación por proyectos",
         "Informe de necesidades y reconversión de plazas"
       ],
-      "secciones_norma": ["§4.3.2", "§8.3", "§12.3"],
+      "secciones_norma": [
+        "§4.3.2",
+        "§8.3",
+        "§12.3"
+      ],
       "prerrequisitos": [],
-      "destacado": true
+      "destacado": true,
+      "linea": "L4",
+      "sectores": [
+        "administracion-publica",
+        "empresas-estatales",
+        "mipymes",
+        "cooperativas",
+        "universidades"
+      ],
+      "problemas": [
+        "El personal no tiene competencias digitales homogéneas",
+        "Se necesita gestionar la transición de puestos de trabajo"
+      ],
+      "capacidades": [
+        "Diseño de formación",
+        "Alfabetización de datos",
+        "Evaluación de aprendizajes"
+      ],
+      "marcos": [
+        "res-24-2026",
+        "estrategia-ia",
+        "unesco-etica-ia"
+      ],
+      "modalidad": "Presencial, remoto o mixto",
+      "estado": "disponible"
     },
     {
       "id": "S6",
@@ -216,9 +399,42 @@
         "Manual de operación y mantenimiento",
         "Lecciones aprendidas y plan de escalamiento"
       ],
-      "secciones_norma": ["§8.3", "§9.2", "§11"],
-      "prerrequisitos": ["S1 o S2", "S4 recomendado"],
-      "destacado": false
+      "secciones_norma": [
+        "§8.3",
+        "§9.2",
+        "§11"
+      ],
+      "prerrequisitos": [
+        "S1 o S2",
+        "S4 recomendado"
+      ],
+      "destacado": false,
+      "linea": "L3",
+      "sectores": [
+        "administracion-publica",
+        "empresas-estatales",
+        "mipymes",
+        "cooperativas",
+        "universidades"
+      ],
+      "problemas": [
+        "Se quiere demostrar valor con un caso acotado antes de escalar",
+        "Hace falta un asistente o tablero con datos locales y supervisión humana"
+      ],
+      "capacidades": [
+        "Implementación de soluciones abiertas",
+        "Procesamiento de documentos",
+        "Evaluación de sistemas de IA"
+      ],
+      "marcos": [
+        "res-24-2026",
+        "estrategia-ia",
+        "iso-42001",
+        "iso-23894",
+        "nist-ai-rmf"
+      ],
+      "modalidad": "Presencial en la entidad para el despliegue; seguimiento remoto",
+      "estado": "disponible"
     },
     {
       "id": "S7",
@@ -244,9 +460,38 @@
         "Informes de cada ciclo de evaluación",
         "Recomendaciones de ajuste priorizadas"
       ],
-      "secciones_norma": ["§10.4", "§12"],
-      "prerrequisitos": ["S3"],
-      "destacado": false
+      "secciones_norma": [
+        "§10.4",
+        "§12"
+      ],
+      "prerrequisitos": [
+        "S3"
+      ],
+      "destacado": false,
+      "linea": "L4",
+      "sectores": [
+        "administracion-publica",
+        "empresas-estatales",
+        "mipymes",
+        "cooperativas",
+        "universidades"
+      ],
+      "problemas": [
+        "La estrategia no se revisa ni se actualiza",
+        "No hay seguimiento periódico de indicadores y madurez"
+      ],
+      "capacidades": [
+        "Seguimiento y evaluación",
+        "Cuadro de mando",
+        "Mejora continua"
+      ],
+      "marcos": [
+        "res-24-2026",
+        "iso-31000",
+        "bsc"
+      ],
+      "modalidad": "Remoto con revisión periódica",
+      "estado": "disponible"
     }
   ],
   "rutas": [
@@ -254,13 +499,190 @@
       "id": "R1",
       "nombre": "Ruta Fase 1 (2026–2027)",
       "descripcion": "Lo que su entidad necesita ya para cumplir el Horizonte 1: línea base, estrategia de IA y capacidades. S3 y S5 pueden avanzar en paralelo.",
-      "pasos": ["S0", "S1", "S3", "S5"]
+      "pasos": [
+        "S0",
+        "S1",
+        "S3",
+        "S5"
+      ]
     },
     {
       "id": "R2",
       "nombre": "Ciclo completo 2026–2030",
       "descripcion": "Del diagnóstico al escalamiento, con seguimiento continuo hasta consolidar la IA como habilitador transversal.",
-      "pasos": ["S1", "S3", "S4", "S6", "S7"]
+      "pasos": [
+        "S1",
+        "S3",
+        "S4",
+        "S6",
+        "S7"
+      ]
+    }
+  ],
+  "estados_servicio": {
+    "disponible": "Disponible",
+    "en_preparacion": "En preparación"
+  },
+  "lineas": [
+    {
+      "id": "L1",
+      "nombre": "Diagnóstico y planificación estratégica",
+      "descripcion": "Saber dónde está la organización y decidir hacia dónde va, con evidencia y prioridades claras.",
+      "capacidades": [
+        {
+          "nombre": "Diagnóstico de madurez digital",
+          "estado": "disponible",
+          "servicio": "S1"
+        },
+        {
+          "nombre": "Diagnóstico de datos",
+          "estado": "disponible",
+          "servicio": "S2"
+        },
+        {
+          "nombre": "Evaluación de procesos",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Evaluación tecnológica",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Estrategias de transformación digital",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Estrategias de IA",
+          "estado": "disponible",
+          "servicio": "S3"
+        },
+        {
+          "nombre": "Hojas de ruta",
+          "estado": "disponible",
+          "servicio": "S3"
+        }
+      ]
+    },
+    {
+      "id": "L2",
+      "nombre": "Gestión de datos e información",
+      "descripcion": "Convertir los datos en un activo gobernable, íntegro, localizable y reutilizable antes de automatizar o usar IA.",
+      "capacidades": [
+        {
+          "nombre": "Gobierno de datos",
+          "estado": "disponible",
+          "servicio": "S4"
+        },
+        {
+          "nombre": "Arquitectura de información",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Integración e interoperabilidad",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Calidad de datos",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Gestión documental",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Gestión del conocimiento",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Analítica y Business Intelligence",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Grafos de conocimiento",
+          "estado": "en_preparacion"
+        }
+      ]
+    },
+    {
+      "id": "L3",
+      "nombre": "Inteligencia artificial aplicada",
+      "descripcion": "Identificar, evaluar e implementar soluciones de IA acotadas, con datos locales, herramientas abiertas y supervisión humana.",
+      "capacidades": [
+        {
+          "nombre": "Identificación de oportunidades",
+          "estado": "en_preparacion",
+          "nota": "Se aborda dentro de S3"
+        },
+        {
+          "nombre": "Sistemas RAG",
+          "estado": "disponible",
+          "servicio": "S6",
+          "nota": "Como piloto de alcance cerrado"
+        },
+        {
+          "nombre": "Asistentes inteligentes",
+          "estado": "en_preparacion",
+          "nota": "Se aborda en pilotos S6"
+        },
+        {
+          "nombre": "Agentes de IA",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Automatización inteligente",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Procesamiento de documentos",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Analítica predictiva",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Sistemas de apoyo a decisiones",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Evaluación de soluciones de IA",
+          "estado": "en_preparacion"
+        }
+      ]
+    },
+    {
+      "id": "L4",
+      "nombre": "Gobernanza y desarrollo de capacidades",
+      "descripcion": "Sostener la transformación: reglas, riesgos, ética, competencias, cambio y seguimiento.",
+      "capacidades": [
+        {
+          "nombre": "Gobierno de IA",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Gestión de riesgos",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Ética y uso responsable",
+          "estado": "en_preparacion",
+          "nota": "Incluido como checklist en S3"
+        },
+        {
+          "nombre": "Formación y sensibilización",
+          "estado": "disponible",
+          "servicio": "S5"
+        },
+        {
+          "nombre": "Gestión del cambio",
+          "estado": "en_preparacion"
+        },
+        {
+          "nombre": "Seguimiento y evaluación",
+          "estado": "disponible",
+          "servicio": "S7"
+        }
+      ]
     }
   ]
 }

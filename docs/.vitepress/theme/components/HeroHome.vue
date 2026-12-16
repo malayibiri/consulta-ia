@@ -43,12 +43,12 @@ onBeforeUnmount(() => { window.removeEventListener('scroll', onScroll); cancelAn
           <h1 id="hero-t">{{ sitio.titular }}</h1>
           <p class="sub">{{ sitio.tagline }}</p>
           <div class="cta">
-            <a class="btn btn-rojo" :href="withBase('/resolucion/')">Entender la norma</a>
-            <a class="btn btn-borde-claro" :href="withBase('/servicios.html')">Ver servicios</a>
+            <a class="btn btn-rojo" :href="withBase('/servicios.html')">Ver servicios</a>
+            <a class="btn btn-borde-claro" :href="withBase('/marcos/')">Explorar los marcos</a>
           </div>
           <ul class="pistas" aria-label="Datos clave">
-            <li><b class="num">24/11/2026</b> entra en vigor</li>
-            <li><b class="num">2026–2030</b> hoja de ruta</li>
+            <li><b>Política y Agenda Digital</b> 2024</li>
+            <li><b>Resolución 24/2026</b> · Administración Pública</li>
             <li><b>Primero los datos</b>, la IA después</li>
           </ul>
         </div>

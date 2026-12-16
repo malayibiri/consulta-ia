@@ -15,6 +15,14 @@ export function validarPaquete(d) {
   else {
     if (!serv.tipos || typeof serv.tipos !== 'object') errores.push('servicios: falta «tipos».')
     if (!serv.horizontes || typeof serv.horizontes !== 'object') errores.push('servicios: falta «horizontes».')
+    if (!serv.estados_servicio || typeof serv.estados_servicio !== 'object') errores.push('servicios: falta «estados_servicio».')
+    if (!Array.isArray(serv.lineas) || !serv.lineas.length) errores.push('servicios: falta «lineas».')
+    const lineas = new Set((serv.lineas || []).map((l) => l?.id))
+    for (const l of serv.lineas || []) {
+      if (!noVacio(l?.id) || !noVacio(l?.nombre) || !noVacio(l?.descripcion)) errores.push('servicios: línea incompleta.')
+      for (const cap of l?.capacidades || [])
+        if (!noVacio(cap?.nombre) || !(cap?.estado in (serv.estados_servicio || {}))) errores.push(`servicios: capacidad inválida en línea ${l?.id}.`)
+    }
     if (!Array.isArray(serv.servicios) || !serv.servicios.length) errores.push('servicios: la lista está vacía.')
     const ids = new Set()
     for (const [i, s] of (serv.servicios || []).entries()) {
@@ -22,12 +30,14 @@ export function validarPaquete(d) {
       if (!noVacio(s?.id)) errores.push(`${c}: falta «id».`)
       else if (ids.has(s.id)) errores.push(`${c}: id repetido «${s.id}».`)
       ids.add(s?.id)
-      for (const k of ['nombre', 'tagline', 'descripcion', 'para_quien'])
+      for (const k of ['nombre', 'tagline', 'descripcion', 'para_quien', 'modalidad'])
         if (!noVacio(s?.[k])) errores.push(`${c}: falta «${k}».`)
       if (!(s?.tipo in (serv.tipos || {}))) errores.push(`${c}: tipo desconocido.`)
       if (!(s?.horizonte in (serv.horizontes || {}))) errores.push(`${c}: horizonte desconocido.`)
+      if (!lineas.has(s?.linea)) errores.push(`${c}: línea desconocida.`)
+      if (!(s?.estado in (serv.estados_servicio || {}))) errores.push(`${c}: estado desconocido.`)
       if (!noVacio(s?.duracion) || !noVacio(s?.esfuerzo)) errores.push(`${c}: faltan duración o esfuerzo.`)
-      for (const k of ['incluye', 'entregables', 'secciones_norma'])
+      for (const k of ['incluye', 'entregables', 'secciones_norma', 'sectores', 'problemas', 'capacidades', 'marcos'])
         if (!lista(s?.[k])) errores.push(`${c}: «${k}» debe ser una lista no vacía.`)
     }
     for (const r of serv.rutas || [])

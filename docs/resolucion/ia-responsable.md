@@ -14,6 +14,8 @@ La norma fija nueve principios éticos, exige soberanía tecnológica y de datos
 
 Los principios éticos para la IA en los OACE y el territorio están en §11.1. La soberanía tecnológica y de datos, en §11.2. La regla «primero los datos, la IA después», en §11.3.
 
+> **Marco más amplio.** La <a href="/consulta-ia/transformacion-digital/estrategia-ia.html">Estrategia Nacional de IA</a> desarrolla los criterios éticos en su Eje A; la <a href="/consulta-ia/marcos/proteccion-datos.html">Ley 149/2022</a> regula la protección de datos personales con independencia de esta resolución. La <a href="/consulta-ia/marcos/ciberseguridad.html">normativa de ciberseguridad</a> también es aplicable según la actividad de cada entidad.
+
 ## Los nueve principios
 
 <ListaNorma tipo="principios" />
