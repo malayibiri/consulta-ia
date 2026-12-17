@@ -1,53 +1,56 @@
 ---
 layout: page
 pageClass: home
-title: La Resolución 24/2026 explicada simple
-description: "Qué exige la Resolución 24/2026 del MINCOM, a quién obliga y cómo cumplirla: diagnóstico de madurez, estrategia de IA y datos y hoja de ruta 2026–2030, explicados sin jerga."
+title: Consultoría en transformación digital, datos e IA
+description: "Consulta IA acompaña a instituciones, empresas y organizaciones en la modernización de procesos, la gestión de información y datos y la incorporación responsable de inteligencia artificial. Marcos, metodología, servicios y ámbitos de aplicación."
 ---
 
 <HeroHome />
 <Franjas />
 
 <Banda variante="papel">
-<h2>La norma en cifras</h2>
-<p class="lead">Ocho datos para ubicarse. Cada cifra remite a su sección del texto oficial.</p>
-<CifrasClave />
-</Banda>
-
-<Banda variante="card" id="que-es">
-<h2>¿Qué es y a quién obliga?</h2>
-<p class="lead">Tres respuestas rápidas; el detalle, en cada página.</p>
-<TarjetasEnlace :items='[{"href":"/resolucion/","titulo":"Qué es","texto":"La metodología del MINCOM para transformar la gestión pública con datos e IA."},{"href":"/resolucion/#a-quien","titulo":"A quién obliga","texto":"Entidades de la Administración Pública, OACE y territorios."},{"href":"/resolucion/#documentos","titulo":"Qué debe entregar","texto":"EDA, estrategia, hoja de ruta 2026–2030 y cuadro de mando."}]' />
+<h2>Qué problemas resolvemos</h2>
+<p class="lead">La transformación digital no empieza comprando tecnología. Empieza entendiendo la organización, ordenando su información y definiendo prioridades.</p>
+<TarjetasEnlace :items='[{"href":"/metodologia/etapa-2-diagnostico.html","titulo":"Datos dispersos y poco confiables","texto":"Inventario, calidad, gobernanza y arquitectura de la información antes de automatizar."},{"href":"/metodologia/etapa-2-diagnostico.html","titulo":"Procesos lentos y fragmentados","texto":"Análisis AS-IS y diseño TO-BE, con foco en trámites, servicios y carga manual."},{"href":"/metodologia/etapa-3-planificacion.html","titulo":"Oportunidades de IA sin prioridad","texto":"Evaluación de viabilidad, riesgos y priorización por impacto y capacidad real."},{"href":"/metodologia/etapa-5-evaluacion.html","titulo":"Estrategia que no se sostiene","texto":"Gobierno, indicadores, formación y seguimiento para que el cambio no quede en un documento."}]' />
 </Banda>
 
 <Banda variante="azul">
-<h2>Siete niveles, una ruta</h2>
-<p class="lead">La Pirámide Funcional ordena el avance, de Pre-IA 1 a IA 5. Seleccione un nivel para ver qué describe la norma y qué ejemplos da para OACE y territorios (§4.3.7, §8.5).</p>
-<PiramideIA compacto />
-</Banda>
-
-<Banda variante="rojo">
-<h2>Primero los datos, la IA después</h2>
-<p class="lead">Sin datos íntegros, integrados e inteligentes, la IA no sostiene nada. La norma lo fija como prerrequisito (§11.3).</p>
-<DatosPrimero claro />
-</Banda>
-
-<Banda variante="papel">
-<h2>Del diagnóstico al plan, sin saltos</h2>
-<p class="lead">Ocho paquetes de alcance cerrado, de la sesión de encuadre al seguimiento. Duración, entregables y alcance salen de un único archivo editable.</p>
-<ServiciosDestacados />
+<h2>Cuatro líneas de servicio</h2>
+<p class="lead">Del diagnóstico a la implementación y el seguimiento. Cada servicio declara alcance, entregables y prerrequisitos; las capacidades en preparación no se presentan como ofertas cerradas.</p>
+<LineasServicio compacto />
+<p><a class="btn btn-borde-claro" href="/consulta-ia/servicios.html">Ver el catálogo completo</a></p>
 </Banda>
 
 <Banda variante="card">
-<h2>La hoja de ruta, 2026–2030</h2>
-<p class="lead">Tres horizontes, tres fases y tres capas para no intentarlo todo a la vez (§9.2, §8.3, §8.4).</p>
-<LineaTiempo />
+<h2>De los procesos a la mejora institucional</h2>
+<p class="lead">Un recorrido posible: entender y simplificar procesos; ordenar información y datos; organizar el conocimiento; incorporar IA sobre bases confiables; y sostener la mejora con capacidades, gobierno y seguimiento.</p>
+<RecorridoInstitucional />
 </Banda>
 
 <Banda variante="papel">
-<h2>Cuatro etapas, un método</h2>
-<p class="lead">Iniciación, diagnóstico integral, análisis y diseño de la propuesta. La metodología IDEAL aplicada a su institución (§3–§6).</p>
-<RutaIdeal />
+<h2>Cómo trabajamos</h2>
+<p class="lead">Una metodología general de consultoría en cinco etapas, adaptable a distintos ámbitos y distinta de la metodología normativa de la Resolución 24/2026.</p>
+<TarjetasEnlace :items='[{"href":"/metodologia/etapa-1-comprension.html","titulo":"1. Comprender la organización","texto":"Contexto, misión, procesos, sistemas, datos y capacidades."},{"href":"/metodologia/etapa-2-diagnostico.html","titulo":"2. Diagnosticar","texto":"Procesos, arquitectura, calidad y gobernanza de datos, madurez y oportunidades."},{"href":"/metodologia/etapa-3-planificacion.html","titulo":"3. Planificar y priorizar","texto":"Cartera de iniciativas, viabilidad, riesgos e indicadores."},{"href":"/metodologia/etapa-4-implementacion.html","titulo":"4. Implementar","texto":"Soluciones abiertas, datos locales, supervisión humana y transferencia de capacidades."},{"href":"/metodologia/etapa-5-evaluacion.html","titulo":"5. Evaluar y mejorar","texto":"Resultados, aprendizaje, ajuste de la hoja de ruta y sostenibilidad."}]' />
+<p class="lead">Aportamos rigor documental, independencia técnica y soluciones que la organización puede auditar y mantener.</p>
+</Banda>
+
+<Banda variante="card">
+<h2>Dónde se aplica</h2>
+<p class="lead">Cuatro ámbitos de aplicación con necesidades y encuadres distintos. La aplicación de una norma concreta depende de la entidad, no del rótulo del sector.</p>
+<SectoresEnlace />
+<p><a class="btn btn-azul" href="/consulta-ia/ambitos/">Ver los ámbitos de aplicación</a></p>
+</Banda>
+
+<Banda variante="papel">
+<h2>Servicios destacados</h2>
+<p class="lead">Cuatro puntos de entrada habituales. Duración, entregables y alcance salen de un único archivo editable.</p>
+<ServiciosDestacados />
+</Banda>
+
+<Banda variante="card" id="marcos">
+<h2>Marcos de referencia</h2>
+<p class="lead">La Política de Transformación Digital, la Agenda Digital Cubana y la Estrategia Nacional de IA forman el marco estratégico general. La Resolución 24/2026 aporta una metodología específica para la Administración pública dentro de su ámbito.</p>
+<TarjetasEnlace :items='[{"href":"/marcos/","titulo":"Panorama de marcos","texto":"Resumen de los marcos estratégicos y normativos, con sus diferencias y alcance."},{"href":"/transformacion-digital/","titulo":"Instrumentos nacionales de 2024","texto":"Política, Agenda Digital Cubana y Estrategia Nacional de IA, explicadas y relacionadas."},{"href":"/marcos/normativos.html","titulo":"Marcos normativos y técnicos","texto":"Protección de datos, ciberseguridad, telecomunicaciones y estándares de referencia."},{"href":"/resolucion/","titulo":"Resolución 24/2026","texto":"Metodología para la Administración pública, explicada en profundidad como módulo especializado."}]' />
 </Banda>
 
 <BandaContacto />

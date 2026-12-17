@@ -20,7 +20,7 @@ Las diez dimensiones son:
 
 ## Mida su madurez aquí
 
-Mueva cada deslizador según lo que observe en su institución. La herramienta calcula el índice, lo compara con la meta 2027 y guarda el avance solo en su navegador. Puede exportar el resultado y llevarlo a la reunión del comité.
+Mueva cada deslizador según lo que observe en su institución. La herramienta calcula el índice, lo compara con la meta 2027 y guarda el avance solo en su navegador. Puede exportar el resultado y llevarlo a la reunión del comité. También está disponible en el <a href="/consulta-ia/recursos/herramientas.html">centro de recursos</a>.
 
 <RadarMadurez />
 

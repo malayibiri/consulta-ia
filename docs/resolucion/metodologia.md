@@ -10,6 +10,8 @@ outline: deep
 La norma adapta el modelo IDEAL a cuatro etapas encadenadas. Cada etapa tiene entradas y salidas verificables, y ninguna se puede saltar sin romper la siguiente.
 </EnSimple>
 
+> **No confundir con la metodología de Consulta IA.** Esta es la metodología normativa de la Resolución 24/2026, obligatoria en su ámbito. La [metodología general de Consulta IA](/metodologia/) tiene cinco etapas y se aplica como recomendación profesional a organizaciones de distintos ámbitos.
+
 ## Qué exige la norma
 
 La Etapa 1 constituye la estructura de transformación digital y aprueba un plan inicial. La Etapa 2 actualiza el Expediente Digital de Arranque (EDA) y mide la madurez. La Etapa 3 analiza problemas y prioriza oportunidades. La Etapa 4 diseña la estrategia, la hoja de ruta y el modelo de gestión (§3–§6).

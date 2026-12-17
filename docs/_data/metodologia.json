@@ -1,0 +1,45 @@
+{
+  "_editar": "Resumen estructurado de las cinco etapas de la metodología general de Consulta IA. No confundir con las cuatro etapas de la Resolución 24/2026 (docs/resolucion/).",
+  "etapas": [
+    {
+      "n": 1,
+      "id": "comprension",
+      "nombre": "Comprensión y caracterización de la organización",
+      "ruta": "/metodologia/etapa-1-comprension.html",
+      "objetivo": "Entender el contexto, la misión, la estructura, los procesos, los sistemas y las capacidades antes de proponer cambios.",
+      "entregable": "Informe de comprensión y ficha de caracterización."
+    },
+    {
+      "n": 2,
+      "id": "diagnostico",
+      "nombre": "Diagnóstico integral",
+      "ruta": "/metodologia/etapa-2-diagnostico.html",
+      "objetivo": "Medir con evidencia la situación de procesos, datos, tecnología, personas y riesgos, e identificar oportunidades.",
+      "entregable": "Diagnóstico integral, mapa de procesos y cartera inicial de oportunidades."
+    },
+    {
+      "n": 3,
+      "id": "planificacion",
+      "nombre": "Planificación y priorización",
+      "ruta": "/metodologia/etapa-3-planificacion.html",
+      "objetivo": "Convertir hallazgos en una estrategia, una cartera priorizada, una hoja de ruta y un sistema de indicadores.",
+      "entregable": "Estrategia, hoja de ruta, matriz de riesgos e indicadores."
+    },
+    {
+      "n": 4,
+      "id": "implementacion",
+      "nombre": "Implementación",
+      "ruta": "/metodologia/etapa-4-implementacion.html",
+      "objetivo": "Poner en funcionamiento soluciones acotadas con datos locales, herramientas abiertas y supervisión humana.",
+      "entregable": "Solución implantada, documentación, personal formado e informe de evaluación."
+    },
+    {
+      "n": 5,
+      "id": "evaluacion",
+      "nombre": "Evaluación y mejora continua",
+      "ruta": "/metodologia/etapa-5-evaluacion.html",
+      "objetivo": "Medir resultados y beneficios, aprender y ajustar el rumbo con un ciclo periódico.",
+      "entregable": "Informe de evaluación, hoja de ruta actualizada y recomendaciones."
+    }
+  ]
+}

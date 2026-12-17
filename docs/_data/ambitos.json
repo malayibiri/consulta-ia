@@ -1,0 +1,189 @@
+{
+  "_editar": "Ámbitos de aplicación de la consultoría. Los cuatro grupos son orientativos: la aplicación de una norma concreta depende de su ámbito subjetivo, la naturaleza jurídica y el encuadre institucional de cada organización. Los «servicios» y «marcos» deben existir en servicios.json y fuentes.json.",
+  "ambitos": [
+    {
+      "id": "administracion-publica",
+      "nombre": "Administración pública",
+      "corto": "Administración pública",
+      "ruta": "/ambitos/administracion-publica.html",
+      "resumen": "OACE, delegaciones territoriales, gobiernos locales y entidades públicas que modernizan procesos, ordenan sus datos y sostienen la transformación digital.",
+      "incluye": [
+        "Organismos de la Administración Central del Estado (OACE)",
+        "Delegaciones territoriales y gobiernos locales",
+        "Entidades nacionales y órganos de la Administración Pública",
+        "Equipos de dirección, oficinas de transformación digital y áreas de informática"
+      ],
+      "problemas": [
+        "Expedientes, registros y documentos en papel o en archivos digitales sin metadatos ni reglas comunes.",
+        "Sistemas que no interoperan y obligan a pedir al ciudadano datos que la institución ya tiene.",
+        "Diagnósticos y estrategias que se elaboran una vez y no se actualizan.",
+        "Capacidades digitales desiguales entre áreas y territorios.",
+        "Iniciativas de IA aisladas sin gobernanza de datos ni evaluación de riesgos."
+      ],
+      "oportunidades": [
+        "Digitalización y simplificación de trámites y servicios con enfoque en el ciudadano.",
+        "Línea base de madurez, gobierno de datos e interoperabilidad entre sistemas.",
+        "Estrategia de transformación digital con IA integrada, hoja de ruta y modelo de gestión.",
+        "Formación por perfiles y gestión del cambio con acompañamiento a la dirección.",
+        "Repositorios institucionales y asistentes sobre documentación propia con despliegue local."
+      ],
+      "servicios": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "marcos": [
+        "res-24-2026",
+        "politica-td",
+        "agenda-digital",
+        "estrategia-ia",
+        "ley-149",
+        "decreto-360"
+      ],
+      "encuadre": "La Resolución 24/2026 establece la metodología de transformación digital e IA para la Administración Pública en los términos de su ámbito de aplicación. Convive con la Política y la Agenda Digital, la normativa de protección de datos personales y la de ciberseguridad y telecomunicaciones."
+    },
+    {
+      "id": "empresas-economicas",
+      "nombre": "Empresas y organizaciones económicas",
+      "corto": "Empresas y organizaciones económicas",
+      "ruta": "/ambitos/empresas-economicas.html",
+      "resumen": "Empresas estatales, empresas privadas y mipymes, cooperativas y otras formas asociativas que necesitan mejorar procesos, ordenar sus datos y usar la tecnología con proporcionalidad.",
+      "incluye": [
+        "Empresas estatales y otras entidades empresariales",
+        "Empresas privadas, mipymes y emprendimientos",
+        "Cooperativas y otras formas asociativas",
+        "Organizaciones económicas con procesos administrativos, productivos o de servicios"
+      ],
+      "problemas": [
+        "Información comercial, contable y operativa repartida en hojas de cálculo, mensajes y sistemas desconectados.",
+        "Procesos manuales repetitivos en ventas, compras, inventario, atención o cobros.",
+        "Datos duplicados o inconsistentes que retrasan reportes y decisiones.",
+        "Herramientas desconectadas y ausencia de dueños y reglas de calidad de los datos.",
+        "Confusión entre usar un asistente y incorporar IA de forma responsable y sostenible."
+      ],
+      "oportunidades": [
+        "Diagnóstico acotado y hoja de ruta proporcional al tamaño y presupuesto de la organización.",
+        "Ordenamiento de datos básicos, catálogos y tableros de indicadores.",
+        "Automatización gradual de tareas administrativas y documentales.",
+        "Repositorios institucionales para documentos, colecciones y datos relevantes.",
+        "Formación práctica y evaluación de soluciones de IA antes de invertir."
+      ],
+      "servicios": [
+        "S0",
+        "S1",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "marcos": [
+        "politica-td",
+        "agenda-digital",
+        "estrategia-ia",
+        "ley-149",
+        "dl-35",
+        "decreto-160"
+      ],
+      "encuadre": "La Resolución 24/2026 no es una obligación general para empresas, cooperativas ni actores económicos fuera de su ámbito; puede usarse como referencia metodológica si la organización decide adoptarla. La protección de datos personales y la normativa de la actividad económica y de prestación de servicios profesionales aplican según el caso. El encuadre de la contratación y de las actividades reguladas debe verificarse con asesoría jurídica antes de formalizar."
+    },
+    {
+      "id": "educacion-ciencia",
+      "nombre": "Educación, ciencia e investigación",
+      "corto": "Educación, ciencia e investigación",
+      "ruta": "/ambitos/educacion-ciencia.html",
+      "resumen": "Universidades, centros de investigación, instituciones educativas, centros de formación y organizaciones vinculadas a la producción y gestión del conocimiento.",
+      "incluye": [
+        "Universidades y centros de investigación",
+        "Instituciones educativas y centros de formación",
+        "Otras organizaciones vinculadas a la producción y gestión del conocimiento",
+        "Equipos de investigación, bibliotecas, archivos académicos y áreas de gestión"
+      ],
+      "problemas": [
+        "Sistemas académicos y de gestión desconectados; datos duplicados de estudiantes, cursos, proyectos y personal.",
+        "Repositorios y producción científica sin metadatos homogéneos ni criterios FAIR.",
+        "Dificultad para preservar, localizar y reutilizar datos de investigación.",
+        "Oportunidades de IA en docencia o investigación sin evaluación ética, de datos o de riesgos.",
+        "Recursos de cómputo limitados y poca vinculación con problemas concretos del entorno."
+      ],
+      "oportunidades": [
+        "Diagnóstico de madurez y estrategia digital institucional.",
+        "Arquitectura de información, gobernanza de datos académicos y de investigación.",
+        "Repositorios documentales y de datos con metadatos interoperables y preservación digital.",
+        "Formación en datos, IA responsable y metodología de proyectos.",
+        "Asistentes sobre documentación institucional y convenios de colaboración para proyectos conjuntos."
+      ],
+      "servicios": [
+        "S0",
+        "S1",
+        "S3",
+        "S5",
+        "S6",
+        "S8"
+      ],
+      "marcos": [
+        "politica-td",
+        "agenda-digital",
+        "estrategia-ia",
+        "ley-149",
+        "dublin-core",
+        "dcat",
+        "fair",
+        "unesco-etica-ia"
+      ],
+      "encuadre": "La aplicabilidad de la Resolución 24/2026 no se deduce del carácter público o educativo de una institución: debe determinarse según su ámbito subjetivo, su naturaleza jurídica y su encuadramiento institucional concreto. Cuando una entidad queda fuera de ese ámbito, la Resolución puede usarse como referencia metodológica, no como obligación. Los datos personales de estudiantes, docentes o participantes en investigaciones están sujetos a la normativa de protección de datos personales."
+    },
+    {
+      "id": "salud-servicios-sociales",
+      "nombre": "Salud y servicios sociales",
+      "corto": "Salud y servicios sociales",
+      "ruta": "/ambitos/salud-servicios-sociales.html",
+      "resumen": "Instituciones de salud, servicios sociales y organizaciones de atención a personas que necesitan procesos confiables, datos protegidos y decisiones oportunas.",
+      "incluye": [
+        "Instituciones y servicios de salud",
+        "Organizaciones de servicios sociales y atención a personas",
+        "Centros de atención primaria, especializada o comunitaria",
+        "Áreas de registros clínicos, calidad, administración y gestión de información"
+      ],
+      "problemas": [
+        "Historias, registros y documentos clínicos o sociales dispersos o con metadatos insuficientes.",
+        "Sistemas que no interoperan y obligan a registrar los mismos datos varias veces.",
+        "Dificultad para consolidar indicadores de calidad, cobertura y seguimiento de casos.",
+        "Acceso a la información sin reglas claras de permisos, trazabilidad y protección de datos.",
+        "Automatizaciones o asistentes de IA planteados sin evaluación de riesgos ni supervisión humana."
+      ],
+      "oportunidades": [
+        "Diagnóstico de procesos, calidad de datos y gobernanza de la información.",
+        "Integración e interoperabilidad de sistemas con permisos y trazabilidad.",
+        "Repositorios institucionales de documentación, protocolos y colecciones.",
+        "Asistentes sobre normativas y guías con despliegue local y revisión humana.",
+        "Formación en protección de datos, uso responsable de IA y gestión documental."
+      ],
+      "servicios": [
+        "S0",
+        "S1",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S8"
+      ],
+      "marcos": [
+        "politica-td",
+        "agenda-digital",
+        "estrategia-ia",
+        "ley-149",
+        "res-58-2022",
+        "unesco-etica-ia"
+      ],
+      "encuadre": "La Resolución 24/2026 no convierte automáticamente en obligadas a todas las instituciones sanitarias o de servicios sociales por ser públicas: su aplicación debe determinarse según el ámbito subjetivo, la naturaleza jurídica y el encuadramiento institucional de cada entidad. Los datos de salud y otros datos personales sensibles exigen medidas reforzadas de seguridad, base legal y evaluación de riesgos."
+    }
+  ]
+}
